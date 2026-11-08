@@ -1,0 +1,2519 @@
+[
+  {
+    "wc_id": 9280,
+    "name": "Crème Hydra’Eclat – Sèches",
+    "slug": "creme-hydraeclat-seches",
+    "type": "simple",
+    "price": 9900,
+    "regular_price": 9900,
+    "sale_price": null,
+    "on_sale": false,
+    "short_description": "Hydra’ Eclat est une crème visage à base d’huile d’abricot, de baobab, beurre de cacao, provitamine B5 et d’aloe vera pour hydrater, lisser votre peau la laissant douce, souple et confortable. Grâce à sa texture crémeuse et son fini non gras, elle pénètre facilement la peau. Votre peau est hydratée, embellie et confortable 100 % produits d’origine naturelle, sans alcool, sans parabens",
+    "description": "<p><strong>Utilisation</strong> : Appliquez matin et/ou soir votre soin <strong>Hydra&rsquo;Eclat</strong> sur un visage bien propre. Massez délicatement par des mouvements circulaires jusqu&rsquo;à pénétration complète</p>\n<p><strong>Composition</strong> : Eau désionisée, hydrolat de rose, huile vierge d’abricot, huile de baobab, cacao, aloe vera, provitamine B5, extrait de concombre, vitamine E, conservateur, huile essentielle de lavande, fragrance.</p>\n<p><b>Contenance</b> : 50 ml</p>",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/HYDRA-ECLAT-CREME-PS-1-scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/HYDRA-ECLAT-CREME-PS-1-scaled.jpg",
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/CREME-VISAGE-2-2-scaled.jpg"
+    ],
+    "categories": [
+      {
+        "name": "Crèmes",
+        "slug": "cremes"
+      }
+    ],
+    "attributes": [],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "Appliquez matin et/ou soir votre soin",
+    "composition": "Eau désionisée, hydrolat de rose, huile vierge d’abricot, huile de baobab, cacao, aloe vera, provitamine B5, extrait de concombre, vitamine E, conservateur, huile essentielle de lavande, fragrance.",
+    "weight_volume": "50 ml",
+    "section": "visage",
+    "sub_category": "cremes",
+    "also_in_corps": false,
+    "corps_sub_category": null,
+    "is_bestseller": false,
+    "is_featured": false,
+    "skin_types": [
+      "Peaux sèches",
+      "Teint terne & Taches"
+    ]
+  },
+  {
+    "wc_id": 9125,
+    "name": "Huile Jojoba Vierge",
+    "slug": "huile-jojoba-vierge",
+    "type": "simple",
+    "price": 6000,
+    "regular_price": 6000,
+    "sale_price": null,
+    "on_sale": false,
+    "short_description": "Régulatrice et assouplissante, l’huile de jojoba est appréciée pour son toucher pénétrant qui ne laisse pas de film gras. Elle protège la peau de la déshydratation, régule le sébum et maintient son élasticité. Votre peau retrouve tout son éclat et sa souplesse. 100 % Naturel et pressée à froid",
+    "description": "<p><strong>Utilisation</strong> : Appliquez votre huile de jojoba le soir de préférence après la douche sur peau légèrement humide ou quelques gouttes après sa crème hydratante visage</p>\n<p><strong>Composition</strong> : huile de graines de jojoba vierge pressée à froid 100 %</p>\n<p><b>Contenance</b> : 100 ml</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/file_0000000057748243a08aac0efcf5ab57-scaled.png",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/file_0000000057748243a08aac0efcf5ab57-scaled.png"
+    ],
+    "categories": [
+      {
+        "name": "huiles",
+        "slug": "huiles"
+      },
+      {
+        "name": "Huiles",
+        "slug": "huiles-corps"
+      },
+      {
+        "name": "Produits de soins",
+        "slug": "produits-de-soins"
+      }
+    ],
+    "attributes": [],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "Appliquez votre huile de jojoba le soir de préférence après la douche sur peau légèrement humide ou quelques gouttes après sa crème hydratante visage",
+    "composition": "huile de graines de jojoba vierge pressée à froid 100 %",
+    "weight_volume": "100 ml",
+    "section": "visage",
+    "sub_category": "huiles",
+    "also_in_corps": true,
+    "corps_sub_category": "huiles-et-beurres",
+    "is_bestseller": false,
+    "is_featured": false,
+    "skin_types": [
+      "Teint terne & Taches"
+    ]
+  },
+  {
+    "wc_id": 9056,
+    "name": "Gant Exfoliant Kessa",
+    "slug": "gant-exfoliant-100-viscose",
+    "type": "variable",
+    "price": 2000,
+    "regular_price": 2500,
+    "sale_price": 2000,
+    "on_sale": true,
+    "short_description": "Composé à 100% de fibres de Viscose , le gant exfoliant permet d’exfolier votre corps et d’éliminer les impuretés ainsi que les cellules mortes. Ce gant constitué de fibres rugueuses permet de vous débarrasser des impuretés, des cellules mortes et de nettoyer votre peau en profondeur. Votre peau retrouve sa douceur, souplesse et devient plus réceptive aux soins que vous apportez Couleurs Disponibles : Brun cacao, Rose, Lavande, Fuchsia, Chocolat",
+    "description": "<p style=\"text-align: left\"><b>Utilisation </b>: il est recommandé d&rsquo;utiliser votre gant préalablement mouillé, sur une peau humide, une seule fois par semaine. Après votre gommage appliquer une de nos huiles végétales corporelles afin de nourrir en profondeur.</p>\n<p><strong>Conseils de nettoyage : Il est important de laver votre gant après chaque utilisation à l’eau et au savon. Sécher à plat puis ranger dans sa pochette</strong></p>\n<p>&nbsp;</p>",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2025/07/Alibaba70662a72346bfe1124a1eba588146acd_original.png",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2025/07/Alibaba70662a72346bfe1124a1eba588146acd_original.png",
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/GANT-KESSA-2-scaled.jpg"
+    ],
+    "categories": [
+      {
+        "name": "Accessoires",
+        "slug": "accessoires"
+      },
+      {
+        "name": "Nettoyants",
+        "slug": "nettoyants-corps"
+      },
+      {
+        "name": "Produits de soins",
+        "slug": "produits-de-soins"
+      }
+    ],
+    "attributes": [
+      {
+        "name": "Couleur",
+        "options": [
+          "Brun cacao",
+          "Chocolat",
+          "Fuchsia",
+          "Lavande",
+          "Rose"
+        ],
+        "prices": {
+          "Brun cacao": 2000,
+          "Chocolat": 2000,
+          "Fuchsia": 2000,
+          "Lavande": 2000,
+          "Rose": 2000
+        }
+      }
+    ],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "il est recommandé d’utiliser votre gant préalablement mouillé, sur une peau humide, une seule fois par semaine. Après votre gommage appliquer une de nos huiles végétales corporelles afin de nourrir en profondeur.",
+    "composition": "Formule 100% d'origine naturelle à base de beurre de cacao pur, d'huiles végétales vierges et d'actifs botaniques.",
+    "weight_volume": "100% Naturel",
+    "section": "corps",
+    "sub_category": "nettoyants",
+    "also_in_corps": false,
+    "corps_sub_category": null,
+    "is_bestseller": false,
+    "is_featured": true,
+    "skin_types": [
+      "Peaux sèches",
+      "Peaux sensibles"
+    ]
+  },
+  {
+    "wc_id": 8669,
+    "name": "Box Pureté Plus AI",
+    "slug": "box-anti-imperfec-avance",
+    "type": "box",
+    "price": 71900,
+    "regular_price": 71900,
+    "sale_price": null,
+    "on_sale": false,
+    "short_description": "Toute votre routine visage dans votre box Pureté Plus Anti-imperfections : 1 Savon Purifiant Neem cannelle 1 eau Florale Tea tree ou Lavande ou votre choix 1 Mousse démaquillante Nuage 2 crèmes visage Jour + Nuit 1 Lotion tonique Pur’Eclat 1 Crème exfoliante visage + 1 Masque Multivitaminé 1 Sérum Anti Imperfections 1 Huile carotte ou papaye ou busserole 1 lips Kiss Me 2 Accessoires (pinceau + Eponge nettoyante)",
+    "description": "",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/Box-Purete-complet-scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/Box-Purete-complet-scaled.jpg"
+    ],
+    "categories": [
+      {
+        "name": "Box",
+        "slug": "box"
+      },
+      {
+        "name": "Box visage",
+        "slug": "box-visage"
+      },
+      {
+        "name": "Box Visage Imp",
+        "slug": "box-visage-imp-box-visage"
+      }
+    ],
+    "attributes": [],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "Appliquez quotidiennement matin et/ou soir sur une peau propre et sèche en massant délicatement.",
+    "composition": "Formule 100% d'origine naturelle à base de beurre de cacao pur, d'huiles végétales vierges et d'actifs botaniques.",
+    "weight_volume": "100% Naturel",
+    "box_contents": [],
+    "section": "box",
+    "sub_category": "box-imperfection",
+    "also_in_corps": false,
+    "corps_sub_category": null,
+    "is_bestseller": true,
+    "is_featured": true,
+    "skin_types": [
+      "Peaux mixtes à grasses",
+      "Teint terne & Taches"
+    ]
+  },
+  {
+    "wc_id": 8668,
+    "name": "Box Pureté Basic AI",
+    "slug": "box-anti-imperfec-basic",
+    "type": "box",
+    "price": 31900,
+    "regular_price": 31900,
+    "sale_price": null,
+    "on_sale": false,
+    "short_description": "Les essentiels d’une routine visage dans votre Box Pureté Basic Anti-imperfections : 1 savon purifiant 1 Démaquillant Nuage 1 Eau florale Tea tree ou de votre choix 1 Lotion Pur’ Eclat 1 Crème Hydra’ Eclat Peaux grasses 1 baume à lèvre",
+    "description": "",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/Box-Purete-Basic-scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/Box-Purete-Basic-scaled.jpg"
+    ],
+    "categories": [
+      {
+        "name": "Box",
+        "slug": "box"
+      },
+      {
+        "name": "Box visage",
+        "slug": "box-visage"
+      },
+      {
+        "name": "Box Visage Imp",
+        "slug": "box-visage-imp-box-visage"
+      }
+    ],
+    "attributes": [],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "Appliquez quotidiennement matin et/ou soir sur une peau propre et sèche en massant délicatement.",
+    "composition": "Formule 100% d'origine naturelle à base de beurre de cacao pur, d'huiles végétales vierges et d'actifs botaniques.",
+    "weight_volume": "100% Naturel",
+    "box_contents": [],
+    "section": "box",
+    "sub_category": "box-imperfection",
+    "also_in_corps": false,
+    "corps_sub_category": null,
+    "is_bestseller": false,
+    "is_featured": false,
+    "skin_types": [
+      "Peaux mixtes à grasses",
+      "Teint terne & Taches"
+    ]
+  },
+  {
+    "wc_id": 8667,
+    "name": "Box Corps Eclat",
+    "slug": "box-corps-eclat-basic",
+    "type": "box",
+    "price": 42900,
+    "regular_price": 42900,
+    "sale_price": null,
+    "on_sale": false,
+    "short_description": "Toute votre routine corps dans votre Box Corps Eclat 3 savons (Illuminateur, Unifiant, le 3em au choix) 1 Lait corporel Multivitaminé 1 Huile carotte ou busserole ou papaye 1 Gommage Douche café 1 Huile de soin nacré Sublim’Oil 1 Gant Exfoliant Kessa",
+    "description": "",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/Box-Corps-Eclat-scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/Box-Corps-Eclat-scaled.jpg"
+    ],
+    "categories": [
+      {
+        "name": "Box",
+        "slug": "box"
+      },
+      {
+        "name": "Box Corps",
+        "slug": "box-corps"
+      }
+    ],
+    "attributes": [],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "Appliquez quotidiennement matin et/ou soir sur une peau propre et sèche en massant délicatement.",
+    "composition": "Formule 100% d'origine naturelle à base de beurre de cacao pur, d'huiles végétales vierges et d'actifs botaniques.",
+    "weight_volume": "100% Naturel",
+    "box_contents": [],
+    "section": "box",
+    "sub_category": "box-corps",
+    "also_in_corps": false,
+    "corps_sub_category": null,
+    "is_bestseller": false,
+    "is_featured": false,
+    "skin_types": [
+      "Teint terne & Taches"
+    ]
+  },
+  {
+    "wc_id": 8666,
+    "name": "Box Corps Confort",
+    "slug": "box-corps-peaux-seches",
+    "type": "box",
+    "price": 49900,
+    "regular_price": 49900,
+    "sale_price": null,
+    "on_sale": false,
+    "short_description": "Toute votre routine nutrition corps dans votre Box Confort 3 savons (Hydratant, Nourrissant, le 3em au choix) 1 Lait corporel Velouté 1 Huile vierge baobab 1 Gommage Douche 1 Cocoa Body Butter 1 Huile de soin nacré Sublim’Oil ou Huile Busserole 1 Gant Exfoliant Kessa",
+    "description": "",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/Box-Corps-Confort-1-scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/Box-Corps-Confort-1-scaled.jpg"
+    ],
+    "categories": [
+      {
+        "name": "Box",
+        "slug": "box"
+      },
+      {
+        "name": "Box Corps",
+        "slug": "box-corps"
+      }
+    ],
+    "attributes": [],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "Appliquez quotidiennement matin et/ou soir sur une peau propre et sèche en massant délicatement.",
+    "composition": "Formule 100% d'origine naturelle à base de beurre de cacao pur, d'huiles végétales vierges et d'actifs botaniques.",
+    "weight_volume": "100% Naturel",
+    "box_contents": [],
+    "section": "box",
+    "sub_category": "box-corps",
+    "also_in_corps": false,
+    "corps_sub_category": null,
+    "is_bestseller": false,
+    "is_featured": false,
+    "skin_types": [
+      "Peaux sèches",
+      "Teint terne & Taches"
+    ]
+  },
+  {
+    "wc_id": 8660,
+    "name": "Box Corps Basic",
+    "slug": "box-corps-normal",
+    "type": "box",
+    "price": 39900,
+    "regular_price": 39900,
+    "sale_price": null,
+    "on_sale": false,
+    "short_description": "Toute votre routine corps : 3 savons (Hydratant, Unifiant ou Apaisant) 1 Lait Velouté amande douce 1 Huile de Baobab 1 Gommage Douche 1 Huile nacrée Sublim’Oil 1 Gant Exfoliant Kessa",
+    "description": "",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/Box-Corps-Normal-scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/Box-Corps-Normal-scaled.jpg"
+    ],
+    "categories": [
+      {
+        "name": "Box",
+        "slug": "box"
+      },
+      {
+        "name": "Box Corps",
+        "slug": "box-corps"
+      }
+    ],
+    "attributes": [],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "Appliquez quotidiennement matin et/ou soir sur une peau propre et sèche en massant délicatement.",
+    "composition": "Formule 100% d'origine naturelle à base de beurre de cacao pur, d'huiles végétales vierges et d'actifs botaniques.",
+    "weight_volume": "100% Naturel",
+    "box_contents": [],
+    "section": "box",
+    "sub_category": "box-corps",
+    "also_in_corps": false,
+    "corps_sub_category": null,
+    "is_bestseller": false,
+    "is_featured": false,
+    "skin_types": [
+      "Peaux sensibles",
+      "Teint terne & Taches"
+    ]
+  },
+  {
+    "wc_id": 8659,
+    "name": "Box Hydra Confort Plus",
+    "slug": "box-visage-normal-avance",
+    "type": "box",
+    "price": 69900,
+    "regular_price": 69900,
+    "sale_price": null,
+    "on_sale": false,
+    "short_description": "Toute votre routine visage peaux normales ou sèches dans votre Box Hydra Confort Plus : 1 Savon Hydratant ou Nourrissant 1 eau Florale Rose ou Lavande ou votre choix 1 Mousse démaquillante Nuage 2 crèmes visage Jour + Nuit 1 Lotion tonique Pur’Eclat 1 Crème exfoliante visage + 1 Masque Multivitaminé 1 Sérum Jeunesse Hyalu B5 1 Huile de Baobab 1 lips Kiss Me 2 Accessoires (pinceau + Eponge nettoyante)",
+    "description": "",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/Box-Hydra-Confort-Complet-scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/Box-Hydra-Confort-Complet-scaled.jpg"
+    ],
+    "categories": [
+      {
+        "name": "Box",
+        "slug": "box"
+      },
+      {
+        "name": "Box visage",
+        "slug": "box-visage"
+      },
+      {
+        "name": "Hydratation",
+        "slug": "hydratation"
+      }
+    ],
+    "attributes": [],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "Appliquez quotidiennement matin et/ou soir sur une peau propre et sèche en massant délicatement.",
+    "composition": "Formule 100% d'origine naturelle à base de beurre de cacao pur, d'huiles végétales vierges et d'actifs botaniques.",
+    "weight_volume": "100% Naturel",
+    "box_contents": [],
+    "section": "box",
+    "sub_category": "box-hydratation",
+    "also_in_corps": false,
+    "corps_sub_category": null,
+    "is_bestseller": false,
+    "is_featured": false,
+    "skin_types": [
+      "Peaux sèches",
+      "Peaux sensibles",
+      "Teint terne & Taches"
+    ]
+  },
+  {
+    "wc_id": 8658,
+    "name": "Box Hydra Confort Basic",
+    "slug": "box-visage-normal-basic",
+    "type": "box",
+    "price": 31900,
+    "regular_price": 31900,
+    "sale_price": null,
+    "on_sale": false,
+    "short_description": "Les essentiels pour routine visage peaux normales ou sèches dans votre Box Hydra Confort basic : 1 Savon hydratant ou 1 Savon nourrissant 1 Mousse démaquillante 1 Eau florale rose ou Néroli ou de votre choix 1 Lotion tonique Pur’ Eclat 1 Crème Hydra’ Eclat Peau sèche 1 baume à lèvre",
+    "description": "",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/Box-Hydra-Confort-Basic-scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/Box-Hydra-Confort-Basic-scaled.jpg"
+    ],
+    "categories": [
+      {
+        "name": "Box",
+        "slug": "box"
+      },
+      {
+        "name": "Box visage",
+        "slug": "box-visage"
+      },
+      {
+        "name": "Hydratation",
+        "slug": "hydratation"
+      }
+    ],
+    "attributes": [],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "Appliquez quotidiennement matin et/ou soir sur une peau propre et sèche en massant délicatement.",
+    "composition": "Formule 100% d'origine naturelle à base de beurre de cacao pur, d'huiles végétales vierges et d'actifs botaniques.",
+    "weight_volume": "100% Naturel",
+    "box_contents": [],
+    "section": "box",
+    "sub_category": "box-hydratation",
+    "also_in_corps": false,
+    "corps_sub_category": null,
+    "is_bestseller": false,
+    "is_featured": false,
+    "skin_types": [
+      "Peaux sèches",
+      "Peaux sensibles",
+      "Teint terne & Taches"
+    ]
+  },
+  {
+    "wc_id": 8657,
+    "name": "Box Eclat Lumière Plus",
+    "slug": "box-visage-eclat-avance",
+    "type": "box",
+    "price": 71900,
+    "regular_price": 71900,
+    "sale_price": null,
+    "on_sale": false,
+    "short_description": "Toute votre routine visage pour peaux ternes dans votre Box Eclat Lumière Plus : 1 Savon Unifiant ou Illuminateur 1 eau Florale Hamamélis ou Géranium ou votre choix 1 Mousse démaquillante Nuage 2 crèmes visage Jour + Nuit 1 Lotion tonique Pur’Eclat 1 Crème exfoliante visage + 1 Masque Multivitaminé 1 Sérum Lumière AHA+BHA 1 Huile de Busserole ou papaye ou carotte 1 lips Kiss Me 2 Accessoires (pinceau + Eponge nettoyante)",
+    "description": "",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/Box-Eclat-Lumiere-Complet-scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/Box-Eclat-Lumiere-Complet-scaled.jpg"
+    ],
+    "categories": [
+      {
+        "name": "Box",
+        "slug": "box"
+      },
+      {
+        "name": "Box visage",
+        "slug": "box-visage"
+      },
+      {
+        "name": "Eclat",
+        "slug": "eclat"
+      }
+    ],
+    "attributes": [],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "Appliquez quotidiennement matin et/ou soir sur une peau propre et sèche en massant délicatement.",
+    "composition": "Formule 100% d'origine naturelle à base de beurre de cacao pur, d'huiles végétales vierges et d'actifs botaniques.",
+    "weight_volume": "100% Naturel",
+    "box_contents": [],
+    "section": "box",
+    "sub_category": "box-eclat",
+    "also_in_corps": false,
+    "corps_sub_category": null,
+    "is_bestseller": true,
+    "is_featured": true,
+    "skin_types": [
+      "Teint terne & Taches"
+    ]
+  },
+  {
+    "wc_id": 8647,
+    "name": "Box Eclat Lumière basic",
+    "slug": "box-hydratant-basique",
+    "type": "box",
+    "price": 47900,
+    "regular_price": 47900,
+    "sale_price": null,
+    "on_sale": false,
+    "short_description": "Les essentiels d’une routine visage pour peaux ternes dans votre Box Eclat Lumière Basic : 1 Savon Unifiant ou Illuminateur 1 eau Florale Hamamélis ou Géranium ou votre choix 1 Mousse démaquillante Nuage 2 crèmes visage Jour + Nuit 1 Lotion tonique Pur’Eclat 1 Huile de Busserole ou papaye ou carotte 1 lips Kiss Me",
+    "description": "",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/Box-Eclat-Lumiere-Basic-scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/Box-Eclat-Lumiere-Basic-scaled.jpg"
+    ],
+    "categories": [
+      {
+        "name": "Box",
+        "slug": "box"
+      },
+      {
+        "name": "Box visage",
+        "slug": "box-visage"
+      },
+      {
+        "name": "Eclat",
+        "slug": "eclat"
+      }
+    ],
+    "attributes": [],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "Appliquez quotidiennement matin et/ou soir sur une peau propre et sèche en massant délicatement.",
+    "composition": "Formule 100% d'origine naturelle à base de beurre de cacao pur, d'huiles végétales vierges et d'actifs botaniques.",
+    "weight_volume": "100% Naturel",
+    "box_contents": [],
+    "section": "box",
+    "sub_category": "box-hydratation",
+    "also_in_corps": false,
+    "corps_sub_category": null,
+    "is_bestseller": false,
+    "is_featured": false,
+    "skin_types": [
+      "Teint terne & Taches"
+    ]
+  },
+  {
+    "wc_id": 8574,
+    "name": "Eau Florale Citron",
+    "slug": "eau-florale-citron",
+    "type": "simple",
+    "price": 5000,
+    "regular_price": 5900,
+    "sale_price": 5000,
+    "on_sale": true,
+    "short_description": "Purifiant et astringent, l’hydrolat de citron est allié des peaux grasses et à imperfections. Il resserre les pores, ravive et éclaircit les teints ternes. Rafraîchissant, il est utilisé pour limiter les odeurs de transpirations mais aussi utilisé en cuisine Pour peaux mixtes, grasses et ternes 100 % Naturel et sans alcool",
+    "description": "<p><strong>Utilisation</strong> : Après avoir nettoyer de votre visage le soir, imbiber un coton disque de votre hydrolat et appliquer sur tout le visage délicatement en tapotant légèrement.  Vous pouvez aussi vaporiser directement au visage. Votre peau est ainsi rafraîchie et prête à recevoir votre sérum et/ou votre crème hydratante de nuit.</p>\n<p><strong>Composition</strong> : 100 % hydrolat de citron</p>\n<p><b>Contenance</b> : 200 ml</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/CITRON-200ML-2--scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/CITRON-200ML-2--scaled.jpg",
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/10-EAUX-FLORALES-200ML-1-1-scaled.jpg"
+    ],
+    "categories": [
+      {
+        "name": "Lotion",
+        "slug": "lotion-produits-de-soins"
+      },
+      {
+        "name": "Lotions",
+        "slug": "lotions"
+      },
+      {
+        "name": "Produits de soins",
+        "slug": "produits-de-soins"
+      }
+    ],
+    "attributes": [],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "Après avoir nettoyer de votre visage le soir, imbiber un coton disque de votre hydrolat et appliquer sur tout le visage délicatement en tapotant légèrement.  Vous pouvez aussi vaporiser directement au visage. Votre peau est ainsi rafraîchie et prête à recevoir votre sérum et/ou votre crème hydratante de nuit.",
+    "composition": "100 % hydrolat de citron",
+    "weight_volume": "200 ml",
+    "section": "visage",
+    "sub_category": "lotions",
+    "also_in_corps": false,
+    "corps_sub_category": null,
+    "is_bestseller": false,
+    "is_featured": true,
+    "skin_types": [
+      "Peaux mixtes à grasses"
+    ]
+  },
+  {
+    "wc_id": 8569,
+    "name": "Huile Busserole Vierge",
+    "slug": "huile-vierge-de-busserole",
+    "type": "simple",
+    "price": 6000,
+    "regular_price": 6000,
+    "sale_price": null,
+    "on_sale": false,
+    "short_description": "L’huile de graines de busserole est riche en alpha arbutine, qui lui confère des propriétés anti taches pigmentaires. Elle illumine le teint des peaux ternes, atténue les taches et prévient leur apparition. Elle aide à resserrer les pores et améliore le grain de peau Excellente pour les peaux ternes, matures, sensibles et sujettes aux imperfections ou taches pigmentaires. 100 % Naturel et pressée à froid",
+    "description": "<p><strong>Utilisation</strong> : Appliquez votre huile de busserole le soir de préférence après la douche sur peau légèrement humide ou quelques gouttes après sa crème hydratante visage</p>\n<p><strong>Composition</strong> : huile de graines de busserole vierge pressée à froid 100 %</p>\n<p><b>Contenance</b> : 100 ml</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/HUILE-VEGETAL-VIERGE-BUSSEROL-100ML-2-scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/HUILE-VEGETAL-VIERGE-BUSSEROL-100ML-2-scaled.jpg"
+    ],
+    "categories": [
+      {
+        "name": "huiles",
+        "slug": "huiles"
+      },
+      {
+        "name": "Huiles",
+        "slug": "huiles-corps"
+      },
+      {
+        "name": "Huiles de soins",
+        "slug": "huiles-de-soins"
+      },
+      {
+        "name": "Produits de soins",
+        "slug": "produits-de-soins"
+      }
+    ],
+    "attributes": [],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "Appliquez votre huile de busserole le soir de préférence après la douche sur peau légèrement humide ou quelques gouttes après sa crème hydratante visage",
+    "composition": "huile de graines de busserole vierge pressée à froid 100 %",
+    "weight_volume": "100 ml",
+    "section": "visage",
+    "sub_category": "huiles",
+    "also_in_corps": true,
+    "corps_sub_category": "huiles-et-beurres",
+    "is_bestseller": false,
+    "is_featured": false,
+    "skin_types": [
+      "Peaux mixtes à grasses",
+      "Peaux sensibles",
+      "Teint terne & Taches"
+    ]
+  },
+  {
+    "wc_id": 8568,
+    "name": "Sérum Natur’Elixir Lumière",
+    "slug": "naturelixir-lumiere",
+    "type": "simple",
+    "price": 10000,
+    "regular_price": 10000,
+    "sale_price": null,
+    "on_sale": false,
+    "short_description": "Le sérum Natur’Elixir Lumière est un soin ciblé qui favorise l’uniformité du teint grâce à l’association du complexe AHA + BHA et de l’extrait de réglisse. Sa formule enrichie en aloe vera aide à améliorer l’hydratation de votre peau et maintenir son éclat. Votre peau retrouve douceur, souplesse et éclat naturel. 100 % produit d’origine naturel, sans alcool, sans parabens",
+    "description": "<p><strong>Utilisation</strong> : Appliquez uniquement le soir quelques gouttes de votre sérum Lumière avant votre crème hydratante. Massez délicatement jusqu&rsquo;à pénétration complète sans oublier le cou et le décolleté.</p>\n<p><strong>Composition</strong> :Eau désionisée, hydrolats de rose, orange douce, aloe vera gel, complexe AHA/BHA, fucocert®, extrait de mélèze, extrait de réglisse, huile vierge de busserole, glycérine, conservateur, fragrance.</p>\n<p><b>Contenance</b> : 30 ml</p>",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/NATUR-ELIXIR-LUMIERE-30ML-1-scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/NATUR-ELIXIR-LUMIERE-30ML-1-scaled.jpg",
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/3-SERUM-3-1-scaled.jpg"
+    ],
+    "categories": [
+      {
+        "name": "sérum",
+        "slug": "serum"
+      },
+      {
+        "name": "Visage",
+        "slug": "visage"
+      }
+    ],
+    "attributes": [],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "Appliquez uniquement le soir quelques gouttes de votre sérum Lumière avant votre crème hydratante. Massez délicatement jusqu’à pénétration complète sans oublier le cou et le décolleté.",
+    "composition": "Eau désionisée, hydrolats de rose, orange douce, aloe vera gel, complexe AHA/BHA, fucocert®, extrait de mélèze, extrait de réglisse, huile vierge de busserole, glycérine, conservateur, fragrance.",
+    "weight_volume": "30 ml",
+    "section": "visage",
+    "sub_category": "serums",
+    "also_in_corps": false,
+    "corps_sub_category": null,
+    "is_bestseller": false,
+    "is_featured": false,
+    "skin_types": [
+      "Teint terne & Taches"
+    ]
+  },
+  {
+    "wc_id": 8567,
+    "name": "Sérum Natur’Elixir Jeunesse",
+    "slug": "naturelixir-jeunesse-2",
+    "type": "simple",
+    "price": 10000,
+    "regular_price": 10000,
+    "sale_price": null,
+    "on_sale": false,
+    "short_description": "Le sérum Natur’Elixir Jeunesse est un soin ciblé qui aide à maintenir l’hydratation profonde de votre peau grâce à l’association acide hyaluronique + provitamine B5. Elle contribue à lisser votre peau en comblant les ridules, la laissant saine, fraiche et apaisée. 100 % produit d’origine naturel, sans alcool, sans parabens",
+    "description": "<p><strong>Utilisation</strong> : Appliquez matin et soir votre soin Jeunesse sur un visage bien propre avant votre crème hydratante. Massez délicatement par des mouvements circulaires jusqu&rsquo;à pénétration complète sans oublier le cou et le décolleté.</p>\n<p><strong>Composition</strong> :Eau désionisée, hydrolats de rose, géranium, aloe vera bio, acide hyaluronique, provitamine B5, extrait de mélèze, extrait de Centella, huile vierge de baobab, glycérine, conservateur, fragrance.</p>\n<p><b>Contenance</b> : 30 ml</p>",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/NATUR-ELIXIR-JEUNESSE-30ML-1-scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/NATUR-ELIXIR-JEUNESSE-30ML-1-scaled.jpg",
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/3-SERUM-3-1-scaled.jpg"
+    ],
+    "categories": [
+      {
+        "name": "sérum",
+        "slug": "serum"
+      },
+      {
+        "name": "Visage",
+        "slug": "visage"
+      }
+    ],
+    "attributes": [],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "Appliquez matin et soir votre soin Jeunesse sur un visage bien propre avant votre crème hydratante. Massez délicatement par des mouvements circulaires jusqu’à pénétration complète sans oublier le cou et le décolleté.",
+    "composition": "Eau désionisée, hydrolats de rose, géranium, aloe vera bio, acide hyaluronique, provitamine B5, extrait de mélèze, extrait de Centella, huile vierge de baobab, glycérine, conservateur, fragrance.",
+    "weight_volume": "30 ml",
+    "section": "visage",
+    "sub_category": "serums",
+    "also_in_corps": false,
+    "corps_sub_category": null,
+    "is_bestseller": false,
+    "is_featured": false,
+    "skin_types": [
+      "Tous types de peaux"
+    ]
+  },
+  {
+    "wc_id": 8561,
+    "name": "Crème Hydra’Eclat – Mixtes à Grasses",
+    "slug": "creme-visage-jour-hydraeclat-peaux-mixtes-a-grasses",
+    "type": "simple",
+    "price": 9900,
+    "regular_price": 9900,
+    "sale_price": null,
+    "on_sale": false,
+    "short_description": "Hydra’ Eclat est une crème visage légère à base d’huile de jojoba et enrichie en aloe vera , niacinamide et zinc pour hydrater, réguler votre production de sébum tout en laissant votre peau douce, souple et confortable. Grâce à sa texture fluide et son fini non gras, elle pénètre facilement la peau. Votre peau est hydratée et embellie 100 % produit d’origine naturelle, sans alcool, sans parabens",
+    "description": "<p><strong>Utilisation</strong> : Appliquez matin et/ou soir votre soin <strong>Hydra&rsquo;Eclat</strong> sur un visage bien propre. Massez délicatement par des mouvements circulaires jusqu&rsquo;à pénétration complète</p>\n<p><strong>Composition</strong> : Eau désionisée, hydrolat de rose, hydrolat de palmarosa, gel d&rsquo;aloe vera, huile vierge de jojoba, niacinamide, extrait de saule, zinc, extrait de réglisse, vitamine E, conservateur, huile essentielle de lavande, fragrance.</p>\n<p><b>Contenance</b> : 50 ml</p>",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/HYDRA-ECLAT-CREME-PG--scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/HYDRA-ECLAT-CREME-PG--scaled.jpg",
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/CREME-VISAGE-2-2-scaled.jpg"
+    ],
+    "categories": [
+      {
+        "name": "Crèmes",
+        "slug": "cremes"
+      }
+    ],
+    "attributes": [],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "Appliquez matin et/ou soir votre soin",
+    "composition": "Eau désionisée, hydrolat de rose, hydrolat de palmarosa, gel d’aloe vera, huile vierge de jojoba, niacinamide, extrait de saule, zinc, extrait de réglisse, vitamine E, conservateur, huile essentielle de lavande, fragrance.",
+    "weight_volume": "50 ml",
+    "section": "visage",
+    "sub_category": "cremes",
+    "also_in_corps": false,
+    "corps_sub_category": null,
+    "is_bestseller": false,
+    "is_featured": false,
+    "skin_types": [
+      "Peaux mixtes à grasses",
+      "Teint terne & Taches"
+    ]
+  },
+  {
+    "wc_id": 8544,
+    "name": "Sérum Natur’Elixir Anti Imperfections",
+    "slug": "naturelixir-anti-imperfections",
+    "type": "simple",
+    "price": 10000,
+    "regular_price": 10000,
+    "sale_price": null,
+    "on_sale": false,
+    "short_description": "Le sérum Natur’Elixir Anti imperfections est un soin complet qui aide à réduire les imperfections grâce à son action ciblée. L’association niacinamide + zinc contribue à resserrer les pores pour laisser une peau saine et plus nette. 100 % produit d’origine naturel, sans alcool, sans parabens",
+    "description": "<p><strong>Utilisation</strong> : Appliquez matin et soir votre soin Anti Imperfections sur un visage bien propre avant votre crème hydratante. Massez délicatement par des mouvements circulaires jusqu&rsquo;à pénétration complète.</p>\n<p><strong>Composition</strong> :Eau désionisée, hydrolats de rose, tea tree, palmarosa, aloe vera gel, niacinamide, Zinc,  provitamine B5, extrait de mélèze, extrait de centella, huile de jojoba, glycérine, conservateur, fragrance.</p>\n<p><b>Contenance</b> : 30 ml</p>",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/NATUR-ELIXIR-ANTI-IMPERFECTION-30ML-1-scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/NATUR-ELIXIR-ANTI-IMPERFECTION-30ML-1-scaled.jpg",
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/3-SERUM-3-1-scaled.jpg"
+    ],
+    "categories": [
+      {
+        "name": "sérum",
+        "slug": "serum"
+      },
+      {
+        "name": "Visage",
+        "slug": "visage"
+      }
+    ],
+    "attributes": [],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "Appliquez matin et soir votre soin Anti Imperfections sur un visage bien propre avant votre crème hydratante. Massez délicatement par des mouvements circulaires jusqu’à pénétration complète.",
+    "composition": "Eau désionisée, hydrolats de rose, tea tree, palmarosa, aloe vera gel, niacinamide, Zinc,  provitamine B5, extrait de mélèze, extrait de centella, huile de jojoba, glycérine, conservateur, fragrance.",
+    "weight_volume": "30 ml",
+    "section": "visage",
+    "sub_category": "serums",
+    "also_in_corps": false,
+    "corps_sub_category": null,
+    "is_bestseller": false,
+    "is_featured": false,
+    "skin_types": [
+      "Peaux mixtes à grasses"
+    ]
+  },
+  {
+    "wc_id": 8538,
+    "name": "Crème Hydra’Eclat – Normales à Mixtes",
+    "slug": "creme-visage-jour",
+    "type": "simple",
+    "price": 9900,
+    "regular_price": 9900,
+    "sale_price": null,
+    "on_sale": false,
+    "short_description": "Hydra’ Eclat est une crème visage à base d’huile d’abricot et enrichie en niacinamide et provitamine B5 pour hydrater, lisser votre peau la laissant douce, souple et confortable. Grâce à sa texture crémeuse et son fini non gras, elle pénètre facilement la peau. Votre peau est hydratée et embellie 100 % produits d’origine naturelle, sans alcool, sans parabens",
+    "description": "<p><strong>Utilisation</strong> : Appliquez matin et/ou soir votre soin <strong>Hydra&rsquo;Eclat</strong> sur un visage bien propre. Massez délicatement par des mouvements circulaires jusqu&rsquo;à pénétration complète</p>\n<p><strong>Composition</strong> : Eau désionisée, hydrolat de rose, aloe vera, huile vierge d’abricot, niacinamide, extrait de saule, provitamine B5, extrait de réglisse, vitamine E, conservateur, huile essentielle de lavande, fragrance.</p>\n<p><b>Contenance</b> : 50 ml</p>",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/HYDRA-ECLAT-CREME-PN-scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/HYDRA-ECLAT-CREME-PN-scaled.jpg",
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/CREME-VISAGE-2-2-scaled.jpg"
+    ],
+    "categories": [
+      {
+        "name": "Crèmes",
+        "slug": "cremes"
+      }
+    ],
+    "attributes": [],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "Appliquez matin et/ou soir votre soin",
+    "composition": "Eau désionisée, hydrolat de rose, aloe vera, huile vierge d’abricot, niacinamide, extrait de saule, provitamine B5, extrait de réglisse, vitamine E, conservateur, huile essentielle de lavande, fragrance.",
+    "weight_volume": "50 ml",
+    "section": "visage",
+    "sub_category": "cremes",
+    "also_in_corps": false,
+    "corps_sub_category": null,
+    "is_bestseller": true,
+    "is_featured": true,
+    "skin_types": [
+      "Peaux mixtes à grasses",
+      "Teint terne & Taches"
+    ]
+  },
+  {
+    "wc_id": 8537,
+    "name": "Crème Nuit Nutri’Eclat",
+    "slug": "creme-visage-nuit",
+    "type": "simple",
+    "price": 11500,
+    "regular_price": 11900,
+    "sale_price": 11500,
+    "on_sale": true,
+    "short_description": "Nutri’Eclat est une crème visage formulée aux acides de fruits qui laisse votre peau nourrie, adoucie, souple et confortable. Grâce à sa texture onctueuse, elle pénètre facilement la peau sans laisser de film gras. Enrichie en extraits de saule et de réglisse, elle vous aide à estomper vos tâches et l’hyperpigmentation. Votre peau est hydratée et lumineuse 100 % produit d’origine naturelle, sans alcool, sans parabens",
+    "description": "<p><strong>Utilisation</strong> : Appliquez uniquement le soir votre soin  Nutri&rsquo;Eclat sur un visage bien propre. Massez délicatement par des mouvements circulaires jusqu&rsquo;à pénétration complète.</p>\n<p><strong>Composition</strong> : Eau désionisée, eaux florales de rose, orange douce, aloe vera, huile vierge d&rsquo;abricot, complexe AHA, extrait de saule, Fucocert<sup>®</sup>, extrait de mélèze, extrait de réglisse, vitamine E, conservateur, fragrance</p>\n<p><b>Contenance</b> : 50 ml</p>",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/NUTRI-ECLAT-CV-NUIT-50G-1-scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/NUTRI-ECLAT-CV-NUIT-50G-1-scaled.jpg",
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/CREME-VISAGE-2-2-scaled.jpg"
+    ],
+    "categories": [
+      {
+        "name": "Crèmes",
+        "slug": "cremes"
+      }
+    ],
+    "attributes": [],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "Appliquez uniquement le soir votre soin  Nutri’Eclat sur un visage bien propre. Massez délicatement par des mouvements circulaires jusqu’à pénétration complète.",
+    "composition": "Eau désionisée, eaux florales de rose, orange douce, aloe vera, huile vierge d’abricot, complexe AHA, extrait de saule, Fucocert",
+    "weight_volume": "50 ml",
+    "section": "visage",
+    "sub_category": "cremes",
+    "also_in_corps": false,
+    "corps_sub_category": null,
+    "is_bestseller": false,
+    "is_featured": true,
+    "skin_types": [
+      "Teint terne & Taches"
+    ]
+  },
+  {
+    "wc_id": 8234,
+    "name": "Huile massage Energy",
+    "slug": "huile-massage-energy",
+    "type": "simple",
+    "price": 6500,
+    "regular_price": 8000,
+    "sale_price": 6500,
+    "on_sale": true,
+    "short_description": "L’huile de massage Energy est un cocktail qui va stimuler et réveiller votre corps. Riche en huiles essentielles de menthe poivrée, eucalyptus citronné, elle va revitaliser et apporter du dynamisme à votre massage grâce son odeur d’agrume douce et fraîche. Votre peau est douce, soyeuse et délicatement parfumée. 100 % Naturel",
+    "description": "<p><strong>Utilisation</strong>: Versez quelques gouttes de Energy dans le creux de votre main. Ensuite, frottez les paumes de vos mains l&rsquo;une contre l&rsquo;autre, pour mieux la répartir. Appliquez l’huile Energy sur la zone du corps que vous souhaitez masser.</p>\n<p><strong>Composition</strong> : huiles vierges abricot, raisin, baobab, huiles essentielles de menthe poivrée, eucalyptus citronné, orange douce, Vitamine E.</p>\n<p><b>Contenance</b> : 100 ml</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/ENERGIE-1-scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/ENERGIE-1-scaled.jpg"
+    ],
+    "categories": [
+      {
+        "name": "Huiles",
+        "slug": "huiles-corps"
+      },
+      {
+        "name": "Huiles de soins",
+        "slug": "huiles-de-soins"
+      },
+      {
+        "name": "Produits de soins",
+        "slug": "produits-de-soins"
+      }
+    ],
+    "attributes": [],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "Versez quelques gouttes de Energy dans le creux de votre main. Ensuite, frottez les paumes de vos mains l’une contre l’autre, pour mieux la répartir. Appliquez l’huile Energy sur la zone du corps que vous souhaitez masser.",
+    "composition": "huiles vierges abricot, raisin, baobab, huiles essentielles de menthe poivrée, eucalyptus citronné, orange douce, Vitamine E.",
+    "weight_volume": "100 ml",
+    "section": "corps",
+    "sub_category": "huiles-et-beurres",
+    "also_in_corps": false,
+    "corps_sub_category": null,
+    "is_bestseller": false,
+    "is_featured": true,
+    "skin_types": [
+      "Peaux mixtes à grasses"
+    ]
+  },
+  {
+    "wc_id": 8233,
+    "name": "Huile massage Xtasya sensuelle",
+    "slug": "huile-massage-xtasya-aphrodisiaque",
+    "type": "simple",
+    "price": 7000,
+    "regular_price": 8000,
+    "sale_price": 7000,
+    "on_sale": true,
+    "short_description": "A base d’Ylang Ylang, néroli et gingembre, connus pour leurs propriétés aphrodisiaques, Xtasya huile de massage aphrodisiaque vous transporte dans un rituel de détente et de sensualité. Elle hydrate, détend et évacue la tension pour un moment apaisant Votre peau est douce, soyeuse et délicatement parfumée. 100 % Naturel",
+    "description": "<p><strong>Utilisation</strong>: Versez quelques gouttes de Xtasya dans le creux de votre main. Ensuite, frottez les paumes de vos mains l&rsquo;une contre l&rsquo;autre, pour mieux la répartir. Appliquez l’huile Xtasya sur la zone du corps que vous souhaitez masser. Peut être aussi utiliser le soir comme huile de soin après le bain sur peau légèrement humide.</p>\n<p><strong>Composition</strong> : huiles vierges abricot, raisin, baobab, huiles essentielles ylang ylang, néroli, gingembre, Vitamine E.</p>\n<p><b>Contenance</b> : 100 ml</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/XYTASIA-1-scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/XYTASIA-1-scaled.jpg"
+    ],
+    "categories": [
+      {
+        "name": "Huiles",
+        "slug": "huiles-corps"
+      },
+      {
+        "name": "Huiles de soins",
+        "slug": "huiles-de-soins"
+      },
+      {
+        "name": "Produits de soins",
+        "slug": "produits-de-soins"
+      }
+    ],
+    "attributes": [],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "Versez quelques gouttes de Xtasya dans le creux de votre main. Ensuite, frottez les paumes de vos mains l’une contre l’autre, pour mieux la répartir. Appliquez l’huile Xtasya sur la zone du corps que vous souhaitez masser. Peut être aussi utiliser le soir comme huile de soin après le bain sur peau légèrement humide.",
+    "composition": "huiles vierges abricot, raisin, baobab, huiles essentielles ylang ylang, néroli, gingembre, Vitamine E.",
+    "weight_volume": "100 ml",
+    "section": "corps",
+    "sub_category": "huiles-et-beurres",
+    "also_in_corps": false,
+    "corps_sub_category": null,
+    "is_bestseller": false,
+    "is_featured": true,
+    "skin_types": [
+      "Peaux sensibles"
+    ]
+  },
+  {
+    "wc_id": 8189,
+    "name": "Huile Papaye Vierge",
+    "slug": "huile-vierge-papaye",
+    "type": "simple",
+    "price": 6000,
+    "regular_price": 6000,
+    "sale_price": null,
+    "on_sale": false,
+    "short_description": "L’huile de graines de papaye est riche en vitamines, antioxydants et nutriments pour revitaliser et protéger la peau . Riche en papaïnes, elle possède d’excellentes propriétés exfoliantes pour les peaux ternes, matures, et sujettes aux imperfections. Votre peau retrouve tout son éclat et sa souplesse. 100 % Naturel et pressée à froid",
+    "description": "<p><strong>Utilisation</strong> : Appliquez votre huile de papaye le soir de préférence après la douche sur peau légèrement humide ou quelques gouttes après sa crème hydratante visage</p>\n<p><strong>Composition</strong> : huile de graines de papaye vierge pressée à froid 100 %</p>\n<p><b>Contenance</b> : 100 ml</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/HUILE-VEGETAL-VIERGE-PAPAYE-100ML-scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/HUILE-VEGETAL-VIERGE-PAPAYE-100ML-scaled.jpg",
+      "https://naturdermcosmetics.com/wp-content/uploads/2024/05/c54320a4-19ca-47f9-8b29-c1c987459243.png"
+    ],
+    "categories": [
+      {
+        "name": "Huiles",
+        "slug": "huiles-corps"
+      },
+      {
+        "name": "huiles",
+        "slug": "huiles"
+      },
+      {
+        "name": "Produits de soins",
+        "slug": "produits-de-soins"
+      }
+    ],
+    "attributes": [],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "Appliquez votre huile de papaye le soir de préférence après la douche sur peau légèrement humide ou quelques gouttes après sa crème hydratante visage",
+    "composition": "huile de graines de papaye vierge pressée à froid 100 %",
+    "weight_volume": "100 ml",
+    "section": "visage",
+    "sub_category": "huiles",
+    "also_in_corps": true,
+    "corps_sub_category": "huiles-et-beurres",
+    "is_bestseller": false,
+    "is_featured": false,
+    "skin_types": [
+      "Peaux mixtes à grasses",
+      "Teint terne & Taches"
+    ]
+  },
+  {
+    "wc_id": 8184,
+    "name": "Huile Carotte Vierge",
+    "slug": "huile-vierge-carotte",
+    "type": "simple",
+    "price": 5400,
+    "regular_price": 6000,
+    "sale_price": 5400,
+    "on_sale": true,
+    "short_description": "L’huile de graines de carotte est riche en beta carotènes, pro vitamine A pour nourrir et protéger la peau des agressions extérieures. Excellente pour les peaux ternes, matures, sensibles et sujettes aux imperfections pour un effet bonne mine et éclat. 100 % Naturel et pressée à froid",
+    "description": "<p><strong>Utilisation</strong> : Appliquez votre huile de carotte le soir de préférence après la douche sur peau légèrement humide ou quelques gouttes après sa crème hydratante visage</p>\n<p><strong>Composition</strong> : huile de graines de carotte vierge pressée à froid 100 %</p>\n<p><b>Contenance</b> : 100 ml</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/HUILE-VEGETAL-VIERGE-CAROTTE-100ML-1-scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/HUILE-VEGETAL-VIERGE-CAROTTE-100ML-1-scaled.jpg"
+    ],
+    "categories": [
+      {
+        "name": "Huiles",
+        "slug": "huiles-corps"
+      },
+      {
+        "name": "huiles",
+        "slug": "huiles"
+      },
+      {
+        "name": "Produits de soins",
+        "slug": "produits-de-soins"
+      }
+    ],
+    "attributes": [],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "Appliquez votre huile de carotte le soir de préférence après la douche sur peau légèrement humide ou quelques gouttes après sa crème hydratante visage",
+    "composition": "huile de graines de carotte vierge pressée à froid 100 %",
+    "weight_volume": "100 ml",
+    "section": "visage",
+    "sub_category": "huiles",
+    "also_in_corps": true,
+    "corps_sub_category": "huiles-et-beurres",
+    "is_bestseller": false,
+    "is_featured": true,
+    "skin_types": [
+      "Peaux mixtes à grasses",
+      "Peaux sensibles",
+      "Teint terne & Taches"
+    ]
+  },
+  {
+    "wc_id": 7916,
+    "name": "Eponge Démaquillante Visage",
+    "slug": "eponge-demaquillante-visage",
+    "type": "simple",
+    "price": 1000,
+    "regular_price": 1000,
+    "sale_price": null,
+    "on_sale": false,
+    "short_description": "Eponge en cellulose naturelle ultra douce, parfaite pour nettoyer le visage et enlever vos soins visage masque ou gommage. Sa surface douce et poreuse permet d’enlever efficacement les traces de maquillage et les résidus de masque tout en exerçant un massage exfoliant efficace. Adaptée pour tous types de peaux",
+    "description": "<p><strong>Utilisation</strong> : Mouiller votre éponge puis passer la délicatement sur votre visage pour retirer soit les produits de soin ( gommage /masque) ou votre maquillage. Elle peut être aussi utiliser avec votre nettoyant visage habituel. Rincer votre visage.</p>\n<p><strong>Conseils entretien</strong> : Rincer soigneusement l’éponge après utilisation. Essorer et sécher là loin de toute source de chaleur afin de conserver longtemps toute sa souplesse.</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2023/05/Alibaba1548583571.png",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2023/05/Alibaba1548583571.png",
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/EPONGE-3-scaled.jpg"
+    ],
+    "categories": [
+      {
+        "name": "Accessoires",
+        "slug": "accessoires"
+      },
+      {
+        "name": "Accessoires",
+        "slug": "accessoires-visage"
+      },
+      {
+        "name": "Produits de soins",
+        "slug": "produits-de-soins"
+      }
+    ],
+    "attributes": [],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "Mouiller votre éponge puis passer la délicatement sur votre visage pour retirer soit les produits de soin ( gommage /masque) ou votre maquillage. Elle peut être aussi utiliser avec votre nettoyant visage habituel. Rincer votre visage.",
+    "composition": "Formule 100% d'origine naturelle à base de beurre de cacao pur, d'huiles végétales vierges et d'actifs botaniques.",
+    "weight_volume": "100% Naturel",
+    "section": "visage",
+    "sub_category": "accessoires",
+    "also_in_corps": false,
+    "corps_sub_category": null,
+    "is_bestseller": false,
+    "is_featured": false,
+    "skin_types": [
+      "Tous types de peaux"
+    ]
+  },
+  {
+    "wc_id": 7894,
+    "name": "Pinceau Silicone masque",
+    "slug": "pinceau-applicateur-silicone",
+    "type": "variable",
+    "price": 1000,
+    "regular_price": 1000,
+    "sale_price": null,
+    "on_sale": false,
+    "short_description": "Pinceau soin en silicone doux, flexible pour aider à l’application comme une pro de vos masques ou gommages de façon hygiénique, lisse et uniforme. Couleurs Disponibles : Blanc, Jaune",
+    "description": "<p style=\"text-align: left\"><b>Utilisation </b>: Prélever  votre masque ou gommage avec le pinceau. Appliquer du centre du visage vers l’extérieur en lissant la matière pour un rendu homogène.</p>\n<p><strong>Conseils de nettoyage : </strong>Bien nettoyer après chaque utilisation à l’eau et au savon. Séchage ultra rapide garanti.</p>\n<p>&nbsp;</p>",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/PINCEAU-1-scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/PINCEAU-1-scaled.jpg",
+      "https://naturdermcosmetics.com/wp-content/uploads/2023/05/Alibaba876351863.png"
+    ],
+    "categories": [
+      {
+        "name": "Accessoires",
+        "slug": "accessoires"
+      },
+      {
+        "name": "Accessoires",
+        "slug": "accessoires-visage"
+      },
+      {
+        "name": "Produits de soins",
+        "slug": "produits-de-soins"
+      }
+    ],
+    "attributes": [
+      {
+        "name": "Couleur",
+        "options": [
+          "Blanc",
+          "Jaune"
+        ],
+        "prices": {
+          "Blanc": 1000,
+          "Jaune": 1000
+        }
+      }
+    ],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "Prélever  votre masque ou gommage avec le pinceau. Appliquer du centre du visage vers l’extérieur en lissant la matière pour un rendu homogène.",
+    "composition": "Formule 100% d'origine naturelle à base de beurre de cacao pur, d'huiles végétales vierges et d'actifs botaniques.",
+    "weight_volume": "100% Naturel",
+    "section": "visage",
+    "sub_category": "accessoires",
+    "also_in_corps": false,
+    "corps_sub_category": null,
+    "is_bestseller": true,
+    "is_featured": true,
+    "skin_types": [
+      "Tous types de peaux"
+    ]
+  },
+  {
+    "wc_id": 7832,
+    "name": "Eau Florale Hamamelis",
+    "slug": "eau-florale-hamamelis",
+    "type": "simple",
+    "price": 5900,
+    "regular_price": 5900,
+    "sale_price": null,
+    "on_sale": false,
+    "short_description": "Astringent, purifiant et tonifiant, l’hydrolat d’hamamélis resserre les pores et raffermit la peau. Calmant, il est excellent pour apaiser les irritations, démangeaisons, rougeurs et les coups de soleil. Peaux grasses, à imperfections, sensibles et atopiques 100 % Naturel et sans alcool",
+    "description": "<p><strong>Utilisation</strong> : Après avoir nettoyer de votre visage (matin et soir), imbiber un coton disque de votre hydrolat et appliquer sur tout le visage délicatement en tapotant légèrement.  Vous pouvez aussi vaporiser directement au visage. Votre peau est ainsi rafraîchie et prête à recevoir votre sérum et/ou votre crème hydratante.</p>\n<p><strong>Composition</strong> : 100 % hydrolat d&rsquo;hamamélis ( Witch Hazel)</p>\n<p><b>Contenance</b> : 200 ml</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/HAMAMELIS-WHIST-HAZEL-200ML-1-scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/HAMAMELIS-WHIST-HAZEL-200ML-1-scaled.jpg",
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/10-EAUX-FLORALES-200ML-1-1-scaled.jpg"
+    ],
+    "categories": [
+      {
+        "name": "Lotion",
+        "slug": "lotion-produits-de-soins"
+      },
+      {
+        "name": "Lotions",
+        "slug": "lotions"
+      },
+      {
+        "name": "Produits de soins",
+        "slug": "produits-de-soins"
+      },
+      {
+        "name": "Visage",
+        "slug": "visage"
+      }
+    ],
+    "attributes": [],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "Après avoir nettoyer de votre visage (matin et soir), imbiber un coton disque de votre hydrolat et appliquer sur tout le visage délicatement en tapotant légèrement.  Vous pouvez aussi vaporiser directement au visage. Votre peau est ainsi rafraîchie et prête à recevoir votre sérum et/ou votre crème hydratante.",
+    "composition": "100 % hydrolat d’hamamélis ( Witch Hazel)",
+    "weight_volume": "200 ml",
+    "section": "visage",
+    "sub_category": "lotions",
+    "also_in_corps": false,
+    "corps_sub_category": null,
+    "is_bestseller": false,
+    "is_featured": false,
+    "skin_types": [
+      "Peaux mixtes à grasses",
+      "Peaux sensibles"
+    ]
+  },
+  {
+    "wc_id": 7831,
+    "name": "Eau Florale Géranium",
+    "slug": "eau-florale-geranium",
+    "type": "simple",
+    "price": 5000,
+    "regular_price": 5900,
+    "sale_price": 5000,
+    "on_sale": true,
+    "short_description": "Purifiant et astringent, l’hydrolat de géranium est un équilibrant cutané. Il resserre les pores et ravive les teints ternes. Rafraîchissant et calmant, il est aussi utilisé pour apaiser les irritations, démangeaisons et les coups de soleil. Pour peaux grasses, ternes et irritées 100 % Naturel et sans alcool",
+    "description": "<p><strong>Utilisation</strong> : Après avoir nettoyer de votre visage (matin et soir), imbiber un coton disque de votre hydrolat et appliquer sur tout le visage délicatement en tapotant légèrement.  Vous pouvez aussi vaporiser directement au visage. Votre peau est ainsi rafraîchie et prête à recevoir votre sérum et/ou votre crème hydratante.</p>\n<p><strong>Composition</strong> : 100 % hydrolat de géranium</p>\n<p><b>Contenance</b> : 200 ml</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/GERANIUM-200ML-1-scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/GERANIUM-200ML-1-scaled.jpg",
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/10-EAUX-FLORALES-200ML-1-1-scaled.jpg"
+    ],
+    "categories": [
+      {
+        "name": "Lotion",
+        "slug": "lotion-produits-de-soins"
+      },
+      {
+        "name": "Lotions",
+        "slug": "lotions"
+      },
+      {
+        "name": "Produits de soins",
+        "slug": "produits-de-soins"
+      }
+    ],
+    "attributes": [],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "Après avoir nettoyer de votre visage (matin et soir), imbiber un coton disque de votre hydrolat et appliquer sur tout le visage délicatement en tapotant légèrement.  Vous pouvez aussi vaporiser directement au visage. Votre peau est ainsi rafraîchie et prête à recevoir votre sérum et/ou votre crème hydratante.",
+    "composition": "100 % hydrolat de géranium",
+    "weight_volume": "200 ml",
+    "section": "visage",
+    "sub_category": "lotions",
+    "also_in_corps": false,
+    "corps_sub_category": null,
+    "is_bestseller": false,
+    "is_featured": true,
+    "skin_types": [
+      "Peaux mixtes à grasses"
+    ]
+  },
+  {
+    "wc_id": 7829,
+    "name": "Eau Florale Armoise (Artemesia)",
+    "slug": "eau-florale-armoise",
+    "type": "simple",
+    "price": 5000,
+    "regular_price": 5900,
+    "sale_price": 5000,
+    "on_sale": true,
+    "short_description": "Purifiante, l’eau florale d’armoise (artémésia) est très bénéfique dans les soins anti acnés et diverses affections cutanées. Calmante, l’armoise est utilisée pour apaiser les irritations, démangeaisons, éruptions, rougeurs et les coups de soleil. Peaux acnéiques, grasses, à imperfections et sensibles 100 % Naturel et sans alcool",
+    "description": "<p><strong>Utilisation</strong> : Après avoir nettoyer de votre visage (matin et soir), imbiber un coton disque de votre hydrolat et appliquer sur tout le visage délicatement en tapotant légèrement.  Vous pouvez aussi vaporiser directement au visage. Votre peau est ainsi rafraîchie et prête à recevoir votre sérum et/ou votre crème hydratante.</p>\n<p><strong>Composition</strong> : 100 % hydrolat d&rsquo;armoise ( Artemesia)</p>\n<p><b>Contenance</b> : 200 ml</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/ARMOISE-MUGWORST-200ML-1-scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/ARMOISE-MUGWORST-200ML-1-scaled.jpg",
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/10-EAUX-FLORALES-200ML-1-1-scaled.jpg"
+    ],
+    "categories": [
+      {
+        "name": "Lotion",
+        "slug": "lotion-produits-de-soins"
+      },
+      {
+        "name": "Lotions",
+        "slug": "lotions"
+      },
+      {
+        "name": "Produits de soins",
+        "slug": "produits-de-soins"
+      },
+      {
+        "name": "Visage",
+        "slug": "visage"
+      }
+    ],
+    "attributes": [],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "Après avoir nettoyer de votre visage (matin et soir), imbiber un coton disque de votre hydrolat et appliquer sur tout le visage délicatement en tapotant légèrement.  Vous pouvez aussi vaporiser directement au visage. Votre peau est ainsi rafraîchie et prête à recevoir votre sérum et/ou votre crème hydratante.",
+    "composition": "100 % hydrolat d’armoise ( Artemesia)",
+    "weight_volume": "200 ml",
+    "section": "visage",
+    "sub_category": "lotions",
+    "also_in_corps": false,
+    "corps_sub_category": null,
+    "is_bestseller": false,
+    "is_featured": true,
+    "skin_types": [
+      "Peaux mixtes à grasses",
+      "Peaux sensibles"
+    ]
+  },
+  {
+    "wc_id": 7815,
+    "name": "Eau Florale Tea Tree",
+    "slug": "eau-florale-tea-tree",
+    "type": "simple",
+    "price": 5900,
+    "regular_price": 5900,
+    "sale_price": null,
+    "on_sale": false,
+    "short_description": "Purifiant et tonifiant, l’hydrolat de tea tree assainit, resserre les pores et revigore les peaux ternes. En soin bien-être pour ses propriétés anti infectieuses ou en bain de bouche pour les petites affections. Pour peaux mixtes, grasses et acnéiques 100 % Naturel et sans alcool",
+    "description": "<p><strong>Utilisation</strong> : Après avoir nettoyer de votre visage (matin et soir), imbiber un coton disque de votre hydrolat et appliquer sur tout le visage délicatement en tapotant légèrement.  Vous pouvez aussi vaporiser directement au visage. Votre peau est ainsi rafraîchie et prête à recevoir votre sérum et/ou votre crème hydratante.</p>\n<p><strong>Composition</strong> : 100 % hydrolat de tea tree</p>\n<p><b>Contenance</b> : 200 ml</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/TEA-TREE-200ML-3-scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/TEA-TREE-200ML-3-scaled.jpg",
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/10-EAUX-FLORALES-200ML-1-1-scaled.jpg"
+    ],
+    "categories": [
+      {
+        "name": "Lotion",
+        "slug": "lotion-produits-de-soins"
+      },
+      {
+        "name": "Lotions",
+        "slug": "lotions"
+      },
+      {
+        "name": "Produits de soins",
+        "slug": "produits-de-soins"
+      }
+    ],
+    "attributes": [],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "Après avoir nettoyer de votre visage (matin et soir), imbiber un coton disque de votre hydrolat et appliquer sur tout le visage délicatement en tapotant légèrement.  Vous pouvez aussi vaporiser directement au visage. Votre peau est ainsi rafraîchie et prête à recevoir votre sérum et/ou votre crème hydratante.",
+    "composition": "100 % hydrolat de tea tree",
+    "weight_volume": "200 ml",
+    "section": "visage",
+    "sub_category": "lotions",
+    "also_in_corps": false,
+    "corps_sub_category": null,
+    "is_bestseller": false,
+    "is_featured": false,
+    "skin_types": [
+      "Peaux mixtes à grasses"
+    ]
+  },
+  {
+    "wc_id": 7814,
+    "name": "Eau Florale Menthe Poivrée",
+    "slug": "eau-florale-menthe-poivree",
+    "type": "simple",
+    "price": 5900,
+    "regular_price": 5900,
+    "sale_price": null,
+    "on_sale": false,
+    "short_description": "Purifiant, tonifiant et astringent, l’hydrolat de menthe poivrée resserre les pores et ravive les teints ternes. Rafraîchissant et calmant, il est aussi utilisé pour apaiser les irritations, démangeaisons et les coups de soleil. Egalement en soin bien être pour les transpirations excessives Pour peaux grasses, ternes et irritées 100 % Naturel et sans alcool",
+    "description": "<p><strong>Utilisation</strong> : Après avoir nettoyer de votre visage (matin et soir), imbiber un coton disque de votre hydrolat et appliquer sur tout le visage délicatement en tapotant légèrement.  Vous pouvez aussi vaporiser directement au visage. Votre peau est ainsi rafraîchie et prête à recevoir votre sérum et/ou votre crème hydratante.</p>\n<p><strong>Composition</strong> : 100 % hydrolat de menthe poivrée</p>\n<p><b>Contenance</b> : 200 ml</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/MENTHE-POIVRE-200ML-scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/MENTHE-POIVRE-200ML-scaled.jpg",
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/10-EAUX-FLORALES-200ML-1-1-scaled.jpg"
+    ],
+    "categories": [
+      {
+        "name": "Lotion",
+        "slug": "lotion-produits-de-soins"
+      },
+      {
+        "name": "Lotions",
+        "slug": "lotions"
+      },
+      {
+        "name": "Produits de soins",
+        "slug": "produits-de-soins"
+      }
+    ],
+    "attributes": [],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "Après avoir nettoyer de votre visage (matin et soir), imbiber un coton disque de votre hydrolat et appliquer sur tout le visage délicatement en tapotant légèrement.  Vous pouvez aussi vaporiser directement au visage. Votre peau est ainsi rafraîchie et prête à recevoir votre sérum et/ou votre crème hydratante.",
+    "composition": "100 % hydrolat de menthe poivrée",
+    "weight_volume": "200 ml",
+    "section": "visage",
+    "sub_category": "lotions",
+    "also_in_corps": false,
+    "corps_sub_category": null,
+    "is_bestseller": false,
+    "is_featured": false,
+    "skin_types": [
+      "Peaux mixtes à grasses"
+    ]
+  },
+  {
+    "wc_id": 7812,
+    "name": "Eau Florale Néroli",
+    "slug": "eau-florale-neroli",
+    "type": "simple",
+    "price": 5000,
+    "regular_price": 5900,
+    "sale_price": 5000,
+    "on_sale": true,
+    "short_description": "De son sublime parfum fruité, l’eau florale de Néroli apaise, adoucit et rafraichit la peau. Régénérante et unifiante, elle redonne lumière et éclat aux peaux ternies. Peaux sèches, délicates, ternes, matures 100 % Naturel et sans alcool",
+    "description": "<p><strong>Utilisation</strong> : Après avoir nettoyer de votre visage (matin et soir), imbiber un coton disque de votre hydrolat et appliquer sur tout le visage délicatement en tapotant légèrement.  Vous pouvez aussi vaporiser directement au visage. Votre peau est ainsi rafraîchie et prête à recevoir votre sérum et/ou votre crème hydratante.</p>\n<p><strong>Composition</strong> : 100 % hydrolat de néroli</p>\n<p><b>Contenance</b> : 200 ml</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/NEROLI-200ML-1-scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/NEROLI-200ML-1-scaled.jpg",
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/10-EAUX-FLORALES-200ML-1-1-scaled.jpg"
+    ],
+    "categories": [
+      {
+        "name": "Lotion",
+        "slug": "lotion-produits-de-soins"
+      },
+      {
+        "name": "Lotions",
+        "slug": "lotions"
+      },
+      {
+        "name": "Produits de soins",
+        "slug": "produits-de-soins"
+      }
+    ],
+    "attributes": [],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "Après avoir nettoyer de votre visage (matin et soir), imbiber un coton disque de votre hydrolat et appliquer sur tout le visage délicatement en tapotant légèrement.  Vous pouvez aussi vaporiser directement au visage. Votre peau est ainsi rafraîchie et prête à recevoir votre sérum et/ou votre crème hydratante.",
+    "composition": "100 % hydrolat de néroli",
+    "weight_volume": "200 ml",
+    "section": "visage",
+    "sub_category": "lotions",
+    "also_in_corps": false,
+    "corps_sub_category": null,
+    "is_bestseller": false,
+    "is_featured": true,
+    "skin_types": [
+      "Peaux sèches",
+      "Teint terne & Taches"
+    ]
+  },
+  {
+    "wc_id": 7811,
+    "name": "Eau Florale Lemongrass",
+    "slug": "eau-florale-lemongrass",
+    "type": "simple",
+    "price": 5000,
+    "regular_price": 5900,
+    "sale_price": 5000,
+    "on_sale": true,
+    "short_description": "Purifiant, tonifiant et astringent, l’hydrolat de lemongrass constitue une excellente lotion tonique pour les peaux à imperfections. Il resserre les pores et est efficace en cas de transpiration excessive. Pour peaux grasses et acnéiques 100 % Naturel et sans alcool",
+    "description": "<p><strong>Utilisation</strong> : Après avoir nettoyer de votre visage (matin et soir), imbiber un coton disque de votre hydrolat et appliquer sur tout le visage délicatement en tapotant légèrement.  Vous pouvez aussi vaporiser directement au visage. Votre peau est ainsi rafraîchie et prête à recevoir votre sérum et/ou votre crème hydratante.</p>\n<p><strong>Composition</strong> : 100 % hydrolat de lemongrass</p>\n<p><b>Contenance</b> : 200 ml</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/LEMONGRAS-200ML-1-scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/LEMONGRAS-200ML-1-scaled.jpg",
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/10-EAUX-FLORALES-200ML-1-1-scaled.jpg"
+    ],
+    "categories": [
+      {
+        "name": "Lotion",
+        "slug": "lotion-produits-de-soins"
+      },
+      {
+        "name": "Lotions",
+        "slug": "lotions"
+      },
+      {
+        "name": "Produits de soins",
+        "slug": "produits-de-soins"
+      }
+    ],
+    "attributes": [],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "Après avoir nettoyer de votre visage (matin et soir), imbiber un coton disque de votre hydrolat et appliquer sur tout le visage délicatement en tapotant légèrement.  Vous pouvez aussi vaporiser directement au visage. Votre peau est ainsi rafraîchie et prête à recevoir votre sérum et/ou votre crème hydratante.",
+    "composition": "100 % hydrolat de lemongrass",
+    "weight_volume": "200 ml",
+    "section": "visage",
+    "sub_category": "lotions",
+    "also_in_corps": false,
+    "corps_sub_category": null,
+    "is_bestseller": false,
+    "is_featured": true,
+    "skin_types": [
+      "Peaux mixtes à grasses"
+    ]
+  },
+  {
+    "wc_id": 7810,
+    "name": "Eau Florale Lavande",
+    "slug": "eau-florale-lavande",
+    "type": "simple",
+    "price": 5500,
+    "regular_price": 5900,
+    "sale_price": 5500,
+    "on_sale": true,
+    "short_description": "Rafraîchissant et apaisant, l’hydrolat de lavande est utilisé pour les soins des peaux délicates, sujettes aux rougeurs ou réactives. Astringent et purifiant, il laisse la peau nette avec des pores resserrées. Pour tous types de peaux en particulier sensibles, grasses et à imperfections 100 % Naturel et sans alcool",
+    "description": "<p><strong>Utilisation</strong> : Après avoir nettoyer de votre visage (matin et soir), imbiber un coton disque de votre hydrolat et appliquer sur tout le visage délicatement en tapotant légèrement.  Vous pouvez aussi vaporiser directement au visage. Votre peau est ainsi rafraîchie et prête à recevoir votre sérum et/ou votre crème hydratante.</p>\n<p><strong>Composition</strong> : 100 % hydrolat de lavande</p>\n<p><b>Contenance</b> : 200 ml</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/LAVANDE-200ML-1-1-scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/LAVANDE-200ML-1-1-scaled.jpg",
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/10-EAUX-FLORALES-200ML-1-1-scaled.jpg"
+    ],
+    "categories": [
+      {
+        "name": "Lotion",
+        "slug": "lotion-produits-de-soins"
+      },
+      {
+        "name": "Lotions",
+        "slug": "lotions"
+      },
+      {
+        "name": "Produits de soins",
+        "slug": "produits-de-soins"
+      }
+    ],
+    "attributes": [],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "Après avoir nettoyer de votre visage (matin et soir), imbiber un coton disque de votre hydrolat et appliquer sur tout le visage délicatement en tapotant légèrement.  Vous pouvez aussi vaporiser directement au visage. Votre peau est ainsi rafraîchie et prête à recevoir votre sérum et/ou votre crème hydratante.",
+    "composition": "100 % hydrolat de lavande",
+    "weight_volume": "200 ml",
+    "section": "visage",
+    "sub_category": "lotions",
+    "also_in_corps": false,
+    "corps_sub_category": null,
+    "is_bestseller": false,
+    "is_featured": true,
+    "skin_types": [
+      "Peaux mixtes à grasses",
+      "Peaux sensibles"
+    ]
+  },
+  {
+    "wc_id": 7809,
+    "name": "Eau Florale Rose",
+    "slug": "eau-florale-rose",
+    "type": "simple",
+    "price": 5900,
+    "regular_price": 5900,
+    "sale_price": null,
+    "on_sale": false,
+    "short_description": "Astringente et tenseur, l’eau florale de rose aide à prévenir et lutter contre les signes du relâchement cutané. Très polyvalente pour vos soins, elle purifie, rafraîchit, adoucit et illumine la peau. Pour tous types de peaux en particulier les peaux délicates, ternes et matures 100 % Naturel et sans alcool",
+    "description": "<p><strong>Utilisation</strong> : Après avoir nettoyer de votre visage (matin et soir), imbiber un coton disque de votre hydrolat et appliquer sur tout le visage délicatement en tapotant légèrement.  Vous pouvez aussi vaporiser directement au visage. Votre peau est ainsi rafraîchie et prête à recevoir votre sérum et/ou votre crème hydratante.</p>\n<p><strong>Composition</strong> : 100 % hydrolat de rose</p>\n<p><b>Contenance</b> : 200 ml</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/ROSE-200ML-2-scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/ROSE-200ML-2-scaled.jpg",
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/10-EAUX-FLORALES-200ML-1-1-scaled.jpg"
+    ],
+    "categories": [
+      {
+        "name": "Lotions",
+        "slug": "lotions"
+      },
+      {
+        "name": "Produits de soins",
+        "slug": "produits-de-soins"
+      }
+    ],
+    "attributes": [],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "Après avoir nettoyer de votre visage (matin et soir), imbiber un coton disque de votre hydrolat et appliquer sur tout le visage délicatement en tapotant légèrement.  Vous pouvez aussi vaporiser directement au visage. Votre peau est ainsi rafraîchie et prête à recevoir votre sérum et/ou votre crème hydratante.",
+    "composition": "100 % hydrolat de rose",
+    "weight_volume": "200 ml",
+    "section": "visage",
+    "sub_category": "lotions",
+    "also_in_corps": false,
+    "corps_sub_category": null,
+    "is_bestseller": false,
+    "is_featured": false,
+    "skin_types": [
+      "Peaux sensibles"
+    ]
+  },
+  {
+    "wc_id": 7751,
+    "name": "Mousse Nuage démaquillante",
+    "slug": "mousse-nuage-demaquillante",
+    "type": "simple",
+    "price": 7000,
+    "regular_price": 7000,
+    "sale_price": null,
+    "on_sale": false,
+    "short_description": "La mousse Nuage démaquille, élimine en douceur impuretés et traces de maquillage. Sa texture fine offre fraîcheur, confort laissant une peau propre, nette et prête pour votre lotion tonique . Formulée sans alcool, sans huile minérale, sans sulfates et sans parabens Convient à tous types de peaux 100 % d’origine Naturel",
+    "description": "<p><strong>Utilisation</strong> : Agiter avant d&rsquo;appliquer une noix de mousse Nuage dans le creux de vos mains ou sur un coton. Masser par des mouvements circulaires le visage. Suivre de votre savon ou nettoyant pour un double nettoyage parfait. Votre peau est ainsi propre et prête à recevoir votre prochain soin.</p>\n<p><strong>Composition</strong> : Eau désionisée, hydrolat de rose, aloe vera, extrait de concombre, mousse de sucre, vitamine B3, glycérine, huile végétale vierge d&rsquo;abricot, conservateur, fragrance.</p>\n<p><b>Contenance</b> : 150 ml</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/NUAGE-MOUSSE-DEMAQUILLANT-150ML-2-1-scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/NUAGE-MOUSSE-DEMAQUILLANT-150ML-2-1-scaled.jpg",
+      "https://naturdermcosmetics.com/wp-content/uploads/2023/04/9901-7.jpg",
+      "https://naturdermcosmetics.com/wp-content/uploads/2023/04/Nuage-de-Mousse-Nettoyante-4.jpg"
+    ],
+    "categories": [
+      {
+        "name": "Nettoyants",
+        "slug": "nettoyants"
+      },
+      {
+        "name": "Nettoyants",
+        "slug": "nettoyants-visage"
+      },
+      {
+        "name": "Produits de soins",
+        "slug": "produits-de-soins"
+      }
+    ],
+    "attributes": [],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "Agiter avant d’appliquer une noix de mousse Nuage dans le creux de vos mains ou sur un coton. Masser par des mouvements circulaires le visage. Suivre de votre savon ou nettoyant pour un double nettoyage parfait. Votre peau est ainsi propre et prête à recevoir votre prochain soin.",
+    "composition": "Eau désionisée, hydrolat de rose, aloe vera, extrait de concombre, mousse de sucre, vitamine B3, glycérine, huile végétale vierge d’abricot, conservateur, fragrance.",
+    "weight_volume": "150 ml",
+    "section": "visage",
+    "sub_category": "nettoyants",
+    "also_in_corps": false,
+    "corps_sub_category": null,
+    "is_bestseller": false,
+    "is_featured": false,
+    "skin_types": [
+      "Tous types de peaux"
+    ]
+  },
+  {
+    "wc_id": 7472,
+    "name": "Huile nacrée Sublim’Oil",
+    "slug": "huile-de-soin-sublimoil",
+    "type": "simple",
+    "price": 7000,
+    "regular_price": 7000,
+    "sale_price": null,
+    "on_sale": false,
+    "short_description": "L’huile de soin corps nacré Sublim’Oil est un mix de 5 huiles végétales bio , enrichie en vitamine E et en huiles essentielles d’agrumes pour nourrir, réparer, sublimer et satiner votre peau. Elle laisse votre peau douce et illuminée par son effet nacré 100 % Naturel",
+    "description": "<p><strong>Utilisation</strong> : Appliquez en douceur votre huile de soin corporel <strong>Sublim&rsquo;Oil</strong> directement après la douche sur votre peau encore légèrement humide. Il vous suffit de verser quelques gouttes d’huile au creux de la main, elle s’étale très facilement et pénètre rapidement laissant votre peau nourrie, réparer et satiner. Utilisez votre huile corps uniquement le soir</p>\n<p><strong>Composition</strong> : Huiles vierges de cerise, baobab, pépins de raisin, carotte, papaye, vitamine E, HE d&rsquo;agrumes ( orange, citron, pamplemousse), mica</p>\n<p><strong>NB </strong>: A éviter chez les femmes enceintes au 1er trimestre et chez les enfants de moins de 7 ans.</p>\n<p><b>Contenance</b> : 100 ml</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/SUBLIM-OIL-HUILE-DE-SOIN-100ML-1-scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/SUBLIM-OIL-HUILE-DE-SOIN-100ML-1-scaled.jpg"
+    ],
+    "categories": [
+      {
+        "name": "Huiles",
+        "slug": "huiles-corps"
+      },
+      {
+        "name": "Huiles de soins",
+        "slug": "huiles-de-soins"
+      },
+      {
+        "name": "Produits de soins",
+        "slug": "produits-de-soins"
+      }
+    ],
+    "attributes": [],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "Appliquez en douceur votre huile de soin corporel",
+    "composition": "Huiles vierges de cerise, baobab, pépins de raisin, carotte, papaye, vitamine E, HE d’agrumes ( orange, citron, pamplemousse), mica",
+    "weight_volume": "100 ml",
+    "section": "corps",
+    "sub_category": "huiles-et-beurres",
+    "also_in_corps": false,
+    "corps_sub_category": null,
+    "is_bestseller": false,
+    "is_featured": false,
+    "skin_types": [
+      "Tous types de peaux"
+    ]
+  },
+  {
+    "wc_id": 7441,
+    "name": "Lotion Tonique Pur’Eclat",
+    "slug": "lotion-tonique-pur-eclat",
+    "type": "simple",
+    "price": 6900,
+    "regular_price": 6900,
+    "sale_price": null,
+    "on_sale": false,
+    "short_description": "La lotion Pur ‘Eclat un véritable soin est un mix de 3 eaux florales, d’aloe vera enrichie en acide hyaluronique, extrait de saule, extrait de centella pour parfaire le nettoyage de votre visage, rafraîchir et rééquilibrer votre peau. Elle laisse votre peau douce, fraîche, nette et prête pour votre prochain soin. 100 % Naturel et sans alcool",
+    "description": "<p><strong>Utilisation</strong> : Après avoir nettoyer de votre visage (matin et soir), imbiber un coton disque de votre Lotion tonique Pur&rsquo;Eclat et appliquer sur tout le visage délicatement en tapotant légèrement.  Vous pouvez aussi utiliser votre main propre de l&rsquo;intérieur vers l&rsquo;extérieur après avoir vaporiser directement la lotion au visage. Votre peau est ainsi rafraîchie et prête à recevoir votre sérum et/ou votre crème hydratante.</p>\n<p><strong>Composition</strong> : Eaux florales de palmarosa, rose, tea tree, aloe vera, extrait de concombre, acide hyaluronique, extrait de saule, menthe</p>\n<p><b>Contenance</b> : 100 ml</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/LOTION-PURE-ECLAT-100ML-2-1-scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/LOTION-PURE-ECLAT-100ML-2-1-scaled.jpg"
+    ],
+    "categories": [
+      {
+        "name": "Lotion",
+        "slug": "lotion-produits-de-soins"
+      },
+      {
+        "name": "Lotions",
+        "slug": "lotions"
+      },
+      {
+        "name": "Produits de soins",
+        "slug": "produits-de-soins"
+      }
+    ],
+    "attributes": [],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "Après avoir nettoyer de votre visage (matin et soir), imbiber un coton disque de votre Lotion tonique Pur’Eclat et appliquer sur tout le visage délicatement en tapotant légèrement.  Vous pouvez aussi utiliser votre main propre de l’intérieur vers l’extérieur après avoir vaporiser directement la lotion au visage. Votre peau est ainsi rafraîchie et prête à recevoir votre sérum et/ou votre crème hydratante.",
+    "composition": "Eaux florales de palmarosa, rose, tea tree, aloe vera, extrait de concombre, acide hyaluronique, extrait de saule, menthe",
+    "weight_volume": "100 ml",
+    "section": "visage",
+    "sub_category": "lotions",
+    "also_in_corps": false,
+    "corps_sub_category": null,
+    "is_bestseller": false,
+    "is_featured": false,
+    "skin_types": [
+      "Teint terne & Taches"
+    ]
+  },
+  {
+    "wc_id": 6946,
+    "name": "Masque Multivitaminé",
+    "slug": "masque-multivitamine",
+    "type": "simple",
+    "price": 6900,
+    "regular_price": 6900,
+    "sale_price": null,
+    "on_sale": false,
+    "short_description": "Un mix de poudres de fruits, d’argile rose pour nettoyer en profondeur mais tout en douceur votre peau. Enrichi en curcuma et acide salicylique pour apporter lumière et éclat pour un teint plus net. 100 % Naturel",
+    "description": "<p><strong>Utilisation</strong> : mélanger 1 ou 2 càc de votre masque multivitaminé avec un liquide (eau, yaourt, aloe vera) pour obtenir une pate souple. Appliquer votre soin illuminateur et laisser poser 10 à 15 min; rincer et faire suivre de votre sérum et/ou crème hydratante</p>\n<p><strong>Composition</strong> : argile rose, poudres orange, riz, fraise, yaourt, curcuma, acide salicylique, HE orange</p>\n<p><strong>Poids</strong> : 100 g</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/MASQUE-MULTIVITAMINEE-100G-1-scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/MASQUE-MULTIVITAMINEE-100G-1-scaled.jpg",
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/MASQUE-MULTIVITAMINEE-100G-2-scaled.jpg"
+    ],
+    "categories": [
+      {
+        "name": "Nettoyants",
+        "slug": "nettoyants-visage"
+      },
+      {
+        "name": "Produits de soins",
+        "slug": "produits-de-soins"
+      }
+    ],
+    "attributes": [],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "mélanger 1 ou 2 càc de votre masque multivitaminé avec un liquide (eau, yaourt, aloe vera) pour obtenir une pate souple. Appliquer votre soin illuminateur et laisser poser 10 à 15 min; rincer et faire suivre de votre sérum et/ou crème hydratante",
+    "composition": "argile rose, poudres orange, riz, fraise, yaourt, curcuma, acide salicylique, HE orange",
+    "weight_volume": "100 g",
+    "section": "visage",
+    "sub_category": "nettoyants",
+    "also_in_corps": false,
+    "corps_sub_category": null,
+    "is_bestseller": false,
+    "is_featured": false,
+    "skin_types": [
+      "Peaux sensibles",
+      "Teint terne & Taches"
+    ]
+  },
+  {
+    "wc_id": 6945,
+    "name": "Crème Exfoliante Visage",
+    "slug": "creme-exfoliante-visage",
+    "type": "simple",
+    "price": 7000,
+    "regular_price": 7000,
+    "sale_price": null,
+    "on_sale": false,
+    "short_description": "Allier gommage et soin sont possibles avec cette crème hydratante exfoliante visage à la poudre de noyaux d’abricot et à l’huile de pépins de raisins. Enrichi en acide salicylique et en poudres de fruits, ce soin exfolie, désincruste tout en douceur votre peau la laissant nette et lisse. Votre grain de peau est affiné, les irrégularités de la pigmentation atténuées pour un teint unifié et éclatant. Produit 100% d’origine naturelle, sans alcool et sans parabens",
+    "description": "<p><strong>Utilisation</strong> : <strong>1 à 2 fois par semaine : </strong>Démaquillez et nettoyez au préalable votre visage et votre cou. Appliquez quelques noisettes de votre crème exfoliante en évitant le contour des yeux.<br />\nMassez délicatement par de légers mouvements circulaires, de l’intérieur vers l’extérieur du visage et du cou. Insistez sur les parties où la peau est plus épaisse : les ailes du nez, le menton. Rincez abondamment à l’eau tiède ou enlevez à l&rsquo;aide de votre éponge nettoyante puis séchez délicatement le visage et le cou.</p>\n<p><strong>Composition</strong> : Eau désionisée , huile vierge de pépins de raisins , poudres de noyaux d&rsquo;abricot, d&rsquo;orange, fraise, acide salicylique, glycérine, HE menthe, conservateur, fragrance</p>\n<p><strong>Poids</strong> : 50 g</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/CREME-EXFOLIANT-VISAGE-2-scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/CREME-EXFOLIANT-VISAGE-2-scaled.jpg",
+      "https://naturdermcosmetics.com/wp-content/uploads/2023/04/20221105_152818-scaled.jpg"
+    ],
+    "categories": [
+      {
+        "name": "Nettoyants",
+        "slug": "nettoyants-visage"
+      },
+      {
+        "name": "Produits de soins",
+        "slug": "produits-de-soins"
+      }
+    ],
+    "attributes": [],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "1 à 2 fois par semaine :",
+    "composition": "Eau désionisée , huile vierge de pépins de raisins , poudres de noyaux d’abricot, d’orange, fraise, acide salicylique, glycérine, HE menthe, conservateur, fragrance",
+    "weight_volume": "50 g",
+    "section": "visage",
+    "sub_category": "nettoyants",
+    "also_in_corps": false,
+    "corps_sub_category": null,
+    "is_bestseller": false,
+    "is_featured": false,
+    "skin_types": [
+      "Teint terne & Taches"
+    ]
+  },
+  {
+    "wc_id": 6808,
+    "name": "Huile Baobab Vierge",
+    "slug": "huile-vierge-baobab",
+    "type": "simple",
+    "price": 3900,
+    "regular_price": 3900,
+    "sale_price": null,
+    "on_sale": false,
+    "short_description": "Délicate, l’huile de baobab bio est très nourrissante, apaisante, adoucissante et restructurante. Soin efficace pour les peaux sèches à très sèches, tiraillées, gercées, sensibles et sujettes à l’inconfort. Prévention et soin des vergetures. 100 % Naturel et pressée à froid",
+    "description": "<p><strong>Utilisation</strong> : en tant qu&rsquo;ingrédient dans vos préparations de soins corporels, capillaires, huiles de massage etc</p>\n<p><strong>Composition</strong> : huile de baobab vierge pressée à froid 100 %</p>\n<p><strong>Poids</strong> : 100 ml</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/HUILE-VEGETAL-VIERGE-BAOBAB-100ML-1-2-scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/HUILE-VEGETAL-VIERGE-BAOBAB-100ML-1-2-scaled.jpg",
+      "https://naturdermcosmetics.com/wp-content/uploads/2021/12/IMG-20211207-WA0003.jpg"
+    ],
+    "categories": [
+      {
+        "name": "huiles",
+        "slug": "huiles"
+      },
+      {
+        "name": "Huiles",
+        "slug": "huiles-corps"
+      },
+      {
+        "name": "Produits de soins",
+        "slug": "produits-de-soins"
+      }
+    ],
+    "attributes": [],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "en tant qu’ingrédient dans vos préparations de soins corporels, capillaires, huiles de massage etc",
+    "composition": "huile de baobab vierge pressée à froid 100 %",
+    "weight_volume": "100 ml",
+    "section": "visage",
+    "sub_category": "huiles",
+    "also_in_corps": true,
+    "corps_sub_category": "huiles-et-beurres",
+    "is_bestseller": false,
+    "is_featured": false,
+    "skin_types": [
+      "Peaux sèches",
+      "Peaux sensibles"
+    ]
+  },
+  {
+    "wc_id": 6730,
+    "name": "Huile Coco Vierge",
+    "slug": "huile-vierge-coco",
+    "type": "simple",
+    "price": 2900,
+    "regular_price": 2900,
+    "sale_price": null,
+    "on_sale": false,
+    "short_description": "Délicatement et naturellement parfumée, l’huile de coco est très nourrissante, apaisante, douce et réparatrice Adaptée aux peaux sèches, abîmées, gercées et rêches manquant d’élasticité 100 % Naturel et pressée à froid",
+    "description": "<p><strong>Utilisation</strong> : en tant qu&rsquo;ingrédient dans vos préparations de soins corporels, capillaires, etc</p>\n<p><strong>Composition</strong> : huile coco vierge pressée à froid 100 %</p>\n<p><strong>Poids</strong> : 100 ml</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/file_00000000d96881f4ad7f27ae16d7add7.png",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/file_00000000d96881f4ad7f27ae16d7add7.png",
+      "https://naturdermcosmetics.com/wp-content/uploads/2021/10/image-5.png"
+    ],
+    "categories": [
+      {
+        "name": "huiles",
+        "slug": "huiles"
+      },
+      {
+        "name": "Huiles",
+        "slug": "huiles-corps"
+      },
+      {
+        "name": "Produits de soins",
+        "slug": "produits-de-soins"
+      }
+    ],
+    "attributes": [],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "en tant qu’ingrédient dans vos préparations de soins corporels, capillaires, etc",
+    "composition": "huile coco vierge pressée à froid 100 %",
+    "weight_volume": "100 ml",
+    "section": "visage",
+    "sub_category": "huiles",
+    "also_in_corps": true,
+    "corps_sub_category": "huiles-et-beurres",
+    "is_bestseller": false,
+    "is_featured": false,
+    "skin_types": [
+      "Peaux sèches",
+      "Peaux sensibles"
+    ]
+  },
+  {
+    "wc_id": 6729,
+    "name": "Beurre de Cacao Brut",
+    "slug": "beurre-de-cacao-brut",
+    "type": "simple",
+    "price": 5500,
+    "regular_price": 5500,
+    "sale_price": null,
+    "on_sale": false,
+    "short_description": "Nourrit en profondeur les peaux sèches, abîmées et matures . Riche en antioxydants, répare et protège durablement pour une peau douce et hydratée. 100 % Naturel et brut",
+    "description": "<p><strong>Utilisation</strong> : Indispensable pour vos soins « homemade&rsquo;, il adoucit et nourrit les peaux sèches, abîmées. Pour les cheveux, il redonne brillance et embellit</p>\n<p><strong>Composition</strong> : Cacao brut 100 %</p>\n<p><strong>Poids</strong> : 500 g</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/BEURRE-VEGETALE-CACAO-BRUT-1-scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/BEURRE-VEGETALE-CACAO-BRUT-1-scaled.jpg",
+      "https://naturdermcosmetics.com/wp-content/uploads/2020/07/beurre-cacao-naturderm.jpg"
+    ],
+    "categories": [
+      {
+        "name": "Huiles",
+        "slug": "huiles-corps"
+      },
+      {
+        "name": "Huiles de soins",
+        "slug": "huiles-de-soins"
+      },
+      {
+        "name": "Produits de soins",
+        "slug": "produits-de-soins"
+      }
+    ],
+    "attributes": [],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "Indispensable pour vos soins « homemade’, il adoucit et nourrit les peaux sèches, abîmées. Pour les cheveux, il redonne brillance et embellit",
+    "composition": "Cacao brut 100 %",
+    "weight_volume": "500 g",
+    "section": "corps",
+    "sub_category": "huiles-et-beurres",
+    "also_in_corps": false,
+    "corps_sub_category": null,
+    "is_bestseller": true,
+    "is_featured": true,
+    "skin_types": [
+      "Peaux sèches"
+    ]
+  },
+  {
+    "wc_id": 6513,
+    "name": "Savon Nourrissant Mangue",
+    "slug": "savon-nourrissant-mangue",
+    "type": "simple",
+    "price": 2900,
+    "regular_price": 2900,
+    "sale_price": null,
+    "on_sale": false,
+    "short_description": "Nourrit en profondeur, répare et protège durablement pour une peau plus souple et plus douce. Riche en antioxydants, il participe à la régénération de la peau. Recommandé pour tout type de peaux 100 % Naturel et sans parfum",
+    "description": "<p><strong>Utilisation</strong> : Utilisez votre savon nourrissant pour votre bain matin et / ou soir. Il peut être utilisé aussi bien corps que visage. Convient à toute la famille.</p>\n<p><strong>Composition</strong> : Cacao, Huiles végétales vierges, lait de coco, jus de mangue frais.</p>\n<p><strong>Poids</strong> : 150 g</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/SAVON-NOURRISSANT-1-scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/SAVON-NOURRISSANT-1-scaled.jpg",
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/03/6-SAVONS-1-scaled.jpg"
+    ],
+    "categories": [
+      {
+        "name": "Nettoyants",
+        "slug": "nettoyants-visage"
+      },
+      {
+        "name": "Nettoyants",
+        "slug": "nettoyants-corps"
+      },
+      {
+        "name": "Nettoyants",
+        "slug": "nettoyants"
+      }
+    ],
+    "attributes": [],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "Utilisez votre savon nourrissant pour votre bain matin et / ou soir. Il peut être utilisé aussi bien corps que visage. Convient à toute la famille.",
+    "composition": "Cacao, Huiles végétales vierges, lait de coco, jus de mangue frais.",
+    "weight_volume": "150 g",
+    "section": "visage",
+    "sub_category": "nettoyants",
+    "also_in_corps": true,
+    "corps_sub_category": "nettoyants",
+    "is_bestseller": false,
+    "is_featured": false,
+    "skin_types": [
+      "Peaux sèches"
+    ]
+  },
+  {
+    "wc_id": 6512,
+    "name": "Savon Apaisant Avoine",
+    "slug": "savon-apaisant-avoine",
+    "type": "simple",
+    "price": 2900,
+    "regular_price": 2900,
+    "sale_price": null,
+    "on_sale": false,
+    "short_description": "Apaise, adoucit et hydrate durablement la peau. Il nettoie, purifie et détoxifie en douceur. Idéal pour les peaux sensibles, délicates et/ou à problèmes. Particulièrement recommandé pour les peaux sèches, sensibles ou atopiques. 100 % Naturel et sans parfum",
+    "description": "<p>Utilisation : Utilisez votre savon apaisant pour votre bain matin et / ou soir. Il peut être utilisé aussi bien corps que visage. Convient à toute la famille en particulier aux tout-petits et aux peaux atopiques</p>\n<p><strong>Composition</strong> : Cacao, Huiles végétales vierges, lait de chèvre, avoine colloïdale.</p>\n<p><strong>Poids</strong> : 150 g</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/SAVON-APAISANT-1-scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/SAVON-APAISANT-1-scaled.jpg",
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/03/6-SAVONS-1-scaled.jpg"
+    ],
+    "categories": [
+      {
+        "name": "Nettoyants",
+        "slug": "nettoyants-visage"
+      },
+      {
+        "name": "Nettoyants",
+        "slug": "nettoyants-corps"
+      },
+      {
+        "name": "Nettoyants",
+        "slug": "nettoyants"
+      }
+    ],
+    "attributes": [],
+    "average_rating": 5.0,
+    "review_count": 1,
+    "usage_instructions": "Utilisez votre savon apaisant pour votre bain matin et / ou soir. Il peut être utilisé aussi bien corps que visage. Convient à toute la famille en particulier aux tout-petits et aux peaux atopiques",
+    "composition": "Cacao, Huiles végétales vierges, lait de chèvre, avoine colloïdale.",
+    "weight_volume": "150 g",
+    "section": "visage",
+    "sub_category": "nettoyants",
+    "also_in_corps": true,
+    "corps_sub_category": "nettoyants",
+    "is_bestseller": false,
+    "is_featured": false,
+    "skin_types": [
+      "Peaux sèches",
+      "Peaux sensibles"
+    ]
+  },
+  {
+    "wc_id": 6511,
+    "name": "Savon Illuminateur Papaye",
+    "slug": "savon-illuminateur-papaye",
+    "type": "simple",
+    "price": 3000,
+    "regular_price": 3000,
+    "sale_price": null,
+    "on_sale": false,
+    "short_description": "Illumine, unifie et redonne de l’éclat au teint pour un effet » Bonne mine » garanti. Riche en antioxydants, il répare, régénère et réduit les tâches. Recommandé pour les peaux ternes ou sujettes à une irrégularité de teint. 100 % Naturel et sans parfum",
+    "description": "<p><strong>Utilisation</strong> : Utilisez votre savon Illuminateur pour votre bain matin et / ou soir. Il peut être utilisé aussi bien corps que visage. Il convient à tous types de peaux.</p>\n<p><strong>Composition</strong> : Cacao, Huiles végétales vierges, jus de carotte frais, jus de papaye frais, argile rouge.</p>\n<p><strong>Poids</strong> : 150 g</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/SAVON-ILLUMINATEUR-1-scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/SAVON-ILLUMINATEUR-1-scaled.jpg",
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/7-SAVONS-2-scaled.jpg"
+    ],
+    "categories": [
+      {
+        "name": "Nettoyants",
+        "slug": "nettoyants-visage"
+      },
+      {
+        "name": "Nettoyants",
+        "slug": "nettoyants-corps"
+      },
+      {
+        "name": "Nettoyants",
+        "slug": "nettoyants"
+      }
+    ],
+    "attributes": [],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "Utilisez votre savon Illuminateur pour votre bain matin et / ou soir. Il peut être utilisé aussi bien corps que visage. Il convient à tous types de peaux.",
+    "composition": "Cacao, Huiles végétales vierges, jus de carotte frais, jus de papaye frais, argile rouge.",
+    "weight_volume": "150 g",
+    "section": "visage",
+    "sub_category": "nettoyants",
+    "also_in_corps": true,
+    "corps_sub_category": "nettoyants",
+    "is_bestseller": true,
+    "is_featured": true,
+    "skin_types": [
+      "Teint terne & Taches"
+    ]
+  },
+  {
+    "wc_id": 6467,
+    "name": "Savon Hydratant Miel",
+    "slug": "savon-hydratant-miel",
+    "type": "simple",
+    "price": 2900,
+    "regular_price": 2900,
+    "sale_price": null,
+    "on_sale": false,
+    "short_description": "Nourrit, apaise et hydrate en profondeur les peaux sèches et sensibles. Riche en antioxydants, répare et protège durablement pour une peau douce et hydratée. Particulièrement recommandé pour les peaux sèches, sensibles ou atopiques. 100 % Naturel et sans parfum",
+    "description": "<p style=\"padding-left: 40px\"><strong>Utilisation</strong> : Utilisez votre savon hydratant pour votre bain matin et / ou soir. Il peut être utilisé aussi bien corps que visage. Convient à toute la famille en particulier aux tout-petits</p>\n<p><strong>Composition</strong> : Cacao, Huiles végétales bio, lait de coco, miel.</p>\n<p><strong>Poids</strong> : 150 g</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/SAVON-HYDRATANT-2-scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/SAVON-HYDRATANT-2-scaled.jpg",
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/7-SAVONS-2-scaled.jpg"
+    ],
+    "categories": [
+      {
+        "name": "Nettoyants",
+        "slug": "nettoyants-visage"
+      },
+      {
+        "name": "Nettoyants",
+        "slug": "nettoyants-corps"
+      },
+      {
+        "name": "Nettoyants",
+        "slug": "nettoyants"
+      }
+    ],
+    "attributes": [],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "Utilisez votre savon hydratant pour votre bain matin et / ou soir. Il peut être utilisé aussi bien corps que visage. Convient à toute la famille en particulier aux tout-petits",
+    "composition": "Cacao, Huiles végétales bio, lait de coco, miel.",
+    "weight_volume": "150 g",
+    "section": "visage",
+    "sub_category": "nettoyants",
+    "also_in_corps": true,
+    "corps_sub_category": "nettoyants",
+    "is_bestseller": false,
+    "is_featured": false,
+    "skin_types": [
+      "Peaux sèches",
+      "Peaux sensibles"
+    ]
+  },
+  {
+    "wc_id": 6465,
+    "name": "Savon Unifiant Carotte",
+    "slug": "savon-unifiant-carotte",
+    "type": "simple",
+    "price": 2900,
+    "regular_price": 2900,
+    "sale_price": null,
+    "on_sale": false,
+    "short_description": "Unifie et illumine la peau, redonne de l’éclat pour un teint lisse et rayonnant. Riche en antioxydants et exfoliant doux, réduit les tâches et lisse la peau. Particulièrement recommandé pour les peaux ternes ou sujettes à une irrégularité de teint 100 % Naturel et sans parfum",
+    "description": "<p><strong>Utilisation</strong> : Utilisez votre savon unifiant pour votre bain matin et / ou soir. Il peut être utilisé aussi bien corps que visage. Il convient à tout type de peaux.</p>\n<p><strong>Composition</strong> : Cacao, Huiles végétales bio, jus de carotte frais, curcuma.</p>\n<p><strong>Poids</strong> : 150 g</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/03/SAVON-UNIFIANT-1-scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/03/SAVON-UNIFIANT-1-scaled.jpg",
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/03/6-SAVONS-1-scaled.jpg"
+    ],
+    "categories": [
+      {
+        "name": "Nettoyants",
+        "slug": "nettoyants-visage"
+      },
+      {
+        "name": "Nettoyants",
+        "slug": "nettoyants-corps"
+      },
+      {
+        "name": "Nettoyants",
+        "slug": "nettoyants"
+      }
+    ],
+    "attributes": [],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "Utilisez votre savon unifiant pour votre bain matin et / ou soir. Il peut être utilisé aussi bien corps que visage. Il convient à tout type de peaux.",
+    "composition": "Cacao, Huiles végétales bio, jus de carotte frais, curcuma.",
+    "weight_volume": "150 g",
+    "section": "visage",
+    "sub_category": "nettoyants",
+    "also_in_corps": true,
+    "corps_sub_category": "nettoyants",
+    "is_bestseller": false,
+    "is_featured": false,
+    "skin_types": [
+      "Teint terne & Taches"
+    ]
+  },
+  {
+    "wc_id": 6458,
+    "name": "Savon Purifiant Neem",
+    "slug": "savon-purifiant-neem",
+    "type": "simple",
+    "price": 2900,
+    "regular_price": 2900,
+    "sale_price": null,
+    "on_sale": false,
+    "short_description": "Purifie et détoxifie les peaux grasses et/ou à imperfections. Puissant antibactérien, il régule le sébum et unifie le teint. Enrichi en huile de neem purifiante. 100 % Naturel et sans parfum",
+    "description": "<p>&nbsp;</p>\n<p><strong>Utilisation</strong> : Utilisez votre savon purifiant pour votre bain matin et / ou soir. Il peut être utilisé aussi bien corps que visage. Convient aux peaux grasses et à imperfections.</p>\n<p><strong>Composition</strong> : Cacao, Huiles végétales bio, cannelle.</p>\n<p><strong>Poids</strong> : 150 g</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/SAVON-PURIFIANT-1-scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/SAVON-PURIFIANT-1-scaled.jpg",
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/7-SAVONS-2-scaled.jpg"
+    ],
+    "categories": [
+      {
+        "name": "Nettoyants",
+        "slug": "nettoyants-visage"
+      },
+      {
+        "name": "Nettoyants",
+        "slug": "nettoyants-corps"
+      },
+      {
+        "name": "Nettoyants",
+        "slug": "nettoyants"
+      }
+    ],
+    "attributes": [],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "Utilisez votre savon purifiant pour votre bain matin et / ou soir. Il peut être utilisé aussi bien corps que visage. Convient aux peaux grasses et à imperfections.",
+    "composition": "Cacao, Huiles végétales bio, cannelle.",
+    "weight_volume": "150 g",
+    "section": "visage",
+    "sub_category": "nettoyants",
+    "also_in_corps": true,
+    "corps_sub_category": "nettoyants",
+    "is_bestseller": false,
+    "is_featured": false,
+    "skin_types": [
+      "Peaux mixtes à grasses"
+    ]
+  },
+  {
+    "wc_id": 6436,
+    "name": "Cocoa Body Butter",
+    "slug": "creme-corporel-cocoa-body-butter",
+    "type": "simple",
+    "price": 10000,
+    "regular_price": 10000,
+    "sale_price": null,
+    "on_sale": false,
+    "short_description": "Baume corporel au beurre de cacao brut, amande douce, huile coco et huile de baobab pour une peau nourrie. Sa formule enrichie en aloe vera et en vitamine E vous procure hydratation et confort. Idéal en temps d’harmattan et particulièrement recommandé pour les peaux sèches, atopiques et sensibles.",
+    "description": "<p>&nbsp;</p>\n<p><strong>Utilisation</strong> : Appliquer votre Cocoa body butter après votre bain matin et / ou soir, massez jusqu’à la pénétration complète. Il peut être utilisé en combo avec un lait pour un maximum de nutrition. Convient à tout type de peau en particulier sèche, sensible et atopique.  Peut être utiliser pour prévenir et /ou atténuer les vergetures.</p>\n<p>Il convient à toute la famille (homme, femme et enfants)</p>\n<p>&nbsp;</p>\n<p><strong>Composition</strong> : Eau désionisée, Cacao, Huiles vierges d’amande douce, coco, baobab, gel aloe vera, glycérine, vitamine E, fragrance</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/BODY-BUTTER-COCO-2-scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/BODY-BUTTER-COCO-2-scaled.jpg",
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/BODY-BUTTER-COCO-5-scaled.jpg"
+    ],
+    "categories": [
+      {
+        "name": "Crèmes corps",
+        "slug": "cremes-corps-2"
+      },
+      {
+        "name": "Hydratants",
+        "slug": "hydratants-corps"
+      }
+    ],
+    "attributes": [
+      {
+        "name": "Contenance",
+        "options": [
+          "250 ml"
+        ],
+        "prices": {
+          "250 ml": 10000
+        }
+      }
+    ],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "Appliquer votre Cocoa body butter après votre bain matin et / ou soir, massez jusqu’à la pénétration complète. Il peut être utilisé en combo avec un lait pour un maximum de nutrition. Convient à tout type de peau en particulier sèche, sensible et atopique.  Peut être utiliser pour prévenir et /ou atténuer les vergetures.",
+    "composition": "Eau désionisée, Cacao, Huiles vierges d’amande douce, coco, baobab, gel aloe vera, glycérine, vitamine E, fragrance",
+    "weight_volume": "100% Naturel",
+    "section": "corps",
+    "sub_category": "laits-et-cremes",
+    "also_in_corps": false,
+    "corps_sub_category": null,
+    "is_bestseller": false,
+    "is_featured": false,
+    "skin_types": [
+      "Peaux sèches",
+      "Peaux sensibles"
+    ]
+  },
+  {
+    "wc_id": 6044,
+    "name": "Crème Hydra Mains Cacao",
+    "slug": "hydra-mains-cacao-baobab",
+    "type": "simple",
+    "price": 2900,
+    "regular_price": 2900,
+    "sale_price": null,
+    "on_sale": false,
+    "short_description": "Une crème hydratante au beurre de cacao brut qui prend soin de vos mains en les réparant tout en les rendant plus belles et plus douces. Sa formule enrichie en huile de baobab et aloe vera la rend particulièrement nourrissante",
+    "description": "<p><b>Utilisation </b>: Appliquer sur vos mains et masser pour la faire pénétrer chaque fois que besoin sera. Vos mains sont instantanément adoucies.</p>\n<p><b>Composition </b>: eau désionisée, beurre de cacao, huile vierge de baobab, huile vierge de pépins de raisins, aloe vera, allantoine, vitamine E, conservateur, fragrance<span class=\"Apple-converted-space\"> </span></p>\n<p><b>Format</b> : 50 ml<span class=\"Apple-converted-space\"> </span></p>",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/HYDRA-MAINS-50ML-1-scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/HYDRA-MAINS-50ML-1-scaled.jpg",
+      "https://naturdermcosmetics.com/wp-content/uploads/2022/06/Screenshot_20220630-130243_Gallery-scaled.jpg"
+    ],
+    "categories": [
+      {
+        "name": "Crèmes corps",
+        "slug": "cremes-corps-2"
+      },
+      {
+        "name": "Hydratants",
+        "slug": "hydratants-corps"
+      }
+    ],
+    "attributes": [],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "Appliquer sur vos mains et masser pour la faire pénétrer chaque fois que besoin sera. Vos mains sont instantanément adoucies.",
+    "composition": "eau désionisée, beurre de cacao, huile vierge de baobab, huile vierge de pépins de raisins, aloe vera, allantoine, vitamine E, conservateur, fragrance",
+    "weight_volume": "100% Naturel",
+    "section": "corps",
+    "sub_category": "laits-et-cremes",
+    "also_in_corps": false,
+    "corps_sub_category": null,
+    "is_bestseller": false,
+    "is_featured": false,
+    "skin_types": [
+      "Peaux sèches"
+    ]
+  },
+  {
+    "wc_id": 6043,
+    "name": "KISS ME Lip Balm",
+    "slug": "kiss-me-lip-balm",
+    "type": "variable",
+    "price": 1500,
+    "regular_price": 1500,
+    "sale_price": null,
+    "on_sale": false,
+    "short_description": "Un baume à lèvres naturel à base de beurre de cacao bio et d’amande douce. Il fera du bien à vos lèvres, particulièrement si elles sont sèches ou gercées. Parfums Disponibles : Chocolat – Menthe – Lavande – Lemongrass – Orange – Pamplemousse",
+    "description": "<p>&nbsp;</p>\n<p><b>Utilisation </b>: Appliquer sur les lèvres à tout moment que le besoin se fera sentir. Il convient à toute la famille (homme, femme et enfants)</p>\n<p><b>Composition </b>: Cacao brut, huile d’amande douce, huile de pépin de raisin, cire d&rsquo;abeille, vitamine E</p>\n<p>&nbsp;</p>\n<p><b>Forma</b>t : 4.5 g</p>",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/LIPS-1-scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/LIPS-1-scaled.jpg",
+      "https://naturdermcosmetics.com/wp-content/uploads/2020/07/20210504_091530-scaled.jpg"
+    ],
+    "categories": [
+      {
+        "name": "Baumes à lèvres",
+        "slug": "baumes-a-levres"
+      },
+      {
+        "name": "Visage",
+        "slug": "visage"
+      }
+    ],
+    "attributes": [
+      {
+        "name": "Parfum",
+        "options": [
+          "Chocolat",
+          "Lavande",
+          "Lemongrass",
+          "Menthe",
+          "Orange",
+          "Pamplemousse"
+        ],
+        "prices": {
+          "Chocolat": 1500,
+          "Lavande": 1500,
+          "Lemongrass": 1500,
+          "Menthe": 1500,
+          "Orange": 1500,
+          "Pamplemousse": 1500
+        }
+      }
+    ],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "Appliquer sur les lèvres à tout moment que le besoin se fera sentir. Il convient à toute la famille (homme, femme et enfants)",
+    "composition": "Cacao brut, huile d’amande douce, huile de pépin de raisin, cire d’abeille, vitamine E",
+    "weight_volume": "100% Naturel",
+    "section": "visage",
+    "sub_category": "baumes-a-levres",
+    "also_in_corps": false,
+    "corps_sub_category": null,
+    "is_bestseller": false,
+    "is_featured": false,
+    "skin_types": [
+      "Peaux sèches",
+      "Peaux sensibles"
+    ]
+  },
+  {
+    "wc_id": 6028,
+    "name": "Lait Multivitaminé Cacao – Carotte",
+    "slug": "lait-multivitamine-cacao-carotte-naturderm",
+    "type": "variable",
+    "price": 8500,
+    "regular_price": 8500,
+    "sale_price": null,
+    "on_sale": false,
+    "short_description": "Le lait Multivitaminé est un lait corporel nourrissant à base de beurre de cacao, d’huile de carotte, papaye et pépins de raisins. Il hydrate et unifie votre peau en la laissant souple, révélant l’éclat naturel de votre peau. Formule enrichie à l’aloe vera, à la provitamine B5, extrait de réglisse et à la vitamine E.",
+    "description": "<p>&nbsp;</p>\n<p><strong>Utilisation</strong> : Appliquer votre lait après votre bain matin et/ou soir, massez jusqu’à pénétration complète.</p>\n<p>Convient à tout type de peau en particulier celle sujette à la discoloration ou irrégularité de teint.</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>\n<p><strong>Composition</strong> : Eau désionisée, beurre de cacao, huiles de carotte, papaye, de pépins de raisin, aloe vera, vitamine E, fragrance</p>\n<p>&nbsp;</p>",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/LAIT-MULTIVITAMINE-500ML-scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/LAIT-MULTIVITAMINE-500ML-scaled.jpg",
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/LAIT-MULTIVITAMINE-250ML-scaled.jpg"
+    ],
+    "categories": [
+      {
+        "name": "Hydratants",
+        "slug": "hydratants-corps"
+      },
+      {
+        "name": "Laits",
+        "slug": "laits"
+      }
+    ],
+    "attributes": [
+      {
+        "name": "Contenance",
+        "options": [
+          "250 ml",
+          "500 ml"
+        ],
+        "prices": {
+          "250 ml": 8500,
+          "500 ml": 14900
+        }
+      }
+    ],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "Appliquer votre lait après votre bain matin et/ou soir, massez jusqu’à pénétration complète.",
+    "composition": "Eau désionisée, beurre de cacao, huiles de carotte, papaye, de pépins de raisin, aloe vera, vitamine E, fragrance",
+    "weight_volume": "250 ml / 500 ml",
+    "section": "corps",
+    "sub_category": "laits-et-cremes",
+    "also_in_corps": false,
+    "corps_sub_category": null,
+    "is_bestseller": true,
+    "is_featured": true,
+    "skin_types": [
+      "Peaux sèches",
+      "Teint terne & Taches"
+    ]
+  },
+  {
+    "wc_id": 6022,
+    "name": "Lait Velouté Cacao – Amande",
+    "slug": "lait-veloute-cacao-amande-naturderm",
+    "type": "variable",
+    "price": 8500,
+    "regular_price": 8500,
+    "sale_price": null,
+    "on_sale": false,
+    "short_description": "Le lait velouté est lait corporel nourrissant à base de beurre de cacao brut, d’huile d’amande douce et d’huile palmiste. Votre peau est hydratée, apaisée et nourrie. Et ainsi, votre peau devient plus éclatante. Un lait idéal en tant d’harmattan et particulièrement recommandé pour les peaux sèches, atopiques et sensibles.",
+    "description": "<p>&nbsp;</p>\n<p><strong>Utilisation</strong> : Appliquer votre lait velouté après votre bain matin et / ou soir, massez jusqu’à pénétration complète. Convient à tout type de peau en particulier sèche, sensible et atopique. Il convient à toute la famille (homme, femme et enfants)</p>\n<p>&nbsp;</p>\n<p><strong>Composition</strong> : Eau désionisée, cacao brut, huile d’amande douce, huile palmiste, aloe vera, extrait de centella, allantoine, vitamine E, fragrance.</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>",
+    "image": "https://naturdermcosmetics.com/wp-content/uploads/2026/08/LAIT-VELOUTE-CACO-500ML-1-scaled.jpg",
+    "gallery": [
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/LAIT-VELOUTE-CACO-500ML-1-scaled.jpg",
+      "https://naturdermcosmetics.com/wp-content/uploads/2026/08/LAIT-VELOUTE-CACA0-250ML-2-scaled.jpg"
+    ],
+    "categories": [
+      {
+        "name": "Hydratants",
+        "slug": "hydratants-corps"
+      },
+      {
+        "name": "Laits",
+        "slug": "laits"
+      }
+    ],
+    "attributes": [
+      {
+        "name": "Contenance",
+        "options": [
+          "250 ml",
+          "500 ml"
+        ],
+        "prices": {
+          "250 ml": 8500,
+          "500 ml": 14900
+        }
+      }
+    ],
+    "average_rating": 0.0,
+    "review_count": 0,
+    "usage_instructions": "Appliquer votre lait velouté après votre bain matin et / ou soir, massez jusqu’à pénétration complète. Convient à tout type de peau en particulier sèche, sensible et atopique. Il convient à toute la famille (homme, femme et enfants)",
+    "composition": "Eau désionisée, cacao brut, huile d’amande douce, huile palmiste, aloe vera, extrait de centella, allantoine, vitamine E, fragrance.",
+    "weight_volume": "250 ml / 500 ml",
+    "section": "corps",
+    "sub_category": "laits-et-cremes",
+    "also_in_corps": false,
+    "corps_sub_category": null,
+    "is_bestseller": true,
+    "is_featured": true,
+    "skin_types": [
+      "Peaux sèches",
+      "Peaux sensibles",
+      "Teint terne & Taches"
+    ]
+  }
+]

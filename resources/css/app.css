@@ -1,0 +1,65 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    /*
+     * CHARTE GRAPHIQUE NATUR'DERM ROSE (Sections 2.3 & 3 - Pages 7 & 12)
+     * - Police principale (Titres & Logotype "Natur'Derm") : Gill Sans SemiBold
+     * - Police d'accompagnement (Baseline "La Beauté au Naturel" & sous-titres) : Aristotelica Pro Text Extralight
+     */
+    --font-sans: 'Gill Sans', 'Gill Sans MT', 'Aristotelica Pro Text', 'Quicksand', 'Cabin', ui-sans-serif, system-ui, sans-serif;
+    --font-serif: 'Gill Sans', 'Gill Sans MT', 'Gill Sans Nova', 'Cabin', ui-sans-serif, system-ui, sans-serif;
+    --font-baseline: 'Aristotelica Pro Text', 'Quicksand', ui-sans-serif, system-ui, sans-serif;
+    --font-display: 'Gill Sans Light', ui-sans-serif, system-ui, sans-serif;
+
+    /*
+     * CHARTE GRAPHIQUE NATUR'DERM ROSE (Section 2.2 - Page 6)
+     * - Couleur Primaire (Rose Magenta Vif) : #fb0254 (R:251, V:2, B:84 | C:0%, M:100%, J:57%, N:0%)
+     * - Couleur Secondaire (Rose Lotus Tendre) : #ff4daf (R:255, V:77, B:175 | C:0%, M:83%, J:0%, N:0%)
+     */
+    --color-brand-50: #fff0f6;
+    --color-brand-100: #ffe0ee;
+    --color-brand-200: #ffc2df;
+    --color-brand-300: #ff8ec8;
+    --color-brand-400: #ff4daf;
+    --color-brand-500: #fd247c;
+    --color-brand-600: #fb0254;
+    --color-brand-700: #d80047;
+    --color-brand-800: #b1003a;
+    --color-brand-900: #8c002e;
+
+    --color-leaf-50: #f4f9ee;
+    --color-leaf-100: #e6f2d8;
+    --color-leaf-500: #88c14a;
+    --color-leaf-600: #67a671;
+    --color-leaf-700: #3d7a47;
+
+    /* Nuances neutres & contrastes harmonisés avec le Rose Natur'Derm (#fb0254 / #ff4daf) */
+    --color-cacao-50: #fffbfd;
+    --color-cacao-100: #fff2f7;
+    --color-cacao-200: #ffe4ef;
+    --color-cacao-700: #4a2030;
+    --color-cacao-800: #2b121c;
+    --color-cacao-900: #180a10;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Application stricte de Gill Sans SemiBold sur les titres et Aristotelica Pro Text Extralight sur la baseline */
+.font-serif {
+    font-family: var(--font-serif);
+    font-weight: 600;
+    letter-spacing: -0.01em;
+}
+
+.font-baseline {
+    font-family: var(--font-baseline);
+    font-weight: 300;
+    letter-spacing: 0.03em;
+}
