@@ -8,6 +8,7 @@ use App\Http\Controllers\CustomFormulationController;
 use App\Http\Controllers\HomeController;
 use App\Http\Controllers\PageController;
 use App\Http\Controllers\ShopController;
+use App\Http\Controllers\WordPressWebhookController;
 use Illuminate\Support\Facades\Route;
 
 // Accueil
@@ -64,3 +65,7 @@ Route::get('/mon-compte', [AccountController::class, 'index'])->name('account.in
 Route::post('/mon-compte/connexion', [AccountController::class, 'login'])->name('account.login');
 Route::post('/mon-compte/inscription', [AccountController::class, 'register'])->name('account.register');
 Route::post('/mon-compte/deconnexion', [AccountController::class, 'logout'])->name('account.logout');
+
+// Pont de Synchronisation WordPress / WooCommerce (Webhooks en temps réel & Synchronisation manuelle)
+Route::post('/webhooks/woocommerce', [WordPressWebhookController::class, 'handleWooCommerce'])->name('webhooks.woocommerce');
+Route::post('/admin/wp-sync', [WordPressWebhookController::class, 'triggerSync'])->name('admin.wp.sync');

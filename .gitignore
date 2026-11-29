@@ -3,6 +3,7 @@
 .env
 .env.backup
 .env.production
+.env.production.prisca
 .phpactor.json
 .phpunit.result.cache
 /.codex
@@ -14,7 +15,6 @@
 /.zed
 /auth.json
 /node_modules
-/public/build
 /public/fonts-manifest.dev.json
 /public/hot
 /public/storage
@@ -25,3 +25,5 @@ _ide_helper.php
 Homestead.json
 Homestead.yaml
 Thumbs.db
+.htaccess
+.htaccess*

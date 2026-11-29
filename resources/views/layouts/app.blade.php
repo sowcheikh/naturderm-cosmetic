@@ -390,20 +390,20 @@
     <!-- Footer Natur'Derm (Charte Graphique : #fb0254 & #ff4daf + Gill Sans SemiBold & Aristotelica Pro Text Extralight) -->
     <footer class="bg-cacao-900 text-cacao-100 pt-16 pb-12 border-t-4 border-brand-600 mt-20">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <!-- Top CTA Banner inside Footer (Dégradé officiel #fb0254 -> #ff4daf de la Charte Graphique) -->
-            <div class="bg-gradient-to-r from-brand-600 via-brand-500 to-brand-400 rounded-3xl p-8 sm:p-10 mb-14 shadow-xl flex flex-col lg:flex-row items-center justify-between gap-6">
+            <!-- Top CTA Banner inside Footer (Fond uni léger sans dégradé) -->
+            <div class="bg-brand-50 border border-brand-100 rounded-3xl p-8 sm:p-10 mb-14 shadow-sm flex flex-col lg:flex-row items-center justify-between gap-6">
                 <div>
-                    <span class="inline-block font-baseline text-xs uppercase tracking-widest text-white/90 font-semibold mb-2">Cosmétique Dermo-Personnalisée</span>
-                    <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-white">Offrez à votre peau la douceur qu’elle mérite</h3>
-                    <p class="text-white/95 text-sm sm:text-base mt-1 max-w-2xl">
+                    <span class="inline-block font-baseline text-xs uppercase tracking-widest text-brand-600 font-semibold mb-2">Cosmétique Dermo-Personnalisée</span>
+                    <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-stone-900">Offrez à votre peau la douceur qu’elle mérite</h3>
+                    <p class="text-stone-600 text-sm sm:text-base mt-1 max-w-2xl">
                         Peau sensible, grasse, sèche ou en transition après l’arrêt de la dépigmentation ? Faites votre diagnostic ou commandez directement en ligne.
                     </p>
                 </div>
                 <div class="flex flex-wrap items-center gap-3 shrink-0">
-                    <a href="{{ route('custom.index') }}" class="px-6 py-3.5 rounded-full bg-white text-brand-600 font-bold text-sm hover:bg-brand-50 transition shadow-md">
+                    <a href="{{ route('custom.index') }}" class="px-6 py-3.5 rounded-full bg-brand-600 text-white font-bold text-sm hover:bg-brand-700 transition shadow-sm">
                         Diagnostic Sur-Mesure
                     </a>
-                    <a href="{{ route('shop.index') }}" class="px-6 py-3.5 rounded-full bg-cacao-900/80 border border-white/30 text-white font-bold text-sm hover:bg-cacao-900 transition">
+                    <a href="{{ route('shop.index') }}" class="px-6 py-3.5 rounded-full bg-white border border-brand-200 text-stone-800 font-bold text-sm hover:border-brand-600 hover:text-brand-600 transition">
                         Découvrir la gamme
                     </a>
                 </div>

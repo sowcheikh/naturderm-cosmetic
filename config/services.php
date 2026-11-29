@@ -35,4 +35,11 @@ return [
         ],
     ],
 
+    'wordpress' => [
+        'url' => rtrim(env('WORDPRESS_URL', 'https://naturdermcosmetics.com'), '/'),
+        'wc_consumer_key' => env('WC_CONSUMER_KEY'),
+        'wc_consumer_secret' => env('WC_CONSUMER_SECRET'),
+        'wc_webhook_secret' => env('WC_WEBHOOK_SECRET'),
+    ],
+
 ];

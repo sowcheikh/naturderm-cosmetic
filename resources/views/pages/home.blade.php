@@ -238,49 +238,51 @@
     </section>
 
     <!-- CUSTOM FORMULATION ("Vos produits faits sur mesure par Natur'Derm") -->
-    <section class="py-16 bg-gradient-to-br from-cacao-900 via-brand-900 to-cacao-900 text-white">
+    <section class="py-16 bg-brand-50 border-y border-brand-100">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
                 <div class="lg:col-span-7 space-y-5">
-                    <span class="px-3.5 py-1 rounded-full bg-brand-500/30 border border-brand-400/40 text-brand-200 text-xs font-bold uppercase tracking-widest">
-                        Exclusivité Laboratoire Natur’Derm
+                    <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white border border-brand-200 text-brand-600 text-xs font-bold uppercase tracking-widest shadow-2xs">
+                        <x-fas-flask class="w-3.5 h-3.5 text-brand-600" />
+                        <span>Exclusivité Laboratoire Natur’Derm</span>
                     </span>
-                    <h2 class="font-serif text-3xl sm:text-4xl font-bold leading-tight">
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-stone-900 leading-tight">
                         Vos produits faits sur mesure par Natur’Derm
                     </h2>
-                    <p class="text-cacao-100 text-base leading-relaxed">
-                        Savons naturels, crèmes pour le visage, chantilly au beurre de cacao, crèmes de douche gommantes… <strong>Votre peau est unique, vous êtes UNIQUE.</strong>
+                    <p class="text-stone-600 text-base leading-relaxed">
+                        Savons naturels, crèmes pour le visage, chantilly au beurre de cacao, crèmes de douche gommantes… <strong class="text-stone-900">Votre peau est unique, vous êtes UNIQUE.</strong>
                     </p>
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 text-sm">
-                        <div class="flex items-center gap-2.5 bg-white/10 rounded-xl p-3">
-                            <span class="text-brand-300 text-lg">✓</span>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 text-sm text-stone-700">
+                        <div class="flex items-center gap-2.5 bg-white border border-brand-100 rounded-xl p-3.5 shadow-2xs">
+                            <x-fas-check class="w-4 h-4 text-brand-600 shrink-0" />
                             <span>Vous avez la peau sensible ou réactive ?</span>
                         </div>
-                        <div class="flex items-center gap-2.5 bg-white/10 rounded-xl p-3">
-                            <span class="text-brand-300 text-lg">✓</span>
+                        <div class="flex items-center gap-2.5 bg-white border border-brand-100 rounded-xl p-3.5 shadow-2xs">
+                            <x-fas-check class="w-4 h-4 text-brand-600 shrink-0" />
                             <span>Vous avez une peau grasse à imperfections ?</span>
                         </div>
-                        <div class="flex items-center gap-2.5 bg-white/10 rounded-xl p-3">
-                            <span class="text-brand-300 text-lg">✓</span>
+                        <div class="flex items-center gap-2.5 bg-white border border-brand-100 rounded-xl p-3.5 shadow-2xs">
+                            <x-fas-check class="w-4 h-4 text-brand-600 shrink-0" />
                             <span>Vous voulez arrêter la dépigmentation ?</span>
                         </div>
-                        <div class="flex items-center gap-2.5 bg-white/10 rounded-xl p-3">
-                            <span class="text-brand-300 text-lg">✓</span>
+                        <div class="flex items-center gap-2.5 bg-white border border-brand-100 rounded-xl p-3.5 shadow-2xs">
+                            <x-fas-check class="w-4 h-4 text-brand-600 shrink-0" />
                             <span>Vous préférez des huiles ou parfums particuliers ?</span>
                         </div>
                     </div>
                     <div class="flex flex-wrap items-center gap-4 pt-4">
-                        <a href="{{ route('custom.index') }}" class="px-7 py-4 rounded-full bg-brand-500 hover:bg-brand-400 text-white font-bold text-sm shadow-lg transition">
+                        <a href="{{ route('custom.index') }}" class="px-7 py-4 rounded-full bg-brand-600 hover:bg-brand-700 text-white font-bold text-sm shadow-md transition">
                             Lancer mon diagnostic sur-mesure
                         </a>
-                        <a href="mailto:prisca@naturdermcosmetics.com" class="px-6 py-4 rounded-full bg-white/10 hover:bg-white/20 text-white font-bold text-sm transition">
-                            prisca@naturdermcosmetics.com
+                        <a href="mailto:prisca@naturdermcosmetics.com" class="px-6 py-4 rounded-full bg-white border border-brand-200 hover:border-brand-600 text-stone-800 hover:text-brand-600 font-bold text-sm transition flex items-center gap-2">
+                            <x-fas-envelope class="w-4 h-4 text-brand-600" />
+                            <span>prisca@naturdermcosmetics.com</span>
                         </a>
                     </div>
                 </div>
 
                 <!-- Right Card: Featured Boxes Preview -->
-                <div class="lg:col-span-5 bg-white text-stone-800 rounded-3xl p-6 sm:p-8 shadow-2xl">
+                <div class="lg:col-span-5 bg-white text-stone-800 rounded-3xl p-6 sm:p-8 border border-brand-100 shadow-lg">
                     <span class="text-xs font-bold uppercase tracking-wider text-brand-600">Routines Complètes</span>
                     <h3 class="font-serif text-2xl font-bold text-stone-900 mt-1 mb-4">Nos Box Phares Prêtes à l’Emploi</h3>
                     <div class="space-y-4">

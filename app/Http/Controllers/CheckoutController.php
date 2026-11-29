@@ -6,6 +6,7 @@ use App\Models\Order;
 use App\Models\OrderItem;
 use App\Models\ShippingZone;
 use App\Services\CartService;
+use App\Services\WordPressSyncService;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Str;
@@ -126,6 +127,9 @@ class CheckoutController extends Controller
         }
 
         $this->cart->clear();
+
+        // Synchronise automatiquement la commande dans le back-office WooCommerce si les clés API sont configurées
+        app(WordPressSyncService::class)->pushOrderToWooCommerce($order->load('items.product', 'shippingZone'));
 
         return redirect()->route('checkout.confirmation', $order->order_number);
     }

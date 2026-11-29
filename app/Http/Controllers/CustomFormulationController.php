@@ -61,7 +61,7 @@ class CustomFormulationController extends Controller
 
         return redirect()
             ->route('custom.index', ['skin_type' => $validated['skin_type']])
-            ->with('formulation_created', $formulation);
+            ->with('formulation_created', $formulation->toArray());
     }
 }
 

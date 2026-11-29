@@ -4,15 +4,15 @@
 
 @section('content')
 
-    <section class="bg-gradient-to-br from-cacao-900 via-brand-800 to-cacao-900 text-white py-16">
+    <section class="bg-brand-50 border-b border-brand-100 py-16">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/15 text-brand-200 text-xs font-bold uppercase tracking-widest mb-3">
-                <x-fas-flask class="w-3.5 h-3.5 text-brand-300" />
+            <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-brand-200 text-brand-600 text-xs font-bold uppercase tracking-widest mb-3 shadow-2xs">
+                <x-fas-flask class="w-3.5 h-3.5 text-brand-600" />
                 <span>Laboratoire Dermo-Cosmétique Natur’Derm — Dakar</span>
             </span>
-            <h1 class="font-serif text-4xl sm:text-5xl font-bold">Vos produits faits sur mesure par Natur’Derm</h1>
-            <p class="text-base sm:text-lg text-cacao-100 max-w-3xl mx-auto mt-3">
-                Votre peau est unique, vous êtes UNIQUE. Répondez à ce diagnostic conçu par <strong>Dr. Prisca Evilsone</strong> (Docteur en pharmacie) pour commander votre préparation personnalisée ou découvrir la routine adaptée à votre épiderme.
+            <h1 class="font-serif text-4xl sm:text-5xl font-bold text-stone-900">Vos produits faits sur mesure par Natur’Derm</h1>
+            <p class="text-base sm:text-lg text-stone-600 max-w-3xl mx-auto mt-3">
+                Votre peau est unique, vous êtes UNIQUE. Répondez à ce diagnostic conçu par <strong class="text-stone-900">Dr. Prisca Evilsone</strong> (Docteur en pharmacie) pour commander votre préparation personnalisée ou découvrir la routine adaptée à votre épiderme.
             </p>
         </div>
     </section>
@@ -20,22 +20,29 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
 
         @if(session('formulation_created'))
-            @php $f = session('formulation_created'); @endphp
+            @php
+                $rawFormulation = session('formulation_created');
+                $fReference = data_get($rawFormulation, 'reference', 'DIAG-ND');
+                $fFullName = data_get($rawFormulation, 'full_name', '');
+                $fSkinType = data_get($rawFormulation, 'skin_type', request('skin_type', ''));
+                $fPhone = data_get($rawFormulation, 'phone', '');
+                $fConcerns = (array) data_get($rawFormulation, 'concerns', []);
+            @endphp
             <div class="mb-12 bg-leaf-50 border-2 border-leaf-500 rounded-3xl p-8 shadow-lg">
                 <div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
                     <div class="space-y-2">
                         <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-leaf-600 text-white text-xs font-bold uppercase">
                             <x-fas-circle-check class="w-3.5 h-3.5" />
-                            <span>Demande enregistrée — Réf : {{ $f->reference }}</span>
+                            <span>Demande enregistrée — Réf : {{ $fReference }}</span>
                         </span>
                         <h2 class="font-serif text-2xl sm:text-3xl font-bold text-stone-900">
-                            Merci {{ $f->full_name }} ! Votre diagnostic a été transmis au Dr. Prisca Evilsone.
+                            Merci {{ $fFullName }} ! Votre diagnostic a été transmis au Dr. Prisca Evilsone.
                         </h2>
                         <p class="text-sm text-stone-700">
-                            Type de peau : <strong>{{ $f->skin_type }}</strong> • Téléphone : <strong>{{ $f->phone }}</strong>
+                            Type de peau : <strong>{{ $fSkinType }}</strong> • Téléphone : <strong>{{ $fPhone }}</strong>
                         </p>
                     </div>
-                    <a href="https://wa.me/221784445051?text={{ urlencode('Bonjour Dr. Prisca ! Je viens de remplir mon diagnostic Sur-Mesure (Réf ' . $f->reference . '). Nom: ' . $f->full_name . ', Type de peau: ' . $f->skin_type . ', Objectifs: ' . implode(', ', $f->concerns ?? [])) }}"
+                    <a href="https://wa.me/221784445051?text={{ urlencode('Bonjour Dr. Prisca ! Je viens de remplir mon diagnostic Sur-Mesure (Réf ' . $fReference . '). Nom: ' . $fFullName . ', Type de peau: ' . $fSkinType . ', Objectifs: ' . implode(', ', $fConcerns)) }}"
                        target="_blank" rel="noopener"
                        class="px-6 py-4 rounded-2xl bg-[#25D366] hover:bg-[#1ebe5b] text-white font-bold text-sm shadow-md transition shrink-0 flex items-center justify-center gap-2">
                         <x-fab-whatsapp class="w-4 h-4" />
@@ -99,7 +106,7 @@
                                 'Peau Normale en quête d’Éclat' => 'Besoin d’unification, d’entretien et de bonne mine',
                             ] as $sLabel => $sDesc)
                                 <label class="cursor-pointer">
-                                    <input type="radio" name="skin_type" value="{{ $sLabel }}" required class="peer sr-only" {{ $loop->first ? 'checked' : '' }}>
+                                    <input type="radio" name="skin_type" value="{{ $sLabel }}" required class="peer sr-only" {{ (request('skin_type') === $sLabel || (!request('skin_type') && $loop->first)) ? 'checked' : '' }}>
                                     <div class="p-4 rounded-2xl border-2 border-stone-200 peer-checked:border-brand-600 peer-checked:bg-brand-50/70 transition">
                                         <p class="font-bold text-sm text-stone-900">{{ $sLabel }}</p>
                                         <p class="text-xs text-stone-500 mt-0.5">{{ $sDesc }}</p>
