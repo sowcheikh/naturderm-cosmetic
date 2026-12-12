@@ -55,12 +55,13 @@
 
                 <!-- Right Column: Visual Composition -->
                 <div class="lg:col-span-5 relative">
-                    <div class="relative rounded-[2rem] overflow-hidden shadow-2xl border-4 border-white bg-cacao-100 aspect-[4/5]">
-                        <img src="https://naturdermcosmetics.com/wp-content/uploads/2026/08/file_00000000f75c820c9e744795ad87838d-scaled.png"
-                             alt="Gamme Natur'Derm Cosmetics"
-                             class="w-full h-full object-cover">
-                        <div class="absolute inset-0 bg-gradient-to-t from-cacao-900/70 via-transparent to-transparent"></div>
-                        <div class="absolute bottom-5 left-5 right-5 bg-white/95 backdrop-blur-md rounded-2xl p-4 shadow-lg flex items-center justify-between">
+                    <div class="rounded-[2rem] overflow-hidden shadow-xl border border-brand-100 bg-white">
+                        <div class="p-3 sm:p-4 bg-white flex items-center justify-center">
+                            <img src="https://naturdermcosmetics.com/wp-content/uploads/2026/08/file_00000000f75c820c9e744795ad87838d-scaled.png"
+                                 alt="Gamme Natur'Derm Cosmetics"
+                                 class="w-full h-auto max-h-[420px] object-contain rounded-2xl">
+                        </div>
+                        <div class="border-t border-stone-100 bg-cacao-50 px-5 py-4 flex items-center justify-between gap-3">
                             <div>
                                 <p class="text-xs font-bold uppercase tracking-wider text-brand-600">Ingrédient Signature</p>
                                 <p class="font-serif text-base font-bold text-stone-900">Beurre de Cacao 100 % Pur</p>
@@ -124,49 +125,55 @@
         <div class="text-center max-w-2xl mx-auto mb-12">
             <span class="text-xs font-bold uppercase tracking-widest text-brand-600">Explorez Nos Univers</span>
             <h2 class="font-serif text-3xl sm:text-4xl font-bold text-stone-900 mt-2">Une gamme complète pour votre peau</h2>
-            <p class="text-sm sm:text-base text-stone-600 mt-2">
-                Chez Natur’Derm, vous trouverez le soin idéal quel que soit votre type de peau : sèche, mixte, grasse ou sensible.
-            </p>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
             <!-- Visage -->
-            <a href="{{ route('shop.visage') }}" class="group relative rounded-3xl overflow-hidden aspect-[4/5] shadow-lg block bg-cacao-900">
-                <img src="https://naturdermcosmetics.com/wp-content/uploads/2026/08/HYDRA-ECLAT-CREME-PS-1-scaled.jpg" alt="Soins Visage" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-90">
-                <div class="absolute inset-0 bg-gradient-to-t from-cacao-900/90 via-cacao-900/20 to-transparent"></div>
-                <div class="absolute bottom-0 inset-x-0 p-7 text-white">
-                    <span class="px-3 py-1 rounded-full bg-brand-600 text-[11px] font-bold uppercase tracking-wider">32 Soins ciblés</span>
-                    <h3 class="font-serif text-3xl font-bold mt-3">Visage</h3>
-                    <p class="text-sm text-cacao-100 mt-1">Nettoyants, Eaux Florales, Sérums Natur’Élixir, Crèmes Hydra’Éclat & Huiles vierges</p>
-                    <span class="inline-flex items-center gap-2 text-sm font-bold text-brand-300 mt-4 group-hover:translate-x-1 transition-transform">
+            <a href="{{ route('shop.visage') }}" class="group rounded-3xl overflow-hidden shadow-sm hover:shadow-xl border border-stone-200/80 hover:border-brand-300 bg-white transition flex flex-col">
+                <div class="aspect-[4/3] bg-white p-4 flex items-center justify-center border-b border-stone-100 overflow-hidden">
+                    <img src="https://naturdermcosmetics.com/wp-content/uploads/2026/08/HYDRA-ECLAT-CREME-PS-1-scaled.jpg" alt="Soins Visage" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="p-6 flex-1 flex flex-col justify-between">
+                    <div>
+                        <span class="px-3 py-1 rounded-full bg-brand-50 text-brand-600 text-[11px] font-bold uppercase tracking-wider">32 Soins ciblés</span>
+                        <h3 class="font-serif text-2xl font-bold text-stone-900 mt-3 group-hover:text-brand-600 transition">Visage</h3>
+                        <p class="text-sm text-stone-600 mt-1">Nettoyants, Eaux Florales, Sérums Natur’Élixir, Crèmes Hydra’Éclat & Huiles vierges</p>
+                    </div>
+                    <span class="inline-flex items-center gap-2 text-sm font-bold text-brand-600 mt-4 group-hover:translate-x-1 transition-transform">
                         Découvrir la gamme Visage →
                     </span>
                 </div>
             </a>
 
             <!-- Corps -->
-            <a href="{{ route('shop.corps') }}" class="group relative rounded-3xl overflow-hidden aspect-[4/5] shadow-lg block bg-cacao-900">
-                <img src="https://naturdermcosmetics.com/wp-content/uploads/2026/08/file_000000008b5c71fd892a1b0b42ca45ba.png" alt="Soins Corps" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-90">
-                <div class="absolute inset-0 bg-gradient-to-t from-cacao-900/90 via-cacao-900/20 to-transparent"></div>
-                <div class="absolute bottom-0 inset-x-0 p-7 text-white">
-                    <span class="px-3 py-1 rounded-full bg-leaf-600 text-[11px] font-bold uppercase tracking-wider">Au Beurre de Cacao</span>
-                    <h3 class="font-serif text-3xl font-bold mt-3">Corps</h3>
-                    <p class="text-sm text-cacao-100 mt-1">Laits Velouté & Multivitaminé, Cocoa Body Butter, Savons surgras & Huiles de massage</p>
-                    <span class="inline-flex items-center gap-2 text-sm font-bold text-brand-300 mt-4 group-hover:translate-x-1 transition-transform">
+            <a href="{{ route('shop.corps') }}" class="group rounded-3xl overflow-hidden shadow-sm hover:shadow-xl border border-stone-200/80 hover:border-brand-300 bg-white transition flex flex-col">
+                <div class="aspect-[4/3] bg-white p-4 flex items-center justify-center border-b border-stone-100 overflow-hidden">
+                    <img src="https://naturdermcosmetics.com/wp-content/uploads/2026/08/file_000000008b5c71fd892a1b0b42ca45ba.png" alt="Soins Corps" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="p-6 flex-1 flex flex-col justify-between">
+                    <div>
+                        <span class="px-3 py-1 rounded-full bg-leaf-50 text-leaf-700 text-[11px] font-bold uppercase tracking-wider">Au Beurre de Cacao</span>
+                        <h3 class="font-serif text-2xl font-bold text-stone-900 mt-3 group-hover:text-brand-600 transition">Corps</h3>
+                        <p class="text-sm text-stone-600 mt-1">Laits Velouté & Multivitaminé, Cocoa Body Butter, Savons surgras & Huiles de massage</p>
+                    </div>
+                    <span class="inline-flex items-center gap-2 text-sm font-bold text-brand-600 mt-4 group-hover:translate-x-1 transition-transform">
                         Découvrir la gamme Corps →
                     </span>
                 </div>
             </a>
 
             <!-- Nos Box -->
-            <a href="{{ route('shop.box') }}" class="group relative rounded-3xl overflow-hidden aspect-[4/5] shadow-lg block bg-cacao-900">
-                <img src="https://naturdermcosmetics.com/wp-content/uploads/2026/08/Box-Purete-complet-scaled.jpg" alt="Nos Box Routines" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-90">
-                <div class="absolute inset-0 bg-gradient-to-t from-cacao-900/90 via-cacao-900/20 to-transparent"></div>
-                <div class="absolute bottom-0 inset-x-0 p-7 text-white">
-                    <span class="px-3 py-1 rounded-full bg-amber-500 text-cacao-900 text-[11px] font-bold uppercase tracking-wider">9 Coffrets Complets</span>
-                    <h3 class="font-serif text-3xl font-bold mt-3">Nos Box</h3>
-                    <p class="text-sm text-cacao-100 mt-1">Routines clés en main : Anti-Imperfections, Éclat Lumière, Hydratation & Box Corps</p>
-                    <span class="inline-flex items-center gap-2 text-sm font-bold text-brand-300 mt-4 group-hover:translate-x-1 transition-transform">
+            <a href="{{ route('shop.box') }}" class="group rounded-3xl overflow-hidden shadow-sm hover:shadow-xl border border-stone-200/80 hover:border-brand-300 bg-white transition flex flex-col">
+                <div class="aspect-[4/3] bg-white p-4 flex items-center justify-center border-b border-stone-100 overflow-hidden">
+                    <img src="https://naturdermcosmetics.com/wp-content/uploads/2026/08/Box-Purete-complet-scaled.jpg" alt="Nos Box Routines" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="p-6 flex-1 flex flex-col justify-between">
+                    <div>
+                        <span class="px-3 py-1 rounded-full bg-brand-50 text-brand-700 text-[11px] font-bold uppercase tracking-wider">9 Coffrets Complets</span>
+                        <h3 class="font-serif text-2xl font-bold text-stone-900 mt-3 group-hover:text-brand-600 transition">Nos Box</h3>
+                        <p class="text-sm text-stone-600 mt-1">Routines clés en main : Anti-Imperfections, Éclat Lumière, Hydratation & Box Corps</p>
+                    </div>
+                    <span class="inline-flex items-center gap-2 text-sm font-bold text-brand-600 mt-4 group-hover:translate-x-1 transition-transform">
                         Explorer toutes nos Box →
                     </span>
                 </div>
@@ -199,9 +206,13 @@
     <!-- REVELATEUR D'ECLAT & TOUCHER NON GRAS (Authentic Storytelling) -->
     <section class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-            <div class="lg:col-span-6 grid grid-cols-2 gap-4">
-                <img src="https://naturdermcosmetics.com/wp-content/uploads/2020/07/huile-produits-naturels.jpg" alt="Huiles et beurre de cacao Natur'Derm" class="rounded-3xl shadow-lg object-cover h-72 w-full">
-                <img src="https://naturdermcosmetics.com/wp-content/uploads/2024/08/Beurre-de-caca-2.jpeg" alt="Beurre de cacao pur" class="rounded-3xl shadow-lg object-cover h-72 w-full mt-8">
+            <div class="lg:col-span-6 grid grid-cols-2 gap-4 items-center">
+                <div class="rounded-3xl bg-white p-2 border border-stone-100 shadow-md overflow-hidden">
+                    <img src="https://naturdermcosmetics.com/wp-content/uploads/2020/07/huile-produits-naturels.jpg" alt="Huiles et beurre de cacao Natur'Derm" class="rounded-2xl object-contain w-full h-auto">
+                </div>
+                <div class="rounded-3xl bg-white p-2 border border-stone-100 shadow-md overflow-hidden mt-6">
+                    <img src="https://naturdermcosmetics.com/wp-content/uploads/2024/08/Beurre-de-caca-2.jpeg" alt="Beurre de cacao pur" class="rounded-2xl object-contain w-full h-auto">
+                </div>
             </div>
 
             <div class="lg:col-span-6 space-y-6">
@@ -288,7 +299,7 @@
                     <div class="space-y-4">
                         @foreach($featuredBoxes as $box)
                             <div class="flex items-center gap-4 p-3 rounded-2xl bg-cacao-50 hover:bg-brand-50/60 transition border border-stone-100">
-                                <img src="{{ $box->image }}" alt="{{ $box->name }}" class="w-16 h-16 rounded-xl object-cover shrink-0">
+                                <img src="{{ $box->image }}" alt="{{ $box->name }}" class="w-16 h-16 rounded-xl object-contain bg-white p-1 border border-stone-100 shrink-0">
                                 <div class="flex-1 min-w-0">
                                     <a href="{{ route('product.show', $box->slug) }}" class="font-serif font-bold text-sm text-stone-900 hover:text-brand-600 block truncate">
                                         {{ $box->name }}
@@ -333,12 +344,11 @@
         </div>
     </section>
 
-    <!-- CLIENT TESTIMONIALS ("Toutes nos clientes nous recommandent 😍❤️") -->
+    <!-- CLIENT TESTIMONIALS ("Toutes nos clientes nous recommandent") -->
     <section class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center max-w-2xl mx-auto mb-12">
             <span class="text-xs font-bold uppercase tracking-widest text-brand-600">Avis Clients Vérifiés</span>
-            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-stone-900 mt-1">Toutes nos clientes nous recommandent 😍❤️</h2>
-            <p class="text-sm text-stone-500 mt-2">Découvrez les retours authentiques des utilisatrices de la gamme Natur’Derm au Sénégal.</p>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-stone-900 mt-1">Toutes nos clientes nous recommandent</h2>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -383,8 +393,8 @@
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
                 @foreach($latestPosts as $post)
                     <article class="bg-cacao-50 rounded-3xl overflow-hidden border border-stone-200/70 hover:shadow-lg transition flex flex-col">
-                        <a href="{{ route('blog.show', $post->slug) }}" class="aspect-[16/10] bg-stone-200 overflow-hidden block">
-                            <img src="{{ $post->image }}" alt="{{ $post->title }}" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        <a href="{{ route('blog.show', $post->slug) }}" class="aspect-[16/10] bg-white p-2 border-b border-stone-100 overflow-hidden flex items-center justify-center">
+                            <img src="{{ $post->image }}" alt="{{ $post->title }}" loading="lazy" class="w-full h-full object-contain hover:scale-105 transition-transform duration-500">
                         </a>
                         <div class="p-5 flex-1 flex flex-col justify-between">
                             <div>

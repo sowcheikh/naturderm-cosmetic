@@ -4,16 +4,13 @@
 
 @section('content')
 
-    <section class="bg-brand-50 border-b border-brand-100 py-16">
+    <section class="bg-brand-50 border-b border-brand-100 py-12">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-brand-200 text-brand-600 text-xs font-bold uppercase tracking-widest mb-3 shadow-2xs">
                 <x-fas-flask class="w-3.5 h-3.5 text-brand-600" />
                 <span>Laboratoire Dermo-Cosmétique Natur’Derm — Dakar</span>
             </span>
             <h1 class="font-serif text-4xl sm:text-5xl font-bold text-stone-900">Vos produits faits sur mesure par Natur’Derm</h1>
-            <p class="text-base sm:text-lg text-stone-600 max-w-3xl mx-auto mt-3">
-                Votre peau est unique, vous êtes UNIQUE. Répondez à ce diagnostic conçu par <strong class="text-stone-900">Dr. Prisca Evilsone</strong> (Docteur en pharmacie) pour commander votre préparation personnalisée ou découvrir la routine adaptée à votre épiderme.
-            </p>
         </div>
     </section>
 
@@ -72,10 +69,7 @@
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
             <!-- Form (8 cols) -->
             <div class="lg:col-span-8 bg-white rounded-3xl p-8 sm:p-10 border border-stone-200/80 shadow-xs">
-                <h2 class="font-serif text-2xl sm:text-3xl font-bold text-stone-900 mb-2">Formulaire de Diagnostic & Formulation Personnalisée</h2>
-                <p class="text-sm text-stone-500 mb-8">
-                    Savons naturels, crèmes visage, chantilly au beurre de cacao, crèmes de douche gommantes… Précisez vos besoins ci-dessous.
-                </p>
+                <h2 class="font-serif text-2xl sm:text-3xl font-bold text-stone-900 mb-6">Formulaire de Diagnostic & Formulation Personnalisée</h2>
 
                 <form action="{{ route('custom.store') }}" method="POST" class="space-y-6">
                     @csrf

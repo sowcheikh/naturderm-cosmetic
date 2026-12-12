@@ -4,16 +4,13 @@
 
 @section('content')
 
-    <section class="bg-gradient-to-br from-brand-50 via-cacao-50 to-white py-14 border-b border-brand-100">
+    <section class="bg-brand-50 py-12 border-b border-brand-100">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="max-w-3xl">
                 <span class="inline-block px-3.5 py-1 rounded-full bg-brand-600 text-white text-xs font-bold uppercase tracking-widest mb-3">
                     Routine éclat 100 % naturelle !
                 </span>
                 <h1 class="font-serif text-4xl sm:text-5xl font-bold text-stone-900">BOX VISAGE NATUR’DERM</h1>
-                <p class="text-base text-stone-600 mt-3 leading-relaxed">
-                    Offrez à votre peau la lumière qu’elle mérite avec la Box Visage Natur’Derm, une routine naturelle complète pour nettoyer, hydrater, nourrir et illuminer votre teint au quotidien.
-                </p>
                 <div class="mt-6 flex flex-wrap gap-3 text-xs font-bold">
                     <span class="px-3.5 py-2 rounded-xl bg-white border border-brand-200 text-stone-800">✓ Formulée pour peaux sensibles, sèches ou mixtes à grasses</span>
                     <span class="px-3.5 py-2 rounded-xl bg-white border border-brand-200 text-stone-800">✓ Résultats visibles dès 14 jours : teint plus lumineux</span>

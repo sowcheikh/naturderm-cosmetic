@@ -31,7 +31,7 @@
 
                 @if($post->image)
                     <div class="rounded-3xl overflow-hidden mb-8 aspect-[16/9] bg-cacao-50">
-                        <img src="{{ $post->image }}" alt="{{ $post->title }}" class="w-full h-full object-cover">
+                        <img src="{{ $post->image }}" alt="{{ $post->title }}" class="w-full max-h-[460px] h-auto object-contain bg-white mx-auto">
                     </div>
                 @endif
 
@@ -74,7 +74,7 @@
                     <div class="space-y-4">
                         @foreach($popularPosts as $pop)
                             <a href="{{ route('blog.show', $pop->slug) }}" class="flex items-center gap-3.5 group">
-                                <img src="{{ $pop->image }}" alt="{{ $pop->title }}" class="w-16 h-16 rounded-xl object-cover shrink-0">
+                                <img src="{{ $pop->image }}" alt="{{ $pop->title }}" class="w-16 h-16 rounded-xl object-contain bg-white p-1 border border-stone-100 shrink-0">
                                 <h4 class="text-xs font-bold text-stone-800 group-hover:text-brand-600 line-clamp-2">{{ $pop->title }}</h4>
                             </a>
                         @endforeach
@@ -87,7 +87,7 @@
                         @foreach($sidebarProducts as $sp)
                             <div class="flex items-center justify-between gap-3">
                                 <div class="flex items-center gap-3 min-w-0">
-                                    <img src="{{ $sp->image }}" alt="{{ $sp->name }}" class="w-12 h-12 rounded-xl object-cover shrink-0">
+                                    <img src="{{ $sp->image }}" alt="{{ $sp->name }}" class="w-12 h-12 rounded-xl object-contain bg-white p-0.5 border border-stone-100 shrink-0">
                                     <div class="min-w-0">
                                         <a href="{{ route('product.show', $sp->slug) }}" class="text-xs font-bold text-stone-800 hover:text-brand-600 truncate block">{{ $sp->name }}</a>
                                         <span class="text-xs font-extrabold text-brand-600">{{ $sp->priceRangeLabel() }}</span>

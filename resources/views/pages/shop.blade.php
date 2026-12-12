@@ -5,7 +5,7 @@
 @section('content')
 
     <!-- Header Banner -->
-    <section class="bg-gradient-to-r from-brand-50 via-cacao-100 to-brand-50 py-12 border-b border-brand-100">
+    <section class="bg-brand-50 py-10 border-b border-brand-100">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
                 <div>
@@ -13,9 +13,6 @@
                         <a href="{{ route('home') }}" class="hover:text-brand-600">Accueil</a> / <span class="text-stone-800 font-semibold">Boutique</span>
                     </nav>
                     <h1 class="font-serif text-3xl sm:text-4xl font-bold text-stone-900">Votre Boutique Natur’Derm</h1>
-                    <p class="text-sm sm:text-base text-stone-600 mt-1">
-                        Découvrez nos {{ $totalCount }} soins naturels formulés à Dakar : Visage, Corps, Eaux Florales, Huiles Vierges & Box Routines.
-                    </p>
                 </div>
 
                 <!-- Quick Filter Pills -->

@@ -14,20 +14,17 @@
     <meta name="description" content="@yield('meta_description', "Natur'Derm Cosmetics : Soins dermo-cosmétiques 100% naturels et personnalisés créés à Dakar par le Dr. Prisca Evilsone, pharmacienne. À base de beurre de cacao pur et d'huiles végétales bio.")">
     <link rel="icon" type="image/png" href="{{ asset('images/logo.png') }}">
 
-    <!-- Typographie Officielle Charte Graphique Natur'Derm : Gill Sans SemiBold & Aristotelica Pro Text Extralight -->
-    <link rel="preconnect" href="https://fonts.cdnfonts.com" crossorigin>
-    <link href="https://fonts.cdnfonts.com/css/gill-sans-2" rel="stylesheet">
-    <link href="https://fonts.cdnfonts.com/css/aristotelica-pro-text" rel="stylesheet">
+    <!-- Typographie Natur'Derm : Plus Jakarta Sans & Cabin (lisibilité optimale) + Quicksand (baseline) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cabin:wght@400;500;600;700&family=Quicksand:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cabin:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
 
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
 <body class="bg-cacao-50 text-stone-800 font-sans antialiased selection:bg-brand-600 selection:text-white flex flex-col min-h-screen">
 
-    <!-- Top Announcement Bar (Couleurs officielles Charte : #fb0254 & #ff4daf) -->
-    <div class="bg-gradient-to-r from-brand-600 via-brand-600 to-brand-400 text-white text-xs sm:text-sm py-2.5 px-4">
+    <!-- Top Announcement Bar -->
+    <div class="bg-brand-600 text-white text-xs sm:text-sm py-2.5 px-4">
         <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
             <div class="flex items-center gap-2 font-medium">
                 <span class="inline-flex items-center gap-1 bg-white/20 px-2.5 py-0.5 rounded-full text-[11px] font-semibold tracking-wide uppercase">
@@ -56,7 +53,7 @@
                 </a>
 
                 <!-- Desktop Navigation -->
-                <nav class="hidden lg:flex items-center gap-1 xl:gap-2 text-sm font-semibold text-stone-700">
+                <nav class="hidden lg:flex items-center gap-0.5 xl:gap-1.5 text-[15px] font-semibold text-stone-700 whitespace-nowrap">
                     <a href="{{ route('home') }}" class="px-3 py-2 rounded-lg hover:text-brand-600 hover:bg-brand-50/60 transition {{ request()->routeIs('home') ? 'text-brand-600 bg-brand-50/80' : '' }}">
                         Accueil
                     </a>
@@ -330,7 +327,7 @@
                 <div class="flex-1 overflow-y-auto p-6 divide-y divide-stone-100">
                     @forelse($cartItems as $item)
                         <div class="py-4 flex items-center gap-4">
-                            <img src="{{ $item['image'] }}" alt="{{ $item['name'] }}" class="w-16 h-16 rounded-xl object-cover border border-stone-100 bg-cacao-50 shrink-0">
+                            <img src="{{ $item['image'] }}" alt="{{ $item['name'] }}" class="w-16 h-16 rounded-xl object-contain p-1 border border-stone-100 bg-white shrink-0">
                             <div class="flex-1 min-w-0">
                                 <a href="{{ route('product.show', $item['slug']) }}" class="text-sm font-bold text-stone-900 hover:text-brand-600 line-clamp-1">
                                     {{ $item['name'] }}
@@ -387,127 +384,90 @@
         </div>
     </div>
 
-    <!-- Footer Natur'Derm (Charte Graphique : #fb0254 & #ff4daf + Gill Sans SemiBold & Aristotelica Pro Text Extralight) -->
-    <footer class="bg-cacao-900 text-cacao-100 pt-16 pb-12 border-t-4 border-brand-600 mt-20">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <!-- Top CTA Banner inside Footer (Fond uni léger sans dégradé) -->
-            <div class="bg-brand-50 border border-brand-100 rounded-3xl p-8 sm:p-10 mb-14 shadow-sm flex flex-col lg:flex-row items-center justify-between gap-6">
-                <div>
-                    <span class="inline-block font-baseline text-xs uppercase tracking-widest text-brand-600 font-semibold mb-2">Cosmétique Dermo-Personnalisée</span>
-                    <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-stone-900">Offrez à votre peau la douceur qu’elle mérite</h3>
-                    <p class="text-stone-600 text-sm sm:text-base mt-1 max-w-2xl">
-                        Peau sensible, grasse, sèche ou en transition après l’arrêt de la dépigmentation ? Faites votre diagnostic ou commandez directement en ligne.
-                    </p>
-                </div>
-                <div class="flex flex-wrap items-center gap-3 shrink-0">
-                    <a href="{{ route('custom.index') }}" class="px-6 py-3.5 rounded-full bg-brand-600 text-white font-bold text-sm hover:bg-brand-700 transition shadow-sm">
-                        Diagnostic Sur-Mesure
-                    </a>
-                    <a href="{{ route('shop.index') }}" class="px-6 py-3.5 rounded-full bg-white border border-brand-200 text-stone-800 font-bold text-sm hover:border-brand-600 hover:text-brand-600 transition">
-                        Découvrir la gamme
-                    </a>
-                </div>
-            </div>
+    <!-- Bandeau Découvrir la gamme (Couleur exacte du site actuel : #ECEBE9) -->
+    <section class="bg-[#ECEBE9] border-t border-stone-200 mt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex flex-col sm:flex-row items-center justify-between gap-6">
+            <h3 class="font-serif text-xl sm:text-2xl font-semibold text-[#4B4F52] text-center sm:text-left">
+                Offrez à votre peau la douceur qu’elle mérite
+            </h3>
+            <a href="{{ route('shop.index') }}" class="px-7 py-3.5 rounded-full bg-brand-600 hover:bg-brand-700 text-white font-bold text-sm transition shadow-xs shrink-0">
+                Découvrir la gamme Natur’Derm
+            </a>
+        </div>
+    </section>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-white/10">
-                <!-- Col 1: Brand Info (Respect strict des sections 2.3, 2.6 et 2.7 de la Charte Graphique) -->
-                <div class="lg:col-span-2 space-y-4">
+    <!-- Footer Natur'Derm (Couleur exacte du bas de page de l'autre site : #3d3d3d, allégé et épuré) -->
+    <footer class="bg-[#3d3d3d] text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-10 pb-10 border-b border-white/15">
+                <!-- Contact & Identité -->
+                <div class="space-y-4 max-w-lg">
                     <div class="flex items-center gap-3.5">
-                        <div class="bg-white p-2.5 rounded-2xl shadow-sm shrink-0">
-                            <img src="{{ asset('images/logo.png') }}" alt="Natur'Derm - La Beauté au Naturel" class="h-12 w-auto object-contain">
+                        <div class="bg-white p-2 rounded-2xl shadow-xs shrink-0">
+                            <img src="{{ asset('images/logo.png') }}" alt="Natur'Derm - La Beauté au Naturel" class="h-11 w-auto object-contain">
                         </div>
                         <div>
-                            <span class="block font-serif text-2xl font-semibold text-brand-600 tracking-tight">Natur’Derm</span>
-                            <span class="block font-baseline text-sm text-brand-400 font-light">La Beauté au Naturel</span>
+                            <span class="block font-serif text-xl font-semibold text-white">Natur’Derm</span>
+                            <span class="block font-baseline text-xs text-stone-300">Vos soins cosmétiques naturels et personnalisés</span>
                         </div>
                     </div>
-                    <p class="text-sm text-cacao-200 leading-relaxed max-w-md">
-                        Créée à Dakar par <strong>Dr. Prisca Evilsone</strong> (Docteur en pharmacie & biologiste médicale), Natur’Derm valorise le beurre de cacao pur et les huiles végétales de la pharmacopée africaine pour sublimer votre peau sans aucun actif éclaircissant.
-                    </p>
-                    <div class="space-y-2.5 text-sm text-cacao-100 pt-1">
+
+                    <div class="space-y-2 text-sm text-stone-200">
                         <p class="flex items-center gap-2.5">
-                            <x-fas-location-dot class="w-4 h-4 text-brand-400 shrink-0" />
-                            <span>Dakar – SÉNÉGAL (Livraison dans les 8 zones & régions)</span>
+                            <x-fas-location-dot class="w-4 h-4 text-brand-300 shrink-0" />
+                            <span>Dakar – SÉNÉGAL</span>
                         </p>
                         <p class="flex items-center gap-2.5">
-                            <x-fas-phone class="w-4 h-4 text-brand-400 shrink-0" />
-                            <a href="tel:+221784445051" class="hover:text-brand-300 transition">+221 78 444 50 51 (Appel & WhatsApp)</a>
+                            <x-fas-phone class="w-4 h-4 text-brand-300 shrink-0" />
+                            <a href="tel:+221784445051" class="hover:text-brand-200 transition">+221 78 444 50 51 (Appel & WhatsApp)</a>
                         </p>
                         <p class="flex items-center gap-2.5">
-                            <x-fas-envelope class="w-4 h-4 text-brand-400 shrink-0" />
-                            <a href="mailto:prisca@naturdermcosmetics.com" class="hover:text-brand-300 transition">prisca@naturdermcosmetics.com</a>
+                            <x-fas-envelope class="w-4 h-4 text-brand-300 shrink-0" />
+                            <a href="mailto:prisca@naturdermcosmetics.com" class="hover:text-brand-200 transition">prisca@naturdermcosmetics.com</a>
                         </p>
                     </div>
                 </div>
 
-                <!-- Col 2: Gamme Visage -->
-                <div>
-                    <h4 class="font-serif text-base font-bold text-white mb-4">Soins du Visage</h4>
-                    <ul class="space-y-2.5 text-sm text-cacao-200">
-                        <li><a href="{{ route('shop.visage') }}#nettoyants" class="hover:text-brand-300 transition">Nettoyants & Savons</a></li>
-                        <li><a href="{{ route('shop.visage') }}#lotions" class="hover:text-brand-300 transition">Lotions & Eaux Florales</a></li>
-                        <li><a href="{{ route('shop.visage') }}#serums" class="hover:text-brand-300 transition">Sérums Natur’Élixir</a></li>
-                        <li><a href="{{ route('shop.visage') }}#cremes" class="hover:text-brand-300 transition">Crèmes Hydra’Éclat</a></li>
-                        <li><a href="{{ route('shop.visage') }}#huiles" class="hover:text-brand-300 transition">Huiles Végétales Vierges</a></li>
-                        <li><a href="{{ route('shop.visage') }}#baumes-a-levres" class="hover:text-brand-300 transition">Baumes à Lèvres Kiss Me</a></li>
-                        <li><a href="{{ route('shop.visage') }}#accessoires" class="hover:text-brand-300 transition">Accessoires Visage</a></li>
-                    </ul>
-                </div>
+                <!-- Réseaux Sociaux & Accès rapide -->
+                <div class="space-y-5">
+                    <div>
+                        <h4 class="font-serif text-sm font-semibold uppercase tracking-wider text-stone-300 mb-3">Suivez-nous</h4>
+                        <div class="flex items-center gap-3">
+                            <a href="https://facebook.com/Naturdermcosmetics/" target="_blank" rel="noopener" class="w-10 h-10 rounded-full bg-white/10 hover:bg-brand-600 flex items-center justify-center text-white transition" title="Facebook Natur'Derm">
+                                <x-fab-facebook-f class="w-4 h-4" />
+                            </a>
+                            <a href="https://www.instagram.com/naturdermcosmetics/" target="_blank" rel="noopener" class="w-10 h-10 rounded-full bg-white/10 hover:bg-brand-600 flex items-center justify-center text-white transition" title="Instagram Natur'Derm">
+                                <x-fab-instagram class="w-4 h-4" />
+                            </a>
+                            <a href="https://www.snapchat.com/@naturderm" target="_blank" rel="noopener" class="w-10 h-10 rounded-full bg-white/10 hover:bg-brand-600 flex items-center justify-center text-white transition" title="Snapchat Natur'Derm">
+                                <x-fab-snapchat class="w-4 h-4" />
+                            </a>
+                            <a href="https://wa.me/221784445051" target="_blank" rel="noopener" class="w-10 h-10 rounded-full bg-white/10 hover:bg-[#25D366] flex items-center justify-center text-white transition" title="WhatsApp Natur'Derm">
+                                <x-fab-whatsapp class="w-4 h-4" />
+                            </a>
+                        </div>
+                    </div>
 
-                <!-- Col 3: Gamme Corps & Box -->
-                <div>
-                    <h4 class="font-serif text-base font-bold text-white mb-4">Corps & Box Routines</h4>
-                    <ul class="space-y-2.5 text-sm text-cacao-200">
-                        <li><a href="{{ route('shop.corps') }}#nettoyants" class="hover:text-brand-300 transition">Nettoyants & Gant Kessa</a></li>
-                        <li><a href="{{ route('shop.corps') }}#laits-et-cremes" class="hover:text-brand-300 transition">Laits & Chantilly Cacao</a></li>
-                        <li><a href="{{ route('shop.corps') }}#huiles-et-beurres" class="hover:text-brand-300 transition">Beurre de Cacao Brut</a></li>
-                        <li><a href="{{ route('shop.box.visage') }}" class="hover:text-brand-300 transition">Box Visage (Éclat / Hydra)</a></li>
-                        <li><a href="{{ route('shop.box.imperfection') }}" class="hover:text-brand-300 transition">Box Anti-Imperfections</a></li>
-                        <li><a href="{{ route('shop.box.corps') }}" class="hover:text-brand-300 transition">Box Corps Complète</a></li>
-                    </ul>
-                </div>
-
-                <!-- Col 4: Liens Utiles & Réseaux -->
-                <div>
-                    <h4 class="font-serif text-base font-bold text-white mb-4">La Maison Natur’Derm</h4>
-                    <ul class="space-y-2.5 text-sm text-cacao-200">
-                        <li><a href="{{ route('pages.about') }}" class="hover:text-brand-300 transition">Qui suis-je ? (Dr. Prisca)</a></li>
-                        <li><a href="{{ route('pages.ingredients') }}" class="hover:text-brand-300 transition">Nos Ingrédients Naturels</a></li>
-                        <li><a href="{{ route('custom.index') }}" class="hover:text-brand-300 transition">Formulation Sur-Mesure</a></li>
-                        <li><a href="{{ route('blog.index') }}" class="hover:text-brand-300 transition">Le Blog Skincare (80+ conseils)</a></li>
-                        <li><a href="{{ route('pages.contact') }}" class="hover:text-brand-300 transition">Nous Contacter</a></li>
-                        <li><a href="{{ route('account.index') }}" class="hover:text-brand-300 transition">Mon Compte & Commandes</a></li>
-                    </ul>
-
-                    <div class="mt-6 flex items-center gap-3">
-                        <a href="https://facebook.com/Naturdermcosmetics/" target="_blank" rel="noopener" class="w-10 h-10 rounded-full bg-white/10 hover:bg-brand-600 flex items-center justify-center text-white transition" title="Facebook Natur'Derm">
-                            <x-fab-facebook-f class="w-4 h-4" />
-                        </a>
-                        <a href="https://www.instagram.com/naturdermcosmetics/" target="_blank" rel="noopener" class="w-10 h-10 rounded-full bg-white/10 hover:bg-brand-600 flex items-center justify-center text-white transition" title="Instagram Natur'Derm">
-                            <x-fab-instagram class="w-4 h-4" />
-                        </a>
-                        <a href="https://www.snapchat.com/@naturderm" target="_blank" rel="noopener" class="w-10 h-10 rounded-full bg-white/10 hover:bg-brand-600 flex items-center justify-center text-white transition" title="Snapchat Natur'Derm">
-                            <x-fab-snapchat class="w-4 h-4" />
-                        </a>
-                        <a href="https://wa.me/221784445051" target="_blank" rel="noopener" class="w-10 h-10 rounded-full bg-white/10 hover:bg-[#25D366] flex items-center justify-center text-white transition" title="WhatsApp Natur'Derm">
-                            <x-fab-whatsapp class="w-4 h-4" />
-                        </a>
+                    <div class="flex flex-wrap items-center gap-2 text-xs">
+                        <span class="px-3 py-1.5 rounded-lg bg-white/10 text-stone-100 font-medium">Paiement à la livraison</span>
+                        <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-white/10 text-stone-100 font-medium">
+                            <img src="{{ asset('images/paiements/wave.webp') }}" alt="Wave Sénégal" class="w-5 h-5 rounded-sm object-contain">
+                            <span>Wave Sénégal</span>
+                        </span>
+                        <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-white/10 text-stone-100 font-medium">
+                            <img src="{{ asset('images/paiements/orange-money.png') }}" alt="Orange Money" class="w-5 h-5 rounded-sm object-contain">
+                            <span>Orange Money</span>
+                        </span>
                     </div>
                 </div>
             </div>
 
-            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-cacao-200/80">
-                <p>© {{ date('Y') }} Natur’Derm Cosmetics Dakar. Tous droits réservés.</p>
-                <div class="flex flex-wrap items-center gap-2.5">
-                    <span class="px-3 py-1.5 rounded-lg bg-white/10 text-white font-medium">Paiement à la livraison</span>
-                    <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-white/10 text-white font-medium">
-                        <img src="{{ asset('images/paiements/wave.webp') }}" alt="Wave Sénégal" class="w-5 h-5 rounded-sm object-contain">
-                        <span>Wave Sénégal</span>
-                    </span>
-                    <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-white/10 text-white font-medium">
-                        <img src="{{ asset('images/paiements/orange-money.png') }}" alt="Orange Money" class="w-5 h-5 rounded-sm object-contain">
-                        <span>Orange Money</span>
-                    </span>
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-stone-300">
+                <p>© {{ date('Y') }} Natur’Derm. Tous droits réservés.</p>
+                <div class="flex items-center gap-5">
+                    <a href="{{ route('shop.index') }}" class="hover:text-white transition">Boutique</a>
+                    <a href="{{ route('custom.index') }}" class="hover:text-white transition">Sur-Mesure</a>
+                    <a href="{{ route('pages.contact') }}" class="hover:text-white transition">Contact</a>
                 </div>
             </div>
         </div>

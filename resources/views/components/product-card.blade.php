@@ -20,12 +20,12 @@
         @endif
     </div>
 
-    <!-- Product Image -->
-    <a href="{{ route('product.show', $product->slug) }}" class="relative aspect-square bg-cacao-50 overflow-hidden block">
+    <!-- Product Image (Affichage complet sans rognage sur mobile & ordinateur) -->
+    <a href="{{ route('product.show', $product->slug) }}" class="relative aspect-square bg-white p-3 overflow-hidden flex items-center justify-center border-b border-stone-100">
         <img src="{{ $product->image }}"
              alt="{{ $product->name }}"
              loading="lazy"
-             class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500">
+             class="w-full h-full object-contain object-center group-hover:scale-105 transition-transform duration-500">
     </a>
 
     <!-- Product Details -->
@@ -34,12 +34,12 @@
             <!-- Skin types / Category pill -->
             <div class="flex flex-wrap items-center gap-1.5 mb-2">
                 @if(!empty($product->skin_types))
-                    <span class="text-[11px] font-semibold text-brand-600 bg-brand-50 px-2.5 py-0.5 rounded-full">
+                    <span class="text-xs font-semibold text-brand-600 bg-brand-50 px-2.5 py-0.5 rounded-full">
                         {{ $product->skin_types[0] }}
                     </span>
                 @endif
                 @if($product->weight_volume)
-                    <span class="text-[11px] text-stone-400 font-medium">• {{ $product->weight_volume }}</span>
+                    <span class="text-xs text-stone-500 font-medium">• {{ $product->weight_volume }}</span>
                 @endif
             </div>
 
@@ -49,7 +49,7 @@
             </h3>
 
             <!-- Short description -->
-            <p class="text-xs text-stone-500 mt-1.5 line-clamp-2 leading-relaxed">
+            <p class="text-sm text-stone-600 mt-1.5 line-clamp-2 leading-relaxed">
                 {{ $product->short_description }}
             </p>
         </div>
@@ -60,9 +60,9 @@
                 <div>
                     @if($product->on_sale && $product->regular_price > $product->price)
                         <span class="text-xs text-stone-400 line-through mr-1.5">{{ $product->formattedRegularPrice() }}</span>
-                        <span class="text-base font-extrabold text-brand-600">{{ $product->formattedPrice() }}</span>
+                        <span class="text-lg font-extrabold text-brand-600">{{ $product->formattedPrice() }}</span>
                     @else
-                        <span class="text-base font-extrabold text-stone-900">{{ $product->priceRangeLabel() }}</span>
+                        <span class="text-lg font-extrabold text-stone-900">{{ $product->priceRangeLabel() }}</span>
                     @endif
                 </div>
                 <div class="flex items-center gap-0.5 text-amber-400 text-xs" title="Note 5/5">

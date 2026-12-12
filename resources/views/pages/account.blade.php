@@ -60,8 +60,9 @@
                         <p class="text-xs text-stone-600 leading-relaxed">
                             Besoin d’ajuster votre formule personnalisée avec le Dr. Prisca Evilsone ?
                         </p>
-                        <a href="{{ route('custom.index') }}" class="block w-full py-3 rounded-xl bg-brand-600 text-white text-center text-xs font-bold hover:bg-brand-700 transition">
-                            ✨ Nouveau Diagnostic Sur-Mesure
+                        <a href="{{ route('custom.index') }}" class="flex items-center justify-center gap-2 w-full py-3 rounded-xl bg-brand-600 text-white text-center text-xs font-bold hover:bg-brand-700 transition">
+                            <x-fas-wand-magic-sparkles class="w-3.5 h-3.5" />
+                            <span>Nouveau Diagnostic Sur-Mesure</span>
                         </a>
                     </div>
                 </div>
@@ -73,9 +74,6 @@
                 <div class="text-center mb-10">
                     <span class="text-xs font-bold uppercase tracking-widest text-brand-600">Espace Client Natur’Derm</span>
                     <h1 class="font-serif text-3xl sm:text-4xl font-bold text-stone-900 mt-1">Mon Compte</h1>
-                    <p class="text-xs text-stone-500 mt-1">
-                        Compte démo pré-configuré : <strong>cliente@naturdermcosmetics.com</strong> / Mot de passe : <strong>password</strong>
-                    </p>
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
@@ -85,15 +83,18 @@
                         <form action="{{ route('account.login') }}" method="POST" class="space-y-4">
                             @csrf
                             <div>
-                                <label class="block text-xs font-bold text-stone-700 mb-1.5">Identifiant ou e-mail *</label>
-                                <input type="email" name="email" value="{{ old('email', 'cliente@naturdermcosmetics.com') }}" required class="w-full rounded-xl border border-stone-200 px-4 py-3 text-sm focus:border-brand-600 focus:outline-none">
+                                <label class="block text-xs font-bold text-stone-700 mb-1.5">Adresse e-mail *</label>
+                                <input type="email" name="email" value="{{ old('email') }}" required placeholder="votre@email.com" autocomplete="email" class="w-full rounded-xl border border-stone-200 px-4 py-3 text-sm focus:border-brand-600 focus:outline-none">
                                 @error('email')
                                     <p class="text-xs text-rose-600 mt-1">{{ $message }}</p>
                                 @enderror
                             </div>
                             <div>
                                 <label class="block text-xs font-bold text-stone-700 mb-1.5">Mot de passe *</label>
-                                <input type="password" name="password" value="password" required class="w-full rounded-xl border border-stone-200 px-4 py-3 text-sm focus:border-brand-600 focus:outline-none">
+                                <input type="password" name="password" required placeholder="Votre mot de passe" autocomplete="current-password" class="w-full rounded-xl border border-stone-200 px-4 py-3 text-sm focus:border-brand-600 focus:outline-none">
+                                @error('password')
+                                    <p class="text-xs text-rose-600 mt-1">{{ $message }}</p>
+                                @enderror
                             </div>
                             <div class="flex items-center justify-between text-xs">
                                 <label class="flex items-center gap-2 text-stone-600">
@@ -114,26 +115,29 @@
                             @csrf
                             <div>
                                 <label class="block text-xs font-bold text-stone-700 mb-1.5">Nom complet *</label>
-                                <input type="text" name="name" required placeholder="Ex: Aïssatou Diop" class="w-full rounded-xl border border-stone-200 px-4 py-3 text-sm focus:border-brand-600 focus:outline-none">
+                                <input type="text" name="name" value="{{ old('name') }}" required placeholder="Ex: Aïssatou Diop" autocomplete="name" class="w-full rounded-xl border border-stone-200 px-4 py-3 text-sm focus:border-brand-600 focus:outline-none">
+                                @error('name')
+                                    <p class="text-xs text-rose-600 mt-1">{{ $message }}</p>
+                                @enderror
                             </div>
                             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                                 <div>
                                     <label class="block text-xs font-bold text-stone-700 mb-1.5">E-mail *</label>
-                                    <input type="email" name="email" required class="w-full rounded-xl border border-stone-200 px-4 py-3 text-sm focus:border-brand-600 focus:outline-none">
+                                    <input type="email" name="email" value="{{ old('email') }}" required placeholder="votre@email.com" autocomplete="email" class="w-full rounded-xl border border-stone-200 px-4 py-3 text-sm focus:border-brand-600 focus:outline-none">
                                 </div>
                                 <div>
                                     <label class="block text-xs font-bold text-stone-700 mb-1.5">Téléphone WhatsApp *</label>
-                                    <input type="tel" name="phone" required placeholder="+221 77..." class="w-full rounded-xl border border-stone-200 px-4 py-3 text-sm focus:border-brand-600 focus:outline-none">
+                                    <input type="tel" name="phone" value="{{ old('phone') }}" required placeholder="+221 77..." autocomplete="tel" class="w-full rounded-xl border border-stone-200 px-4 py-3 text-sm focus:border-brand-600 focus:outline-none">
                                 </div>
                             </div>
                             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                                 <div>
                                     <label class="block text-xs font-bold text-stone-700 mb-1.5">Mot de passe *</label>
-                                    <input type="password" name="password" required class="w-full rounded-xl border border-stone-200 px-4 py-3 text-sm focus:border-brand-600 focus:outline-none">
+                                    <input type="password" name="password" required placeholder="Min. 6 caractères" autocomplete="new-password" class="w-full rounded-xl border border-stone-200 px-4 py-3 text-sm focus:border-brand-600 focus:outline-none">
                                 </div>
                                 <div>
                                     <label class="block text-xs font-bold text-stone-700 mb-1.5">Confirmer *</label>
-                                    <input type="password" name="password_confirmation" required class="w-full rounded-xl border border-stone-200 px-4 py-3 text-sm focus:border-brand-600 focus:outline-none">
+                                    <input type="password" name="password_confirmation" required placeholder="Confirmez" autocomplete="new-password" class="w-full rounded-xl border border-stone-200 px-4 py-3 text-sm focus:border-brand-600 focus:outline-none">
                                 </div>
                             </div>
                             <button type="submit" class="w-full py-3.5 rounded-xl bg-cacao-900 hover:bg-cacao-800 text-white font-bold text-sm transition cursor-pointer">

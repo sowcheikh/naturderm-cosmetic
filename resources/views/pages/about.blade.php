@@ -8,8 +8,8 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
                 <div class="lg:col-span-5">
-                    <div class="rounded-[2rem] overflow-hidden shadow-xl border-4 border-white bg-cacao-100">
-                        <img src="uploads/naturderm-soins-maison-scaled.jpg" alt="Dr. Prisca Evilsone - Natur'Derm" class="w-full h-120 object-cover">
+                    <div class="rounded-[2rem] overflow-hidden shadow-xl border-4 border-white bg-white p-2">
+                        <img src="{{ asset('uploads/naturderm-soins-maison-scaled.jpg') }}" alt="Dr. Prisca Evilsone - Natur'Derm" class="w-full h-auto rounded-2xl object-contain">
                     </div>
                 </div>
 

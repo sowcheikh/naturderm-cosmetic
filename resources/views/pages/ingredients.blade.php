@@ -5,15 +5,12 @@
 @section('content')
 
     <!-- Hero -->
-    <section class="bg-gradient-to-br from-cacao-900 via-cacao-800 to-brand-900 text-white py-16">
+    <section class="bg-brand-50 border-b border-brand-100 py-14">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <span class="inline-block px-4 py-1 rounded-full bg-white/15 text-amber-200 text-xs font-bold uppercase tracking-widest mb-3">
+            <span class="inline-block px-4 py-1 rounded-full bg-white border border-brand-200 text-brand-600 text-xs font-bold uppercase tracking-widest mb-3">
                 Pharmacopée Africaine & Actifs Purs
             </span>
-            <h1 class="font-serif text-4xl sm:text-5xl font-bold">Nos Ingrédients Naturels</h1>
-            <p class="text-base sm:text-lg text-cacao-100 max-w-2xl mx-auto mt-3">
-                Natur’Derm utilise exclusivement du beurre de cacao 100 % pur, des huiles végétales vierges, des eaux florales, des actifs botaniques et des fragrances naturelles.
-            </p>
+            <h1 class="font-serif text-4xl sm:text-5xl font-bold text-stone-900">Nos Ingrédients Naturels</h1>
         </div>
     </section>
 
@@ -22,7 +19,9 @@
         <!-- Section 1: Le Beurre de Cacao -->
         <section class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center bg-white rounded-[2rem] p-8 sm:p-12 border border-stone-200/80 shadow-xs">
             <div class="lg:col-span-5">
-                <img src="https://naturdermcosmetics.com/wp-content/uploads/2023/12/Beurre-de-cacao.jpg" alt="Beurre de Cacao Pur Natur'Derm" class="rounded-3xl w-full h-80 object-cover shadow-md">
+                <div class="rounded-3xl bg-white p-2 border border-stone-100 shadow-md overflow-hidden">
+                    <img src="https://naturdermcosmetics.com/wp-content/uploads/2023/12/Beurre-de-cacao.jpg" alt="Beurre de Cacao Pur Natur'Derm" class="rounded-2xl w-full h-auto object-contain">
+                </div>
             </div>
             <div class="lg:col-span-7 space-y-4">
                 <span class="px-3.5 py-1 rounded-full bg-cacao-100 text-cacao-800 text-xs font-bold uppercase tracking-wider">Notre Produit Phare</span>

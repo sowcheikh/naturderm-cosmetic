@@ -5,15 +5,12 @@
 @section('content')
 
     <!-- Hero Hub Box -->
-    <section class="bg-gradient-to-br from-cacao-900 via-brand-800 to-cacao-900 text-white py-16">
+    <section class="bg-brand-50 border-b border-brand-100 py-14 pb-20">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <span class="inline-block px-4 py-1 rounded-full bg-white/15 text-brand-200 text-xs font-bold uppercase tracking-widest mb-3">
-                🇸🇳 Coffrets Routines 100 % Bio & Artisanaux
+            <span class="inline-block px-4 py-1 rounded-full bg-white border border-brand-200 text-brand-700 text-xs font-bold uppercase tracking-widest mb-3">
+                Coffrets Routines 100 % Bio & Artisanaux
             </span>
-            <h1 class="font-serif text-4xl sm:text-5xl font-bold">NOS BOX BEAUTÉ NATURELLES</h1>
-            <p class="text-base sm:text-lg text-cacao-100 max-w-3xl mx-auto mt-3">
-                Bienvenue dans l’univers des Box Natur’Derm, pensées pour révéler l’éclat naturel de votre peau avec des routines complètes Visage, Corps & Anti-Imperfections fabriquées au Sénégal.
-            </p>
+            <h1 class="font-serif text-4xl sm:text-5xl font-bold text-stone-900">NOS BOX BEAUTÉ NATURELLES</h1>
         </div>
     </section>
 

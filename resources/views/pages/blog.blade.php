@@ -4,13 +4,10 @@
 
 @section('content')
 
-    <section class="bg-gradient-to-r from-brand-50 via-cacao-100 to-brand-50 py-14 border-b border-brand-100">
+    <section class="bg-brand-50 py-12 border-b border-brand-100">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <span class="text-xs font-bold uppercase tracking-widest text-brand-600">Le Journal Dermo-Cosmétique</span>
             <h1 class="font-serif text-4xl sm:text-5xl font-bold text-stone-900 mt-1">Blog & Conseils Skincare</h1>
-            <p class="text-sm sm:text-base text-stone-600 max-w-2xl mt-2">
-                Retrouvez tous les conseils du Dr. Prisca Evilsone pour entretenir les peaux noires et sensibles, réussir sa transition naturelle et profiter des vertus du beurre de cacao.
-            </p>
         </div>
     </section>
 
@@ -22,8 +19,8 @@
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
                     @foreach($posts as $post)
                         <article class="bg-white rounded-3xl overflow-hidden border border-stone-200/80 shadow-2xs hover:shadow-xl transition flex flex-col">
-                            <a href="{{ route('blog.show', $post->slug) }}" class="aspect-[16/10] bg-cacao-100 overflow-hidden block">
-                                <img src="{{ $post->image }}" alt="{{ $post->title }}" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                            <a href="{{ route('blog.show', $post->slug) }}" class="aspect-[16/10] bg-white p-2 overflow-hidden flex items-center justify-center border-b border-stone-100">
+                                <img src="{{ $post->image }}" alt="{{ $post->title }}" class="w-full h-full object-contain hover:scale-105 transition-transform duration-500">
                             </a>
                             <div class="p-6 flex-1 flex flex-col justify-between">
                                 <div>
@@ -74,7 +71,7 @@
                     <div class="space-y-4">
                         @foreach($popularPosts as $pop)
                             <a href="{{ route('blog.show', $pop->slug) }}" class="flex items-center gap-3.5 group">
-                                <img src="{{ $pop->image }}" alt="{{ $pop->title }}" class="w-16 h-16 rounded-xl object-cover shrink-0">
+                                <img src="{{ $pop->image }}" alt="{{ $pop->title }}" class="w-16 h-16 rounded-xl object-contain bg-white p-1 border border-stone-100 shrink-0">
                                 <div>
                                     <h4 class="text-xs font-bold text-stone-800 group-hover:text-brand-600 line-clamp-2 leading-snug">{{ $pop->title }}</h4>
                                     <span class="text-[11px] text-stone-400">{{ $pop->views_count }} lectures</span>
@@ -91,7 +88,7 @@
                         @foreach($sidebarProducts as $sp)
                             <div class="flex items-center justify-between gap-3">
                                 <div class="flex items-center gap-3 min-w-0">
-                                    <img src="{{ $sp->image }}" alt="{{ $sp->name }}" class="w-12 h-12 rounded-xl object-cover shrink-0">
+                                    <img src="{{ $sp->image }}" alt="{{ $sp->name }}" class="w-12 h-12 rounded-xl object-contain bg-white p-0.5 border border-stone-100 shrink-0">
                                     <div class="min-w-0">
                                         <a href="{{ route('product.show', $sp->slug) }}" class="text-xs font-bold text-stone-800 hover:text-brand-600 truncate block">{{ $sp->name }}</a>
                                         <span class="text-xs font-extrabold text-brand-600">{{ $sp->priceRangeLabel() }}</span>

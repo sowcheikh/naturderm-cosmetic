@@ -7,30 +7,41 @@
 
 @theme {
     /*
-     * CHARTE GRAPHIQUE NATUR'DERM ROSE (Sections 2.3 & 3 - Pages 7 & 12)
-     * - Police principale (Titres & Logotype "Natur'Derm") : Gill Sans SemiBold
-     * - Police d'accompagnement (Baseline "La Beauté au Naturel" & sous-titres) : Aristotelica Pro Text Extralight
+     * Typographie Natur'Derm optimisée pour une lecture confortable (mobile & ordinateur) :
+     * - Corps de texte, descriptions, prix & boutons : Plus Jakarta Sans / Cabin
+     * - Titres : Cabin (fidèle à l'esprit humaniste Natur'Derm, lisible sur tous les écrans)
+     * - Baseline ("La Beauté au Naturel") : Quicksand
      */
-    --font-sans: 'Gill Sans', 'Gill Sans MT', 'Aristotelica Pro Text', 'Quicksand', 'Cabin', ui-sans-serif, system-ui, sans-serif;
-    --font-serif: 'Gill Sans', 'Gill Sans MT', 'Gill Sans Nova', 'Cabin', ui-sans-serif, system-ui, sans-serif;
-    --font-baseline: 'Aristotelica Pro Text', 'Quicksand', ui-sans-serif, system-ui, sans-serif;
-    --font-display: 'Gill Sans Light', ui-sans-serif, system-ui, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', 'Cabin', ui-sans-serif, system-ui, sans-serif;
+    --font-serif: 'Cabin', 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-baseline: 'Quicksand', 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+
+    /* Échelle typographique rehaussée (+1px à +2px sur les écritures courantes) */
+    --text-xs: 0.84375rem;
+    --text-xs--line-height: 1.3rem;
+    --text-sm: 0.96875rem;
+    --text-sm--line-height: 1.5rem;
+    --text-base: 1.0625rem;
+    --text-base--line-height: 1.65rem;
+    --text-lg: 1.1875rem;
+    --text-lg--line-height: 1.75rem;
+    --text-xl: 1.3125rem;
+    --text-xl--line-height: 1.85rem;
 
     /*
-     * CHARTE GRAPHIQUE NATUR'DERM ROSE (Section 2.2 - Page 6)
-     * - Couleur Primaire (Rose Magenta Vif) : #fb0254 (R:251, V:2, B:84 | C:0%, M:100%, J:57%, N:0%)
-     * - Couleur Secondaire (Rose Lotus Tendre) : #ff4daf (R:255, V:77, B:175 | C:0%, M:83%, J:0%, N:0%)
+     * Palette Rose Natur'Derm adoucie (harmonie rose framboise/pétale confortable pour les yeux,
+     * inspirée du #BF3060 du site officiel Natur'Derm)
      */
-    --color-brand-50: #fff0f6;
-    --color-brand-100: #ffe0ee;
-    --color-brand-200: #ffc2df;
-    --color-brand-300: #ff8ec8;
-    --color-brand-400: #ff4daf;
-    --color-brand-500: #fd247c;
-    --color-brand-600: #fb0254;
-    --color-brand-700: #d80047;
-    --color-brand-800: #b1003a;
-    --color-brand-900: #8c002e;
+    --color-brand-50: #fdf5f8;
+    --color-brand-100: #fae8ef;
+    --color-brand-200: #f3cfe0;
+    --color-brand-300: #e7a7c3;
+    --color-brand-400: #d976a0;
+    --color-brand-500: #cb4f7d;
+    --color-brand-600: #bf3060;
+    --color-brand-700: #a1254f;
+    --color-brand-800: #852042;
+    --color-brand-900: #6d1c37;
 
     --color-leaf-50: #f4f9ee;
     --color-leaf-100: #e6f2d8;
@@ -38,28 +49,32 @@
     --color-leaf-600: #67a671;
     --color-leaf-700: #3d7a47;
 
-    /* Nuances neutres & contrastes harmonisés avec le Rose Natur'Derm (#fb0254 / #ff4daf) */
-    --color-cacao-50: #fffbfd;
-    --color-cacao-100: #fff2f7;
-    --color-cacao-200: #ffe4ef;
-    --color-cacao-700: #4a2030;
-    --color-cacao-800: #2b121c;
-    --color-cacao-900: #180a10;
+    /* Nuances neutres douces & gris anthracite du bas de page original (#3d3d3d) */
+    --color-cacao-50: #fcfaf9;
+    --color-cacao-100: #f5f2f0;
+    --color-cacao-200: #ecebe9;
+    --color-cacao-700: #555555;
+    --color-cacao-800: #464646;
+    --color-cacao-900: #3d3d3d;
 }
 
 html {
     scroll-behavior: smooth;
 }
 
-/* Application stricte de Gill Sans SemiBold sur les titres et Aristotelica Pro Text Extralight sur la baseline */
+body {
+    font-size: 1.0625rem;
+    line-height: 1.65;
+}
+
 .font-serif {
     font-family: var(--font-serif);
-    font-weight: 600;
+    font-weight: 700;
     letter-spacing: -0.01em;
 }
 
 .font-baseline {
     font-family: var(--font-baseline);
-    font-weight: 300;
-    letter-spacing: 0.03em;
+    font-weight: 500;
+    letter-spacing: 0.02em;
 }

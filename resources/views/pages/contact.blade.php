@@ -4,13 +4,10 @@
 
 @section('content')
 
-    <section class="bg-gradient-to-r from-brand-50 via-cacao-100 to-brand-50 py-14 border-b border-brand-100">
+    <section class="bg-brand-50 py-12 border-b border-brand-100">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <span class="text-xs font-bold uppercase tracking-widest text-brand-600">À votre écoute à Dakar</span>
             <h1 class="font-serif text-4xl sm:text-5xl font-bold text-stone-900 mt-1">Contactez Natur’Derm</h1>
-            <p class="text-sm sm:text-base text-stone-600 max-w-xl mx-auto mt-2">
-                Une question sur une routine, une commande ou un soin personnalisé ? Écrivez directement au Dr. Prisca Evilsone.
-            </p>
         </div>
     </section>
 

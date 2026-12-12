@@ -18,7 +18,7 @@
                             @foreach($items as $item)
                                 <div class="py-5 first:pt-0 last:pb-0 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                                     <div class="flex items-center gap-4">
-                                        <img src="{{ $item['image'] }}" alt="{{ $item['name'] }}" class="w-20 h-20 rounded-2xl object-cover border border-stone-100 bg-cacao-50 shrink-0">
+                                        <img src="{{ $item['image'] }}" alt="{{ $item['name'] }}" class="w-20 h-20 rounded-2xl object-contain p-1 border border-stone-100 bg-white shrink-0">
                                         <div>
                                             <a href="{{ route('product.show', $item['slug']) }}" class="font-serif text-lg font-bold text-stone-900 hover:text-brand-600">
                                                 {{ $item['name'] }}

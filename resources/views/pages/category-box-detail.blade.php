@@ -4,7 +4,7 @@
 
 @section('content')
 
-    <section class="bg-gradient-to-br from-brand-50 via-cacao-50 to-white py-14 border-b border-brand-100">
+    <section class="bg-brand-50 py-12 border-b border-brand-100">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <nav class="text-xs text-stone-500 mb-3">
                 <a href="{{ route('home') }}" class="hover:text-brand-600">Accueil</a> /
@@ -13,13 +13,12 @@
             </nav>
 
             <div class="max-w-3xl space-y-4">
-                <span class="inline-block px-3.5 py-1 rounded-full bg-brand-100 text-brand-700 text-xs font-bold uppercase tracking-wider">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-white border border-brand-200 text-brand-700 text-xs font-bold uppercase tracking-wider">
                     {{ $config['Tagline'] }}
                 </span>
                 <h1 class="font-serif text-4xl sm:text-5xl font-bold text-stone-900">{{ $config['title'] }}</h1>
-                <p class="text-base text-stone-600 leading-relaxed">{{ $config['subtitle'] }}</p>
 
-                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-3">
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
                     @foreach($config['highlights'] as $hl)
                         <div class="p-3.5 rounded-2xl bg-white border border-brand-100 text-xs font-semibold text-stone-800 flex items-start gap-2 shadow-2xs">
                             <span class="text-leaf-600 font-bold">✓</span>

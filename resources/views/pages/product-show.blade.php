@@ -27,13 +27,13 @@
 
             <!-- Left Column: Image & Gallery (6 cols) -->
             <div class="lg:col-span-6 space-y-4">
-                <div class="relative aspect-square rounded-3xl overflow-hidden bg-cacao-50 border border-stone-100">
+                <div class="relative rounded-3xl overflow-hidden bg-white border border-stone-100 p-3 sm:p-5 flex items-center justify-center min-h-[280px] sm:min-h-[420px]">
                     @if($product->on_sale)
                         <span class="absolute top-4 left-4 z-10 px-3.5 py-1.5 rounded-full bg-brand-600 text-white text-xs font-bold uppercase tracking-wider shadow-sm">
                             Promo {{ $product->discountPercentage() ? '-' . $product->discountPercentage() . '%' : '!' }}
                         </span>
                     @endif
-                    <img id="main-product-image" src="{{ $product->image }}" alt="{{ $product->name }}" class="w-full h-full object-cover">
+                    <img id="main-product-image" src="{{ $product->image }}" alt="{{ $product->name }}" class="w-full max-h-[520px] h-auto object-contain">
                 </div>
 
                 @if(!empty($product->gallery) && count($product->gallery) > 1)
@@ -41,8 +41,8 @@
                         @foreach($product->gallery as $imgUrl)
                             <button type="button"
                                     onclick="document.getElementById('main-product-image').src = '{{ $imgUrl }}'"
-                                    class="w-20 h-20 rounded-2xl overflow-hidden border-2 border-stone-200 hover:border-brand-600 transition shrink-0">
-                                <img src="{{ $imgUrl }}" alt="{{ $product->name }}" class="w-full h-full object-cover">
+                                    class="w-20 h-20 rounded-2xl overflow-hidden bg-white p-1 border-2 border-stone-200 hover:border-brand-600 transition shrink-0 flex items-center justify-center">
+                                <img src="{{ $imgUrl }}" alt="{{ $product->name }}" class="w-full h-full object-contain">
                             </button>
                         @endforeach
                     </div>
@@ -76,7 +76,7 @@
                         @else
                             <span id="dynamic-price" class="font-serif text-3xl font-extrabold text-brand-600">{{ $product->priceRangeLabel() }}</span>
                         @endif
-                        <span class="text-xs font-semibold text-leaf-600 bg-leaf-50 px-2.5 py-1 rounded-full">✓ En stock à Dakar</span>
+                        <span class="text-xs font-semibold text-leaf-600 bg-leaf-50 px-2.5 py-1 rounded-full">✓ En stock</span>
                     </div>
 
                     <p class="text-sm sm:text-base text-stone-600 leading-relaxed pt-2">
