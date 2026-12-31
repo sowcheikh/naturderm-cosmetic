@@ -127,32 +127,49 @@
                         </div>
                     </div>
 
-                    <!-- Dropdown Box -->
-                    <div class="relative group">
+                    <!-- Dropdown Box (2 sous-menus : Box Visage & Box Corps) -->
+                    <div class="relative group/box">
                         <a href="{{ route('shop.box') }}" class="inline-flex items-center gap-1 px-3 py-2 rounded-lg hover:text-brand-600 hover:bg-brand-50/60 transition {{ request()->routeIs('shop.box*') ? 'text-brand-600 bg-brand-50/80' : '' }}">
-                            <span>Nos Box</span>
-                            <svg class="w-3.5 h-3.5 opacity-70 group-hover:rotate-180 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                            <span>Box</span>
+                            <svg class="w-3.5 h-3.5 opacity-70 group-hover/box:rotate-180 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
                         </a>
-                        <div class="absolute left-0 top-full pt-2 w-64 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
-                            <div class="bg-white rounded-2xl shadow-xl border border-brand-100 p-2 space-y-0.5">
-                                <a href="{{ route('shop.box') }}" class="block px-3.5 py-2 rounded-xl hover:bg-brand-50 text-brand-700 font-bold transition">
-                                    Toutes les Box Routines (9)
-                                </a>
-                                <a href="{{ route('shop.box.visage') }}" class="block px-3.5 py-2 rounded-xl hover:bg-brand-50 text-stone-700 hover:text-brand-600 transition">
-                                    Box Visage — Routine Complète
-                                </a>
-                                <a href="{{ route('shop.box.imperfection') }}" class="block px-3.5 py-2 rounded-xl hover:bg-brand-50 text-stone-700 hover:text-brand-600 transition">
-                                    Box Anti-Imperfections (Pureté AI)
-                                </a>
-                                <a href="{{ route('shop.box.hydratation') }}" class="block px-3.5 py-2 rounded-xl hover:bg-brand-50 text-stone-700 hover:text-brand-600 transition">
-                                    Box Visage — Hydratation
-                                </a>
-                                <a href="{{ route('shop.box.eclat') }}" class="block px-3.5 py-2 rounded-xl hover:bg-brand-50 text-stone-700 hover:text-brand-600 transition">
-                                    Box Visage — Éclat & Lumière
-                                </a>
-                                <a href="{{ route('shop.box.corps') }}" class="block px-3.5 py-2 rounded-xl hover:bg-brand-50 text-stone-700 hover:text-brand-600 transition">
-                                    Box Corps — Hydratation & Éclat
-                                </a>
+                        <div class="absolute left-0 top-full pt-2 w-56 opacity-0 invisible group-hover/box:opacity-100 group-hover/box:visible transition-all duration-200 z-50 whitespace-normal">
+                            <div class="bg-white rounded-2xl shadow-xl border border-brand-100 p-2 space-y-1">
+                                <!-- Sous-menu 1 : Box Visage -->
+                                <div class="relative group/boxvisage">
+                                    <a href="{{ route('shop.box.visage') }}" class="flex items-center justify-between px-3.5 py-2.5 rounded-xl hover:bg-brand-50 text-stone-800 hover:text-brand-600 font-semibold transition">
+                                        <span>Box Visage</span>
+                                        <svg class="w-3.5 h-3.5 opacity-60" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                                    </a>
+                                    <div class="absolute left-full top-0 pl-2 w-56 opacity-0 invisible group-hover/boxvisage:opacity-100 group-hover/boxvisage:visible transition-all duration-200 z-50">
+                                        <div class="bg-white rounded-2xl shadow-xl border border-brand-100 p-2 space-y-0.5">
+                                            <a href="{{ route('shop.box.hydratation') }}" class="block px-3.5 py-2 rounded-xl hover:bg-brand-50 text-stone-700 hover:text-brand-600 transition">
+                                                Hydratation
+                                            </a>
+                                            <a href="{{ route('shop.box.imperfection') }}" class="block px-3.5 py-2 rounded-xl hover:bg-brand-50 text-stone-700 hover:text-brand-600 transition">
+                                                Anti-Imperfections
+                                            </a>
+                                            <a href="{{ route('shop.box.eclat') }}" class="block px-3.5 py-2 rounded-xl hover:bg-brand-50 text-stone-700 hover:text-brand-600 transition">
+                                                Éclat
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Sous-menu 2 : Box Corps -->
+                                <div class="relative group/boxcorps">
+                                    <a href="{{ route('shop.box.corps') }}" class="flex items-center justify-between px-3.5 py-2.5 rounded-xl hover:bg-brand-50 text-stone-800 hover:text-brand-600 font-semibold transition">
+                                        <span>Box Corps</span>
+                                        <svg class="w-3.5 h-3.5 opacity-60" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                                    </a>
+                                    <div class="absolute left-full top-0 pl-2 w-56 opacity-0 invisible group-hover/boxcorps:opacity-100 group-hover/boxcorps:visible transition-all duration-200 z-50">
+                                        <div class="bg-white rounded-2xl shadow-xl border border-brand-100 p-2 space-y-0.5">
+                                            <a href="{{ route('shop.box.corps') }}" class="block px-3.5 py-2 rounded-xl hover:bg-brand-50 text-stone-700 hover:text-brand-600 transition">
+                                                Hydratation & Éclat
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -226,8 +243,24 @@
                 <a href="{{ route('shop.index') }}" class="px-3 py-2.5 rounded-xl bg-cacao-50 hover:bg-brand-50 text-stone-800">Boutique (54)</a>
                 <a href="{{ route('shop.visage') }}" class="px-3 py-2.5 rounded-xl bg-cacao-50 hover:bg-brand-50 text-stone-800">Soins Visage</a>
                 <a href="{{ route('shop.corps') }}" class="px-3 py-2.5 rounded-xl bg-cacao-50 hover:bg-brand-50 text-stone-800">Soins Corps</a>
-                <a href="{{ route('shop.box') }}" class="px-3 py-2.5 rounded-xl bg-cacao-50 hover:bg-brand-50 text-stone-800">Nos Box Routines</a>
-                <a href="{{ route('custom.index') }}" class="px-3 py-2.5 rounded-xl bg-brand-50 text-brand-700 font-bold">✨ Sur-Mesure</a>
+                <a href="{{ route('shop.box') }}" class="px-3 py-2.5 rounded-xl bg-cacao-50 hover:bg-brand-50 text-stone-800">Box</a>
+                <a href="{{ route('custom.index') }}" class="px-3 py-2.5 rounded-xl bg-brand-50 text-brand-700 font-bold">Sur-Mesure</a>
+                <div class="col-span-2 bg-cacao-50 rounded-xl p-3 space-y-2 text-xs">
+                    <div>
+                        <a href="{{ route('shop.box.visage') }}" class="font-bold text-stone-900 hover:text-brand-600">Box Visage</a>
+                        <div class="mt-1 flex flex-wrap gap-1.5">
+                            <a href="{{ route('shop.box.hydratation') }}" class="px-2.5 py-1 rounded-lg bg-white border border-stone-200 text-stone-700 hover:text-brand-600">Hydratation</a>
+                            <a href="{{ route('shop.box.imperfection') }}" class="px-2.5 py-1 rounded-lg bg-white border border-stone-200 text-stone-700 hover:text-brand-600">Anti-Imperfections</a>
+                            <a href="{{ route('shop.box.eclat') }}" class="px-2.5 py-1 rounded-lg bg-white border border-stone-200 text-stone-700 hover:text-brand-600">Éclat</a>
+                        </div>
+                    </div>
+                    <div class="pt-1 border-t border-stone-200/70">
+                        <a href="{{ route('shop.box.corps') }}" class="font-bold text-stone-900 hover:text-brand-600">Box Corps</a>
+                        <div class="mt-1 flex flex-wrap gap-1.5">
+                            <a href="{{ route('shop.box.corps') }}" class="px-2.5 py-1 rounded-lg bg-white border border-stone-200 text-stone-700 hover:text-brand-600">Hydratation & Éclat</a>
+                        </div>
+                    </div>
+                </div>
                 <a href="{{ route('pages.ingredients') }}" class="px-3 py-2.5 rounded-xl bg-cacao-50 hover:bg-brand-50 text-stone-800">Ingrédients</a>
                 <a href="{{ route('blog.index') }}" class="px-3 py-2.5 rounded-xl bg-cacao-50 hover:bg-brand-50 text-stone-800">Blog Beauté</a>
                 <a href="{{ route('pages.about') }}" class="px-3 py-2.5 rounded-xl bg-cacao-50 hover:bg-brand-50 text-stone-800">Qui suis-je ?</a>
