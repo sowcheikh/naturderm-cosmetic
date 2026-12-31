@@ -289,146 +289,29 @@ class DatabaseSeeder extends Seeder
             );
         }
 
-        // 7. Blog Articles
+        // 7. Blog Articles (77 vrais articles complets importés depuis naturdermcosmetics.com)
         $articlesPath = database_path('seeders/data/articles.json');
-        $rawArticles = json_decode(file_get_contents($articlesPath), true);
+        $rawArticles = json_decode(file_get_contents($articlesPath), true) ?? [];
 
-        $detailedArticles = [
-            [
-                'title' => 'Le beurre de cacao : comment et pourquoi l’utiliser ?',
-                'slug' => 'le-beurre-de-cacao-comment-et-pourquoi-lutiliser',
-                'category_name' => 'Cosmétiques personnalisés',
-                'category_slug' => 'cosmetiques-personnalises',
-                'image' => 'https://naturdermcosmetics.com/wp-content/uploads/2024/08/Beurre-de-caca-2.jpeg',
-                'excerpt' => "Issu des fèves de cacao, le beurre de cacao pur est l'ingrédient signature de Natur'Derm. Découvrez ses propriétés antioxydantes, réparatrices et anti-vergetures exceptionnelles pour la peau noire.",
-                'is_popular' => true,
-                'views_count' => 1450,
-                'reading_time' => 5,
-                'published_at' => '2026-08-14 10:00:00',
-                'content' => "<p>Parfois confondu avec le beurre de karité et pourtant très différent par sa texture fondante et son parfum naturellement chocolaté, <strong>le beurre de cacao brut</strong> est l'allié par excellence des peaux noires et métissées.</p><h3>1. Une richesse inégalée en antioxydants et vitamines</h3><p>Riche en vitamines A, B, C, E ainsi qu'en minéraux essentiels (fer, calcium, magnésium) et en polyphénols, le beurre de cacao lutte efficacement contre le stress oxydatif et le vieillissement cutané prématuré. Ses acides gras (acide stéarique, palmitique et oléique) restaurent la barrière hydrolipidique sans laisser de film gras étouffant.</p><h3>2. Prévention et assouplissement des vergetures</h3><p>Pendant la grossesse ou lors de variations de poids, l'application quotidienne du Beurre de Cacao Brut Natur'Derm ou de notre chantilly <em>Cocoa Body Butter</em> stimule la synthèse de collagène, améliore l'élasticité du derme et prévient l'apparition des vergetures.</p><h3>3. Comment l'intégrer dans votre routine ?</h3><ul><li><strong>En baume fondant soir :</strong> chauffez une noisette entre vos paumes et massez sur peau légèrement humide à la sortie de la douche.</li><li><strong>En soin capillaire avant-shampoing :</strong> appliquez sur les longueurs sèches pour redonner brillance et souplesse aux cheveux texturés.</li></ul>",
-            ],
-            [
-                'title' => 'Les incontournables pour une routine skincare parfaite pour votre type de peau',
-                'slug' => 'les-incontournables-pour-une-routine-skincare-parfaite-pour-votre-type-de-peau',
-                'category_name' => 'Cosmétiques personnalisés',
-                'category_slug' => 'cosmetiques-personnalises',
-                'image' => 'https://naturdermcosmetics.com/wp-content/uploads/2024/07/instagram-publication-de-Bonne-semaine-4-1.jpg',
-                'excerpt' => "Peau sèche, mixte, grasse ou sensible : comment construire une routine visage 100 % naturelle en 4 étapes simples pour révéler l'éclat de votre teint sans l'agresser.",
-                'is_popular' => true,
-                'views_count' => 1290,
-                'reading_time' => 6,
-                'published_at' => '2026-07-20 09:30:00',
-                'content' => "<p>Une belle peau commence toujours par une routine cohérente et adaptée à ses besoins physiologiques. En tant que pharmacienne, je constate souvent que l'accumulation de produits inadaptés fragilise la barrière cutanée.</p><h3>Étape 1 : Le double nettoyage doux</h3><p>Le soir, démaquillez votre peau avec une huile végétale vierge (Jojoba pour les peaux mixtes, Baobab pour les peaux sèches) puis nettoyez avec la <strong>Mousse Nuage Démaquillante</strong> ou un savon saponifié à froid Natur'Derm (Savon Purifiant Neem pour les peaux acnéiques, Savon Apaisant Avoine pour les peaux sensibles).</p><h3>Étape 2 : Tonifier avec une Eau Florale pure</h3><p>L'hydrolat rééquilibre le pH cutané après le rinçage à l'eau calcaire et prépare l'épiderme à recevoir ses soins : Eau Florale de Rose ou Néroli pour l'éclat, Tea Tree ou Lavande pour purifier.</p><h3>Étape 3 : Traiter avec un Sérum concentré</h3><p>Quelques gouttes du <strong>Sérum Natur'Élixir Lumière</strong> ou <strong>Anti-Imperfections</strong> suffisent pour agir en profondeur sur les taches d'hyperpigmentation et le grain de peau.</p><h3>Étape 4 : Hydrater et sceller</h3><p>Terminez par votre <strong>Crème Hydra'Éclat</strong> choisie selon votre type de peau (Sèches, Normales à Mixtes, ou Mixtes à Grasses) enrichie en niacinamide et provitamine B5.</p>",
-            ],
-            [
-                'title' => 'Tout ce qu’il faut savoir sur les huiles végétales pour retrouver un teint éclatant',
-                'slug' => 'tout-ce-quil-faut-savoir-sur-les-huiles-vegetales-pour-retrouver-un-teint-eclatant',
-                'category_name' => 'Produits naturels',
-                'category_slug' => 'produits-naturels',
-                'image' => 'https://naturdermcosmetics.com/wp-content/uploads/2024/06/WhatsApp-Image-2024-05-12-at-16.21.58-1-1.jpeg',
-                'excerpt' => "Carotte, Papaye, Busserole, Baobab, Jojoba : découvrez comment choisir l'huile végétale vierge idéale pour unifier votre carnation et nourrir votre épiderme.",
-                'is_popular' => false,
-                'views_count' => 980,
-                'reading_time' => 5,
-                'published_at' => '2026-06-15 14:00:00',
-                'content' => "<p>Contrairement aux idées reçues, les huiles végétales pures ne graissent pas la peau lorsqu'elles sont choisies selon leur indice de comédogénicité et leur profil en acides gras.</p><h3>Les huiles reines de l'éclat et de l'unification</h3><ul><li><strong>L'Huile Vierge de Carotte :</strong> concentrée en bêta-carotène (provitamine A), elle donne un effet bonne mine immédiat et illumine les teints ternes.</li><li><strong>L'Huile Vierge de Busserole :</strong> riche en arbutine naturelle, elle régule la mélanogenèse et atténue progressivement les taches brunes sans aucun effet dépigmentant nocif.</li><li><strong>L'Huile Vierge de Papaye :</strong> grâce à ses enzymes douces et antioxydants, elle affine le grain de peau et ravive la luminosité.</li><li><strong>L'Huile Vierge de Jojoba :</strong> sa composition proche du sébum humain régule les peaux mixtes à grasses.</li></ul>",
-            ],
-            [
-                'title' => 'Arrêt de la dépigmentation : comment réussir sa transition et retrouver un teint naturel sublimé',
-                'slug' => 'arret-de-la-depigmentation-comment-reussir-sa-transition-et-retrouver-un-teint-naturel-sublime',
-                'category_name' => 'Cosmétiques personnalisés',
-                'category_slug' => 'cosmetiques-personnalises',
-                'image' => 'https://naturdermcosmetics.com/wp-content/uploads/2024/12/non-eclaircissant-scaled.jpg',
-                'excerpt' => "Vous souhaitez arrêter les produits éclaircissants et réparer votre barrière cutanée ? Le guide complet du Dr. Prisca Evilsone pour une transition douce, saine et lumineuse.",
-                'is_popular' => true,
-                'views_count' => 2140,
-                'reading_time' => 7,
-                'published_at' => '2026-05-10 11:00:00',
-                'content' => "<p>Arrêter la dépigmentation artificielle (corticoïdes, hydroquinone, mercure) est le plus beau cadeau que vous puissiez faire à votre santé et à votre peau. Toutefois, cette période de sevrage cutané s'accompagne souvent d'un effet rebond : hyperpigmentation réactionnelle, sécheresse intense, hypersensibilité et boutons.</p><h3>1. Réparer la barrière hydrolipidique avant tout</h3><p>Une peau fragilisée par des agents éclaircissants est affinée et déshydratée. Il faut bannir les gommages abrasifs et privilégier des nettoyants ultra-doux comme le <strong>Savon Apaisant Avoine</strong> ou le <strong>Savon Hydratant Miel</strong>, associés au <strong>Beurre de Cacao Brut</strong> et à l'<strong>Huile Vierge de Baobab</strong>.</p><h3>2. Unifier sans éclaircir grâce aux actifs naturels</h3><p>La niacinamide (vitamine B3), l'extrait de réglisse, l'huile de busserole et l'huile de carotte permettent d'harmoniser le teint et d'estomper les taches tout en respectant votre mélanine naturelle.</p><h3>3. L'accompagnement sur-mesure Natur'Derm</h3><p>Chaque parcours de retour au naturel étant unique, nous formulons au laboratoire Natur'Derm à Dakar des préparations personnalisées adaptées à l'état précis de votre épiderme.</p>",
-            ],
-            [
-                'title' => 'L’importance du démaquillage les soirs',
-                'slug' => 'limportance-du-demaquillage-les-soirs',
-                'category_name' => 'Soin du visage',
-                'category_slug' => 'soin-du-visage',
-                'image' => 'https://naturdermcosmetics.com/wp-content/uploads/2024/01/demaquillage-nocturne-scaled.jpg',
-                'excerpt' => "Pollution dakaroise, poussière, sébum, écran solaire : pourquoi le démaquillage du soir est le secret numéro 1 d'une peau nette et sans boutons.",
-                'is_popular' => false,
-                'views_count' => 760,
-                'reading_time' => 4,
-                'published_at' => '2026-04-02 16:00:00',
-                'content' => "<p>Même lorsque vous ne portez pas de maquillage, votre peau accumule tout au long de la journée des particules de pollution, de la poussière, de la sueur et du sébum oxydé. Dormir sans nettoyer son visage obstrue les pores et freine la régénération cellulaire nocturne.</p><p>Utilisez notre <strong>Mousse Nuage Démaquillante</strong> accompagnée de l'<strong>Éponge Démaquillante Visage</strong> pour libérer vos pores tout en douceur.</p>",
-            ],
-            [
-                'title' => 'Quelques bienfaits du beurre de cacao pour la peau',
-                'slug' => 'quelques-bienfaits-du-beurre-de-cacao-pour-la-peau',
-                'category_name' => 'Produits cosmétiques',
-                'category_slug' => 'produits-cosmetiques',
-                'image' => 'https://naturdermcosmetics.com/wp-content/uploads/2023/12/Beurre-de-cacao.jpg',
-                'excerpt' => "Cicatrisant, apaisant, anti-âge et ultra-nourrissant : zoom sur les vertus dermatologiques de notre beurre de cacao 100 % pur.",
-                'is_popular' => false,
-                'views_count' => 840,
-                'reading_time' => 4,
-                'published_at' => '2026-03-18 10:00:00',
-                'content' => "<p>Reconnu pour ses bienfaits sur la peau du visage et du corps, le beurre de cacao est une matière grasse végétale noble qui fond à la température du corps. Il apaise les peaux atopiques, répare les lèvres gercées et redonne un aspect satiné aux peaux crocodile.</p>",
-            ],
-            [
-                'title' => 'Le nettoyage de la peau : Un Guide Étape par Étape',
-                'slug' => 'le-nettoyage-de-la-peau-un-guide-etape-par-etape',
-                'category_name' => 'Produits cosmétiques',
-                'category_slug' => 'produits-cosmetiques',
-                'image' => 'https://naturdermcosmetics.com/wp-content/uploads/2023/11/Importance-du-nettoyage-de-la-peau-scaled.jpg',
-                'excerpt' => "Température de l'eau, durée du massage, choix du savon surgras et fréquence d'exfoliation : maîtrisez les bons gestes au quotidien.",
-                'is_popular' => false,
-                'views_count' => 910,
-                'reading_time' => 5,
-                'published_at' => '2026-02-22 12:00:00',
-                'content' => "<p>L'obtention d'une belle peau va bien au-delà de l'application d'une crème. Un nettoyage réussi dure 60 secondes chronométrées, par mouvements circulaires ascendants, suivi d'un rinçage à l'eau tiède et d'une vaporisation d'eau florale.</p>",
-            ],
-            [
-                'title' => '5 conseils pour une belle peau en Afrique',
-                'slug' => '5-conseils-pour-une-belle-peau-en-afrique',
-                'category_name' => 'Produits cosmétiques',
-                'category_slug' => 'produits-cosmetiques',
-                'image' => 'https://naturdermcosmetics.com/wp-content/uploads/2023/10/Hydratation-efficace.jpg',
-                'excerpt' => "Saison sèche et harmattan, chaleur humide et ensoleillement : 5 réflexes essentiels pour protéger et sublimer les peaux noires sur le continent.",
-                'is_popular' => true,
-                'views_count' => 1620,
-                'reading_time' => 5,
-                'published_at' => '2026-01-30 09:00:00',
-                'content' => "<p>En Afrique de l'Ouest, notre peau est soumise tour à tour à l'harmattan asséchant et à la chaleur humide de l'hivernage. Voici les 5 règles d'or : boire abondamment, privilégier les savons surgras saponifiés à froid, sceller l'hydratation avec un lait au beurre de cacao, exfolier une fois par semaine avec le Gant Kessa, et bannir tout actif dépigmentant.</p>",
-            ],
-            [
-                'title' => 'Quelques conseils pour choisir les meilleurs produits pour votre peau',
-                'slug' => 'quelques-conseils-pour-choisir-les-meilleurs-produits-pour-votre-peau',
-                'category_name' => 'Produits cosmétiques',
-                'category_slug' => 'produits-cosmetiques',
-                'image' => 'https://naturdermcosmetics.com/wp-content/uploads/2023/10/Produits-de-beaute-scaled.jpg',
-                'excerpt' => "Apprenez à décrypter les étiquettes, reconnaître votre type de peau et sélectionner des synergies d'actifs naturels réellement efficaces.",
-                'is_popular' => false,
-                'views_count' => 730,
-                'reading_time' => 4,
-                'published_at' => '2025-12-12 15:00:00',
-                'content' => "<p>Pour choisir les meilleurs soins, commencez par observer comment votre peau réagit 30 minutes après le nettoyage : tiraillements (peau sèche), brillance sur la zone T (peau mixte), ou brillance globale (peau grasse). Privilégiez des formules courtes, sans parabens ni alcool dénaturé.</p>",
-            ],
-            [
-                'title' => 'Le lait corporel : Comment bien le choisir ?',
-                'slug' => 'le-lait-corporel-comment-bien-le-choisir',
-                'category_name' => 'Soin de corps',
-                'category_slug' => 'soin-de-corps',
-                'image' => 'https://naturdermcosmetics.com/wp-content/uploads/2024/12/soins-scaled.jpg',
-                'excerpt' => "Lait Velouté Cacao-Amande ou Lait Multivitaminé Cacao-Carotte ? Découvrez quel soin corporel Natur'Derm correspond aux besoins de votre peau.",
-                'is_popular' => true,
-                'views_count' => 1890,
-                'reading_time' => 4,
-                'published_at' => '2025-11-15 10:00:00',
-                'content' => "<p>Un bon lait corporel doit pénétrer rapidement sans laisser de sensation collante tout en assurant 24h de confort. Chez Natur'Derm, le <strong>Lait Velouté Cacao - Amande</strong> apaise et nourrit les peaux délicates de toute la famille, tandis que le <strong>Lait Multivitaminé Cacao - Carotte</strong> réveille l'éclat et unifie le teint.</p>",
-            ],
-        ];
+        foreach ($rawArticles as $art) {
+            $post = Post::updateOrCreate(
+                ['slug' => $art['slug']],
+                [
+                    'title' => $art['title'],
+                    'category_name' => $art['category_name'] ?? 'Conseils Skincare',
+                    'category_slug' => $art['category_slug'] ?? 'conseils-skincare',
+                    'excerpt' => $art['excerpt'] ?? '',
+                    'content' => $art['content'] ?? '',
+                    'image' => $art['image'] ?? null,
+                    'author_name' => $art['author_name'] ?? 'Dr. Prisca Evilsone',
+                    'reading_time' => $art['reading_time'] ?? 4,
+                    'views_count' => $art['views_count'] ?? 300,
+                    'is_popular' => !empty($art['is_popular']),
+                    'published_at' => $art['published_at'] ?? now(),
+                ]
+            );
 
-        foreach ($detailedArticles as $art) {
-            $post = Post::updateOrCreate(['slug' => $art['slug']], $art);
-            if ($post->comments()->count() === 0) {
+            if ($post->comments()->count() === 0 && !empty($art['is_popular'])) {
                 PostComment::create([
                     'post_id' => $post->id,
                     'author_name' => 'Amina Ndiaye',

@@ -8,7 +8,38 @@
         <nav class="text-xs text-stone-500 mb-4">
             <a href="{{ route('cart.index') }}" class="hover:text-brand-600">← Retour au panier</a>
         </nav>
-        <h1 class="font-serif text-3xl sm:text-4xl font-bold text-stone-900 mb-8">Finaliser votre commande</h1>
+        <h1 class="font-serif text-3xl sm:text-4xl font-bold text-stone-900 mb-6">Finaliser votre commande</h1>
+
+        <!-- Case Code Promo directement accessible sur la page Commander -->
+        <div class="mb-8 bg-white rounded-2xl p-5 border border-brand-200/80 shadow-2xs">
+            @if($coupon)
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                    <span class="text-sm font-bold text-leaf-700">✓ Code promo appliqué : {{ $coupon->code }} (−{{ number_format($discount, 0, ',', ' ') }} CFA)</span>
+                    <form action="{{ route('cart.coupon.remove') }}" method="POST">
+                        @csrf
+                        @method('DELETE')
+                        <button type="submit" class="text-xs font-bold text-rose-600 hover:underline cursor-pointer">Retirer le code</button>
+                    </form>
+                </div>
+            @else
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div>
+                        <p class="text-sm font-bold text-stone-900">Avez-vous un code promo ?</p>
+                        <p class="text-xs text-stone-500">Appliquez votre code promotionnel avant de valider la commande.</p>
+                    </div>
+                    <form action="{{ route('cart.coupon.apply') }}" method="POST" class="flex gap-2 w-full sm:w-auto sm:min-w-[340px]">
+                        @csrf
+                        <input type="text" name="coupon_code" placeholder="Saisir votre code promo..." required class="flex-1 rounded-xl border border-stone-200 px-4 py-2.5 text-sm uppercase focus:border-brand-600 focus:outline-none">
+                        <button type="submit" class="px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-xs font-bold transition cursor-pointer shrink-0">
+                            Appliquer
+                        </button>
+                    </form>
+                </div>
+                @error('coupon_code')
+                    <p class="text-xs text-rose-600 font-semibold mt-2">{{ $message }}</p>
+                @enderror
+            @endif
+        </div>
 
         <form action="{{ route('checkout.store') }}" method="POST" class="grid grid-cols-1 lg:grid-cols-12 gap-10">
             @csrf

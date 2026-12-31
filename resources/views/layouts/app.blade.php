@@ -3,6 +3,8 @@
     $cartItems = $cartService->getItems();
     $cartCount = $cartService->count();
     $cartSubtotal = $cartService->subtotal();
+    $cartCoupon = $cartService->activeCoupon();
+    $cartDiscount = $cartService->discountAmount();
 @endphp
 <!DOCTYPE html>
 <html lang="fr" class="scroll-smooth">
@@ -33,7 +35,6 @@
                 <span>Formulés par Dr. Prisca Evilsone, Pharmacienne • <strong>0 % Actif Nocif & 0 % Éclaircissant</strong></span>
             </div>
             <div class="hidden md:flex items-center gap-5 text-xs text-white/95">
-                <span>🎁 Code Promo : <strong class="text-white underline decoration-white/80">BIENVENUE10</strong> (-10%)</span>
                 <a href="tel:+221784445051" class="hover:text-white transition flex items-center gap-1.5 font-semibold">
                     <x-fas-phone class="w-3.5 h-3.5 text-white" />
                     <span>+221 78 444 50 51</span>
@@ -179,27 +180,27 @@
                 </nav>
 
                 <!-- Action Icons (Search, Account, Cart, Mobile Menu) -->
-                <div class="flex items-center gap-2 sm:gap-3">
+                <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
                     <!-- Search Button -->
-                    <button type="button" onclick="document.getElementById('search-modal').classList.remove('hidden')" class="p-2.5 rounded-full text-stone-600 hover:text-brand-600 hover:bg-brand-50 transition" title="Rechercher un produit ou un article">
+                    <button type="button" onclick="document.getElementById('search-modal').classList.remove('hidden')" class="p-2.5 rounded-full text-stone-600 hover:text-brand-600 hover:bg-brand-50 transition cursor-pointer" title="Rechercher un produit ou un article">
                         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
                     </button>
 
                     <!-- Account Link -->
-                    <a href="{{ route('account.index') }}" class="p-2.5 rounded-full text-stone-600 hover:text-brand-600 hover:bg-brand-50 transition flex items-center gap-1.5" title="Mon Compte">
+                    <a href="{{ route('account.index') }}" class="p-2.5 rounded-full text-stone-600 hover:text-brand-600 hover:bg-brand-50 transition flex items-center gap-1.5 shrink-0" title="Mon Compte">
                         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg>
                         @auth
-                            <span class="hidden xl:inline text-xs font-semibold text-brand-700">{{ Str::words(auth()->user()->name, 1, '') }}</span>
+                            <span class="hidden 2xl:inline text-xs font-semibold text-brand-700">{{ Str::words(auth()->user()->name, 1, '') }}</span>
                         @endauth
                     </a>
 
                     <!-- Cart Drawer Trigger -->
-                    <button type="button" onclick="document.getElementById('cart-drawer').classList.remove('hidden')" class="relative inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-brand-600 text-white hover:bg-brand-700 transition shadow-sm">
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
-                        <span class="text-xs font-bold">{{ $cartCount }}</span>
-                        @if($cartSubtotal > 0)
-                            <span class="hidden sm:inline text-xs font-medium border-l border-white/30 pl-2">{{ number_format($cartSubtotal, 0, ',', ' ') }} CFA</span>
-                        @endif
+                    <button type="button"
+                            onclick="document.getElementById('cart-drawer').classList.remove('hidden')"
+                            title="{{ $cartSubtotal > 0 ? 'Panier : ' . number_format($cartSubtotal, 0, ',', ' ') . ' CFA' : 'Voir votre panier' }}"
+                            class="relative inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-brand-600 text-white hover:bg-brand-700 transition shadow-sm shrink-0 whitespace-nowrap cursor-pointer">
+                        <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
+                        <span class="text-xs font-bold leading-none">{{ $cartCount }}</span>
                     </button>
 
                     <!-- Mobile Menu Toggle -->
@@ -365,9 +366,31 @@
                 <!-- Footer -->
                 @if(count($cartItems) > 0)
                     <div class="p-6 border-t border-stone-100 bg-cacao-50 space-y-4">
-                        <div class="flex items-center justify-between text-base font-bold text-stone-900">
-                            <span>Sous-total</span>
-                            <span class="text-brand-600 text-lg">{{ number_format($cartSubtotal, 0, ',', ' ') }} CFA</span>
+                        <!-- Case Code Promo dans le mini-panier -->
+                        @if($cartCoupon)
+                            <div class="flex items-center justify-between px-3 py-2 rounded-xl bg-leaf-50 border border-leaf-500/30 text-xs">
+                                <span class="font-bold text-leaf-700">✓ Code {{ $cartCoupon->code }} (−{{ number_format($cartDiscount, 0, ',', ' ') }} CFA)</span>
+                                <form action="{{ route('cart.coupon.remove') }}" method="POST">
+                                    @csrf
+                                    @method('DELETE')
+                                    <button type="submit" class="text-rose-600 font-bold hover:underline cursor-pointer">Retirer</button>
+                                </form>
+                            </div>
+                        @else
+                            <form action="{{ route('cart.coupon.apply') }}" method="POST" class="flex gap-2">
+                                @csrf
+                                <input type="text" name="coupon_code" placeholder="Code promo (facultatif)" required class="flex-1 rounded-xl border border-stone-200 bg-white px-3 py-2 text-xs uppercase focus:border-brand-600 focus:outline-none">
+                                <button type="submit" class="px-3.5 py-2 rounded-xl bg-cacao-900 hover:bg-brand-600 text-white text-xs font-bold transition cursor-pointer shrink-0">
+                                    Appliquer
+                                </button>
+                            </form>
+                        @endif
+
+                        <div class="space-y-1">
+                            <div class="flex items-center justify-between text-base font-bold text-stone-900">
+                                <span>Sous-total</span>
+                                <span class="text-brand-600 text-lg">{{ number_format(max(0, $cartSubtotal - $cartDiscount), 0, ',', ' ') }} CFA</span>
+                            </div>
                         </div>
                         <p class="text-xs text-stone-500">Frais de livraison calculés à l’étape suivante selon votre zone à Dakar (à partir de 2 000 CFA).</p>
                         <div class="grid grid-cols-2 gap-3">

@@ -23,21 +23,46 @@
                     {{ $post->title }}
                 </h1>
 
-                <div class="flex items-center gap-3 text-xs text-stone-500 mt-3 mb-6 pb-6 border-b border-stone-100">
+                <div class="flex flex-wrap items-center gap-3 text-xs text-stone-500 mt-3 mb-6 pb-6 border-b border-stone-100">
                     <span>Rédigé par <strong>{{ $post->author_name }}</strong> (Docteur en Pharmacie)</span>
+                    @if($post->published_at)
+                        <span>•</span>
+                        <span>Publié le {{ $post->published_at->format('d/m/Y') }}</span>
+                    @endif
                     <span>•</span>
                     <span>{{ $post->views_count }} vues</span>
                 </div>
 
                 @if($post->image)
-                    <div class="rounded-3xl overflow-hidden mb-8 aspect-[16/9] bg-cacao-50">
-                        <img src="{{ $post->image }}" alt="{{ $post->title }}" class="w-full max-h-[460px] h-auto object-contain bg-white mx-auto">
+                    <div class="rounded-3xl overflow-hidden mb-8 bg-white border border-stone-100 p-2 flex items-center justify-center">
+                        <img src="{{ $post->image }}" alt="{{ $post->title }}" class="w-full max-h-[480px] h-auto object-contain rounded-2xl mx-auto">
                     </div>
                 @endif
 
-                <div class="prose max-w-none text-stone-700 leading-relaxed space-y-4 text-base">
+                <div class="article-content">
                     {!! $post->content !!}
                 </div>
+
+                <!-- Navigation Article Précédent / Suivant (comme sur le site original) -->
+                @if(isset($previousPost) || isset($nextPost))
+                    <div class="mt-12 pt-8 border-t border-stone-200 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        @if(!empty($previousPost))
+                            <a href="{{ route('blog.show', $previousPost->slug) }}" class="p-4 rounded-2xl bg-cacao-50 hover:bg-brand-50 border border-stone-200/70 transition block">
+                                <span class="text-xs font-bold uppercase tracking-wider text-stone-400">← Article précédent</span>
+                                <p class="font-serif text-sm font-bold text-stone-900 mt-1 line-clamp-2">{{ $previousPost->title }}</p>
+                            </a>
+                        @else
+                            <div></div>
+                        @endif
+
+                        @if(!empty($nextPost))
+                            <a href="{{ route('blog.show', $nextPost->slug) }}" class="p-4 rounded-2xl bg-cacao-50 hover:bg-brand-50 border border-stone-200/70 transition block sm:text-right">
+                                <span class="text-xs font-bold uppercase tracking-wider text-stone-400">Article suivant →</span>
+                                <p class="font-serif text-sm font-bold text-stone-900 mt-1 line-clamp-2">{{ $nextPost->title }}</p>
+                            </a>
+                        @endif
+                    </div>
+                @endif
 
                 <!-- Comments Section -->
                 <div class="mt-14 pt-10 border-t border-stone-200 space-y-6">

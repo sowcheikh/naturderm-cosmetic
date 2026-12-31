@@ -131,7 +131,7 @@
             <!-- Visage -->
             <a href="{{ route('shop.visage') }}" class="group rounded-3xl overflow-hidden shadow-sm hover:shadow-xl border border-stone-200/80 hover:border-brand-300 bg-white transition flex flex-col">
                 <div class="aspect-[4/3] bg-white p-4 flex items-center justify-center border-b border-stone-100 overflow-hidden">
-                    <img src="https://naturdermcosmetics.com/wp-content/uploads/2026/08/HYDRA-ECLAT-CREME-PS-1-scaled.jpg" alt="Soins Visage" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500">
+                    <img src="https://naturdermcosmetics.com/wp-content/uploads/2026/08/file_000000008b5c71fd892a1b0b42ca45ba.png" alt="Soins Visage" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500">
                 </div>
                 <div class="p-6 flex-1 flex flex-col justify-between">
                     <div>
@@ -148,7 +148,7 @@
             <!-- Corps -->
             <a href="{{ route('shop.corps') }}" class="group rounded-3xl overflow-hidden shadow-sm hover:shadow-xl border border-stone-200/80 hover:border-brand-300 bg-white transition flex flex-col">
                 <div class="aspect-[4/3] bg-white p-4 flex items-center justify-center border-b border-stone-100 overflow-hidden">
-                    <img src="https://naturdermcosmetics.com/wp-content/uploads/2026/08/file_000000008b5c71fd892a1b0b42ca45ba.png" alt="Soins Corps" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500">
+                    <img src="{{ asset('images/corps.jpeg') }}" alt="Soins Corps" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500">
                 </div>
                 <div class="p-6 flex-1 flex flex-col justify-between">
                     <div>

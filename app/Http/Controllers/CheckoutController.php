@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Mail\OrderConfirmationMail;
 use App\Models\Order;
 use App\Models\OrderItem;
 use App\Models\ShippingZone;
@@ -9,6 +10,8 @@ use App\Services\CartService;
 use App\Services\WordPressSyncService;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
+use Illuminate\Support\Facades\Log;
+use Illuminate\Support\Facades\Mail;
 use Illuminate\Support\Str;
 
 class CheckoutController extends Controller
@@ -128,8 +131,23 @@ class CheckoutController extends Controller
 
         $this->cart->clear();
 
+        $order->load('items.product', 'shippingZone');
+
+        // Envoi de l'e-mail de confirmation au client avec naturderm2024@gmail.com et aevilsone@yahoo.fr en copie
+        try {
+            $ccAddresses = config('mail.order_cc', ['naturderm2024@gmail.com', 'aevilsone@yahoo.fr']);
+            Mail::to($order->email)
+                ->cc($ccAddresses)
+                ->send(new OrderConfirmationMail($order));
+        } catch (\Throwable $e) {
+            Log::warning('Order confirmation email failed: ' . $e->getMessage(), [
+                'order_number' => $order->order_number,
+                'email' => $order->email,
+            ]);
+        }
+
         // Synchronise automatiquement la commande dans le back-office WooCommerce si les clés API sont configurées
-        app(WordPressSyncService::class)->pushOrderToWooCommerce($order->load('items.product', 'shippingZone'));
+        app(WordPressSyncService::class)->pushOrderToWooCommerce($order);
 
         return redirect()->route('checkout.confirmation', $order->order_number);
     }

@@ -56,9 +56,9 @@
                     </form>
 
                     <!-- Coupon Code Box -->
-                    <div class="bg-white rounded-3xl p-6 border border-stone-200/80 shadow-xs">
+                    <div class="bg-white rounded-3xl p-6 border border-brand-200/80 shadow-xs">
                         <h3 class="font-serif text-lg font-bold text-stone-900 mb-1">Avez-vous un code promo ?</h3>
-                        <p class="text-xs text-stone-500 mb-3">Astuce : utilisez <strong>BIENVENUE10</strong> (-10%), <strong>NATURDERM15</strong> (-15% dès 25 000 CFA) ou <strong>CACAO2000</strong> (-2 000 CFA).</p>
+                        <p class="text-xs text-stone-500 mb-3">Saisissez votre code promotionnel ci-dessous pour appliquer votre remise.</p>
 
                         @if($coupon)
                             <div class="flex items-center justify-between p-3.5 rounded-2xl bg-leaf-50 border border-leaf-500/30">
@@ -66,14 +66,14 @@
                                 <form action="{{ route('cart.coupon.remove') }}" method="POST">
                                     @csrf
                                     @method('DELETE')
-                                    <button type="submit" class="text-xs font-bold text-rose-600 hover:underline">Retirer</button>
+                                    <button type="submit" class="text-xs font-bold text-rose-600 hover:underline cursor-pointer">Retirer</button>
                                 </form>
                             </div>
                         @else
-                            <form action="{{ route('cart.coupon.apply') }}" method="POST" class="flex gap-2">
+                            <form action="{{ route('cart.coupon.apply') }}" method="POST" class="flex flex-col sm:flex-row gap-2.5">
                                 @csrf
-                                <input type="text" name="coupon_code" placeholder="Saisir le code promo..." required class="flex-1 rounded-xl border border-stone-200 px-4 py-2.5 text-sm uppercase focus:border-brand-600 focus:outline-none">
-                                <button type="submit" class="px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-xs font-bold transition cursor-pointer">
+                                <input type="text" name="coupon_code" placeholder="Saisir votre code promo..." required class="flex-1 rounded-xl border border-stone-200 px-4 py-2.5 text-sm uppercase focus:border-brand-600 focus:outline-none">
+                                <button type="submit" class="px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-xs font-bold transition cursor-pointer shrink-0">
                                     Appliquer le code promo
                                 </button>
                             </form>

@@ -2,10 +2,13 @@
 
 namespace Tests\Feature;
 
+use App\Mail\OrderConfirmationMail;
+use App\Models\Post;
 use App\Models\Product;
 use App\Models\ShippingZone;
 use Database\Seeders\DatabaseSeeder;
 use Illuminate\Foundation\Testing\RefreshDatabase;
+use Illuminate\Support\Facades\Mail;
 use Tests\TestCase;
 
 class NaturDermPagesTest extends TestCase
@@ -51,10 +54,13 @@ class NaturDermPagesTest extends TestCase
 
         $this->assertEquals(54, Product::count());
         $this->assertEquals(9, ShippingZone::count());
+        $this->assertEquals(77, Post::count());
     }
 
     public function test_cart_coupon_and_checkout_workflow(): void
     {
+        Mail::fake();
+
         $product = Product::where('slug', 'savon-illuminateur-papaye')->firstOrFail();
         $zone = ShippingZone::where('code', 'zone_1')->firstOrFail();
 
@@ -92,6 +98,12 @@ class NaturDermPagesTest extends TestCase
             'shipping_cost' => 2000,
             'total' => 7400,
         ]);
+
+        Mail::assertSent(OrderConfirmationMail::class, function (OrderConfirmationMail $mail) {
+            return $mail->hasTo('awa@example.com')
+                && $mail->hasCc('naturderm2024@gmail.com')
+                && $mail->hasCc('aevilsone@yahoo.fr');
+        });
     }
 }
 

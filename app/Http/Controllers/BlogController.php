@@ -26,8 +26,8 @@ class BlogController extends Controller
             $query->where('category_slug', $cat);
         }
 
-        $posts = $query->paginate(6)->withQueryString();
-        $popularPosts = Post::where('is_popular', true)->orderByDesc('views_count')->take(4)->get();
+        $posts = $query->paginate(10)->withQueryString();
+        $popularPosts = Post::where('is_popular', true)->orderByDesc('views_count')->take(5)->get();
         $sidebarProducts = Product::where('is_bestseller', true)->take(6)->get();
         $recentReviews = Review::where('is_approved', true)->latest()->take(3)->get();
 
@@ -39,10 +39,17 @@ class BlogController extends Controller
         $post = Post::where('slug', $slug)->with('comments')->firstOrFail();
         $post->increment('views_count');
 
-        $popularPosts = Post::where('id', '!=', $post->id)->orderByDesc('views_count')->take(4)->get();
+        $previousPost = Post::where('published_at', '<', $post->published_at)
+            ->orderByDesc('published_at')
+            ->first();
+        $nextPost = Post::where('published_at', '>', $post->published_at)
+            ->orderBy('published_at')
+            ->first();
+
+        $popularPosts = Post::where('id', '!=', $post->id)->orderByDesc('views_count')->take(5)->get();
         $sidebarProducts = Product::where('is_bestseller', true)->take(5)->get();
 
-        return view('pages.blog-show', compact('post', 'popularPosts', 'sidebarProducts'));
+        return view('pages.blog-show', compact('post', 'popularPosts', 'sidebarProducts', 'previousPost', 'nextPost'));
     }
 
     public function storeComment(Request $request, string $slug)

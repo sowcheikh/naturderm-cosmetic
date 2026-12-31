@@ -24,10 +24,14 @@
                             </a>
                             <div class="p-6 flex-1 flex flex-col justify-between">
                                 <div>
-                                    <div class="flex items-center gap-2 text-xs text-brand-600 font-bold mb-2">
+                                    <div class="flex flex-wrap items-center gap-2 text-xs text-brand-600 font-bold mb-2">
                                         <span>{{ $post->category_name }}</span>
+                                        @if($post->published_at)
+                                            <span class="text-stone-300">•</span>
+                                            <span class="text-stone-400 font-normal">{{ $post->published_at->format('d/m/Y') }}</span>
+                                        @endif
                                         <span class="text-stone-300">•</span>
-                                        <span class="text-stone-400 font-normal">{{ $post->reading_time }} min de lecture</span>
+                                        <span class="text-stone-400 font-normal">{{ $post->reading_time }} min</span>
                                     </div>
                                     <h2 class="font-serif text-xl font-bold text-stone-900 hover:text-brand-600 transition">
                                         <a href="{{ route('blog.show', $post->slug) }}">{{ $post->title }}</a>

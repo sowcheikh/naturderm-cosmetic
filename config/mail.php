@@ -111,8 +111,13 @@ return [
     */
 
     'from' => [
-        'address' => env('MAIL_FROM_ADDRESS', 'hello@example.com'),
-        'name' => env('MAIL_FROM_NAME', env('APP_NAME', 'Laravel')),
+        'address' => env('MAIL_FROM_ADDRESS', 'prisca@naturdermcosmetics.com'),
+        'name' => env('MAIL_FROM_NAME', env('APP_NAME', "Natur'Derm")),
     ],
+
+    'order_cc' => array_values(array_filter(array_map(
+        'trim',
+        explode(',', (string) env('MAIL_ORDER_CC', 'naturderm2024@gmail.com,aevilsone@yahoo.fr'))
+    ))),
 
 ];

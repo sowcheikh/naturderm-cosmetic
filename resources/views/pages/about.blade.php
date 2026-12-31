@@ -9,7 +9,7 @@
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
                 <div class="lg:col-span-5">
                     <div class="rounded-[2rem] overflow-hidden shadow-xl border-4 border-white bg-white p-2">
-                        <img src="{{ asset('uploads/naturderm-soins-maison-scaled.jpg') }}" alt="Dr. Prisca Evilsone - Natur'Derm" class="w-full h-auto rounded-2xl object-contain">
+                        <img src="{{ asset('images/about/qui_suit_je.jpeg') }}" alt="Dr. Prisca Evilsone - Natur'Derm" class="w-full h-auto rounded-2xl object-contain">
                     </div>
                 </div>
 
