@@ -126,7 +126,7 @@
                     <tr>
                         <td style="background-color:#3d3d3d; padding:20px 32px; text-align:center; color:#d6d3d1; font-size:12px; line-height:1.6;">
                             <strong style="color:#ffffff;">Natur’Derm Cosmetics</strong> — Dakar, Sénégal<br>
-                            Tél & WhatsApp : +221 78 444 50 51 • prisca@naturdermcosmetics.com
+                            Tél & WhatsApp : +221 78 444 50 51 • contact@naturdermcosmetics.com
                         </td>
                     </tr>
                 </table>

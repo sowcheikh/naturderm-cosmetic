@@ -18,6 +18,7 @@ class OrderConfirmationMail extends Mailable
     public function envelope(): Envelope
     {
         return new Envelope(
+            replyTo: [config('mail.from.address', 'contact@naturdermcosmetics.com')],
             subject: "Confirmation de votre commande Natur'Derm #{$this->order->order_number}",
         );
     }
