@@ -69,35 +69,28 @@
                             <span>Visage</span>
                             <svg class="w-3.5 h-3.5 opacity-70 group-hover:rotate-180 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
                         </a>
-                        <div class="absolute left-0 top-full pt-2 w-60 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+                        <div class="absolute left-0 top-full pt-2 w-64 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
                             <div class="bg-white rounded-2xl shadow-xl border border-brand-100 p-2 space-y-0.5">
-                                <a href="{{ route('shop.visage') }}#nettoyants" class="flex items-center justify-between px-3.5 py-2 rounded-xl hover:bg-brand-50 text-stone-700 hover:text-brand-600 transition">
-                                    <span>Nettoyants & Savons</span>
-                                    <span class="text-[11px] text-stone-400">9 soins</span>
+                                <a href="{{ route('shop.visage') }}#nettoyants" class="block px-3.5 py-2.5 rounded-xl hover:bg-brand-50 text-stone-700 hover:text-brand-600 transition whitespace-nowrap">
+                                    Nettoyants & Savons
                                 </a>
-                                <a href="{{ route('shop.visage') }}#lotions" class="flex items-center justify-between px-3.5 py-2 rounded-xl hover:bg-brand-50 text-stone-700 hover:text-brand-600 transition">
-                                    <span>Lotions & Eaux Florales</span>
-                                    <span class="text-[11px] text-stone-400">11 soins</span>
+                                <a href="{{ route('shop.visage') }}#lotions" class="block px-3.5 py-2.5 rounded-xl hover:bg-brand-50 text-stone-700 hover:text-brand-600 transition whitespace-nowrap">
+                                    Lotions & Eaux Florales
                                 </a>
-                                <a href="{{ route('shop.visage') }}#serums" class="flex items-center justify-between px-3.5 py-2 rounded-xl hover:bg-brand-50 text-stone-700 hover:text-brand-600 transition">
-                                    <span>Sérums Natur’Élixir</span>
-                                    <span class="text-[11px] text-stone-400">3 soins</span>
+                                <a href="{{ route('shop.visage') }}#serums" class="block px-3.5 py-2.5 rounded-xl hover:bg-brand-50 text-stone-700 hover:text-brand-600 transition whitespace-nowrap">
+                                    Sérums Natur’Élixir
                                 </a>
-                                <a href="{{ route('shop.visage') }}#cremes" class="flex items-center justify-between px-3.5 py-2 rounded-xl hover:bg-brand-50 text-stone-700 hover:text-brand-600 transition">
-                                    <span>Crèmes Visage Jour & Nuit</span>
-                                    <span class="text-[11px] text-stone-400">4 soins</span>
+                                <a href="{{ route('shop.visage') }}#cremes" class="block px-3.5 py-2.5 rounded-xl hover:bg-brand-50 text-stone-700 hover:text-brand-600 transition whitespace-nowrap">
+                                    Crèmes Visage Jour & Nuit
                                 </a>
-                                <a href="{{ route('shop.visage') }}#huiles" class="flex items-center justify-between px-3.5 py-2 rounded-xl hover:bg-brand-50 text-stone-700 hover:text-brand-600 transition">
-                                    <span>Huiles Végétales Vierges</span>
-                                    <span class="text-[11px] text-stone-400">6 soins</span>
+                                <a href="{{ route('shop.visage') }}#huiles" class="block px-3.5 py-2.5 rounded-xl hover:bg-brand-50 text-stone-700 hover:text-brand-600 transition whitespace-nowrap">
+                                    Huiles Végétales Vierges
                                 </a>
-                                <a href="{{ route('shop.visage') }}#baumes-a-levres" class="flex items-center justify-between px-3.5 py-2 rounded-xl hover:bg-brand-50 text-stone-700 hover:text-brand-600 transition">
-                                    <span>Baumes à Lèvres Kiss Me</span>
-                                    <span class="text-[11px] text-stone-400">6 parfums</span>
+                                <a href="{{ route('shop.visage') }}#baumes-a-levres" class="block px-3.5 py-2.5 rounded-xl hover:bg-brand-50 text-stone-700 hover:text-brand-600 transition whitespace-nowrap">
+                                    Baumes à Lèvres Kiss Me
                                 </a>
-                                <a href="{{ route('shop.visage') }}#accessoires" class="flex items-center justify-between px-3.5 py-2 rounded-xl hover:bg-brand-50 text-stone-700 hover:text-brand-600 transition">
-                                    <span>Accessoires Visage</span>
-                                    <span class="text-[11px] text-stone-400">2 outils</span>
+                                <a href="{{ route('shop.visage') }}#accessoires" class="block px-3.5 py-2.5 rounded-xl hover:bg-brand-50 text-stone-700 hover:text-brand-600 transition whitespace-nowrap">
+                                    Accessoires Visage
                                 </a>
                             </div>
                         </div>
@@ -109,19 +102,16 @@
                             <span>Corps</span>
                             <svg class="w-3.5 h-3.5 opacity-70 group-hover:rotate-180 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
                         </a>
-                        <div class="absolute left-0 top-full pt-2 w-60 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+                        <div class="absolute left-0 top-full pt-2 w-64 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
                             <div class="bg-white rounded-2xl shadow-xl border border-brand-100 p-2 space-y-0.5">
-                                <a href="{{ route('shop.corps') }}#nettoyants" class="flex items-center justify-between px-3.5 py-2 rounded-xl hover:bg-brand-50 text-stone-700 hover:text-brand-600 transition">
-                                    <span>Nettoyants & Gant Kessa</span>
-                                    <span class="text-[11px] text-stone-400">7 soins</span>
+                                <a href="{{ route('shop.corps') }}#nettoyants" class="block px-3.5 py-2.5 rounded-xl hover:bg-brand-50 text-stone-700 hover:text-brand-600 transition whitespace-nowrap">
+                                    Nettoyants & Gant Kessa
                                 </a>
-                                <a href="{{ route('shop.corps') }}#laits-et-cremes" class="flex items-center justify-between px-3.5 py-2 rounded-xl hover:bg-brand-50 text-stone-700 hover:text-brand-600 transition">
-                                    <span>Laits & Crèmes Cacao</span>
-                                    <span class="text-[11px] text-stone-400">4 soins</span>
+                                <a href="{{ route('shop.corps') }}#laits-et-cremes" class="block px-3.5 py-2.5 rounded-xl hover:bg-brand-50 text-stone-700 hover:text-brand-600 transition whitespace-nowrap">
+                                    Laits & Crèmes Cacao
                                 </a>
-                                <a href="{{ route('shop.corps') }}#huiles-et-beurres" class="flex items-center justify-between px-3.5 py-2 rounded-xl hover:bg-brand-50 text-stone-700 hover:text-brand-600 transition">
-                                    <span>Huiles & Beurre de Cacao</span>
-                                    <span class="text-[11px] text-stone-400">10 soins</span>
+                                <a href="{{ route('shop.corps') }}#huiles-et-beurres" class="block px-3.5 py-2.5 rounded-xl hover:bg-brand-50 text-stone-700 hover:text-brand-600 transition whitespace-nowrap">
+                                    Huiles & Beurre de Cacao
                                 </a>
                             </div>
                         </div>
