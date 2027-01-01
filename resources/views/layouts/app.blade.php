@@ -479,7 +479,7 @@
                         </p>
                         <p class="flex items-center gap-2.5">
                             <x-fas-envelope class="w-4 h-4 text-brand-300 shrink-0" />
-                            <a href="mailto:prisca@naturdermcosmetics.com" class="hover:text-brand-200 transition">prisca@naturdermcosmetics.com</a>
+                            <a href="mailto:contact@naturdermcosmetics.com" class="hover:text-brand-200 transition">contact@naturdermcosmetics.com</a>
                         </p>
                     </div>
                 </div>

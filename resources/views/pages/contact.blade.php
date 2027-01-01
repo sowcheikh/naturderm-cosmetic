@@ -36,7 +36,7 @@
                             </span>
                             <div>
                                 <p class="font-bold text-stone-900">E-mail</p>
-                                <a href="mailto:prisca@naturdermcosmetics.com" class="text-brand-600 font-semibold hover:underline">prisca@naturdermcosmetics.com</a>
+                                <a href="mailto:contact@naturdermcosmetics.com" class="text-brand-600 font-semibold hover:underline break-all">contact@naturdermcosmetics.com</a>
                             </div>
                         </div>
 
@@ -61,18 +61,18 @@
                         </a>
                         <div class="grid grid-cols-3 gap-2">
                             <a href="https://facebook.com/Naturdermcosmetics/" target="_blank" rel="noopener"
-                               class="py-3 px-3 rounded-2xl bg-cacao-50 hover:bg-brand-50 text-stone-800 hover:text-brand-600 font-bold text-xs flex items-center justify-center gap-1.5 border border-stone-200 transition">
-                                <x-fab-facebook-f class="w-3.5 h-3.5" />
+                               class="py-3 px-2 rounded-2xl bg-cacao-50 hover:bg-brand-50 text-stone-800 hover:text-brand-600 font-bold text-xs flex items-center justify-center gap-1.5 border border-stone-200 transition">
+                                <x-fab-facebook-f class="w-4 h-4 shrink-0" />
                                 <span>Facebook</span>
                             </a>
                             <a href="https://www.instagram.com/naturdermcosmetics/" target="_blank" rel="noopener"
-                               class="py-3 px-3 rounded-2xl bg-cacao-50 hover:bg-brand-50 text-stone-800 hover:text-brand-600 font-bold text-xs flex items-center justify-center gap-1.5 border border-stone-200 transition">
-                                <x-fab-instagram class="w-3.5 h-3.5" />
+                               class="py-3 px-2 rounded-2xl bg-cacao-50 hover:bg-brand-50 text-stone-800 hover:text-brand-600 font-bold text-xs flex items-center justify-center gap-1.5 border border-stone-200 transition">
+                                <x-fab-instagram class="w-4 h-4 shrink-0" />
                                 <span>Instagram</span>
                             </a>
                             <a href="https://www.snapchat.com/@naturderm" target="_blank" rel="noopener"
-                               class="py-3 px-3 rounded-2xl bg-cacao-50 hover:bg-brand-50 text-stone-800 hover:text-brand-600 font-bold text-xs flex items-center justify-center gap-1.5 border border-stone-200 transition">
-                                <x-fab-snapchat class="w-3.5 h-3.5" />
+                               class="py-3 px-2 rounded-2xl bg-cacao-50 hover:bg-brand-50 text-stone-800 hover:text-brand-600 font-bold text-xs flex items-center justify-center gap-1.5 border border-stone-200 transition">
+                                <x-fab-snapchat class="w-4 h-4 shrink-0" />
                                 <span>Snapchat</span>
                             </a>
                         </div>

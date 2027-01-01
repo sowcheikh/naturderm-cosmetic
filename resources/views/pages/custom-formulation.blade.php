@@ -193,7 +193,7 @@
                         </p>
                         <p class="flex items-center gap-2">
                             <x-fas-envelope class="w-3.5 h-3.5 text-brand-600 shrink-0" />
-                            <span><strong>E-mail :</strong> <a href="mailto:prisca@naturdermcosmetics.com" class="hover:text-brand-600">prisca@naturdermcosmetics.com</a></span>
+                            <span><strong>E-mail :</strong> <a href="mailto:contact@naturdermcosmetics.com" class="hover:text-brand-600">contact@naturdermcosmetics.com</a></span>
                         </p>
                     </div>
                 </div>

@@ -285,9 +285,9 @@
                         <a href="{{ route('custom.index') }}" class="px-7 py-4 rounded-full bg-brand-600 hover:bg-brand-700 text-white font-bold text-sm shadow-md transition">
                             Lancer mon diagnostic sur-mesure
                         </a>
-                        <a href="mailto:prisca@naturdermcosmetics.com" class="px-6 py-4 rounded-full bg-white border border-brand-200 hover:border-brand-600 text-stone-800 hover:text-brand-600 font-bold text-sm transition flex items-center gap-2">
+                        <a href="mailto:contact@naturdermcosmetics.com" class="px-6 py-4 rounded-full bg-white border border-brand-200 hover:border-brand-600 text-stone-800 hover:text-brand-600 font-bold text-sm transition flex items-center gap-2">
                             <x-fas-envelope class="w-4 h-4 text-brand-600" />
-                            <span>prisca@naturdermcosmetics.com</span>
+                            <span>contact@naturdermcosmetics.com</span>
                         </a>
                     </div>
                 </div>
