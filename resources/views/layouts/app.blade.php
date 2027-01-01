@@ -25,8 +25,8 @@
 </head>
 <body class="bg-cacao-50 text-stone-800 font-sans antialiased selection:bg-brand-600 selection:text-white flex flex-col min-h-screen">
 
-    <!-- Top Announcement Bar -->
-    <div class="bg-brand-600 text-white text-xs sm:text-sm py-2.5 px-4">
+    <!-- Top Announcement Bar (Masquée sur mobile pour un en-tête épuré) -->
+    <div class="hidden md:block bg-brand-600 text-white text-xs sm:text-sm py-2.5 px-4">
         <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
             <div class="flex items-center gap-2 font-medium">
                 <span class="inline-flex items-center gap-1 bg-white/20 px-2.5 py-0.5 rounded-full text-[11px] font-semibold tracking-wide uppercase">
