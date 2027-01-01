@@ -136,22 +136,22 @@
                             @endforeach
                         @endif
 
-                        <div class="flex flex-wrap items-center gap-4">
+                        <div class="flex flex-wrap items-center gap-3">
                             <!-- Quantity Selector -->
-                            <div class="flex items-center border-2 border-stone-200 rounded-2xl bg-cacao-50 px-2">
-                                <button type="button" onclick="const q = this.nextElementSibling; if(q.value > 1) q.value--;" class="px-3 py-3 text-stone-600 hover:text-brand-600 font-bold text-lg">−</button>
-                                <input type="number" name="quantity" value="1" min="1" max="50" class="w-12 text-center bg-transparent font-bold text-sm text-stone-900 focus:outline-none">
-                                <button type="button" onclick="const q = this.previousElementSibling; q.value++;" class="px-3 py-3 text-stone-600 hover:text-brand-600 font-bold text-lg">+</button>
+                            <div class="flex items-center h-[52px] border-2 border-stone-200 rounded-2xl bg-cacao-50 px-1.5 shrink-0">
+                                <button type="button" onclick="const q = this.nextElementSibling; if(q.value > 1) q.value--;" class="px-2.5 h-full text-stone-600 hover:text-brand-600 font-bold text-lg cursor-pointer">−</button>
+                                <input type="number" name="quantity" value="1" min="1" max="50" class="w-10 text-center bg-transparent font-bold text-sm text-stone-900 focus:outline-none">
+                                <button type="button" onclick="const q = this.previousElementSibling; q.value++;" class="px-2.5 h-full text-stone-600 hover:text-brand-600 font-bold text-lg cursor-pointer">+</button>
                             </div>
 
                             <!-- Add to Cart Button -->
-                            <button type="submit" class="flex-1 py-4 px-6 rounded-2xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-sm shadow-lg shadow-brand-600/20 transition flex items-center justify-center gap-2 cursor-pointer">
-                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
+                            <button type="submit" class="flex-1 min-w-[170px] h-[52px] px-5 rounded-2xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-sm shadow-lg shadow-brand-600/20 transition flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer">
+                                <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
                                 <span>Ajouter au panier</span>
                             </button>
 
                             <!-- Buy Now Direct Button -->
-                            <button type="submit" name="buy_now" value="1" class="py-4 px-5 rounded-2xl bg-cacao-900 hover:bg-cacao-800 text-white font-bold text-sm transition cursor-pointer">
+                            <button type="submit" name="buy_now" value="1" class="w-full sm:w-auto h-[52px] px-5 rounded-2xl bg-cacao-900 hover:bg-cacao-800 text-white font-bold text-sm transition flex items-center justify-center whitespace-nowrap cursor-pointer">
                                 Commander direct →
                             </button>
                         </div>
